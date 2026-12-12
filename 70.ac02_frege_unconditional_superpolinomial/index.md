@@ -1,6 +1,6 @@
 # Paper 70 — bundle index and verification status
 
-**Paper.** *Unconditional Superpolynomial Lower Bounds for AC⁰[2]-Frege at Unrestricted Depth.*
+**Paper.** *Unconditional Superpolynomial Lower Bounds for Unrestricted Depth-3 and Parity-Layer AC⁰[2]-Frege.*
 
 **Bundle.**
 

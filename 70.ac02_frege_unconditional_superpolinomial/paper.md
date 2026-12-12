@@ -1,4 +1,4 @@
-# Unconditional Superpolynomial Lower Bounds for AC^0^[2]-Frege at Unrestricted Depth
+# Unconditional Superpolynomial Lower Bounds for Unrestricted Depth-3 and Parity-Layer AC^0^[2]-Frege
 
 **Date:** December 2026  
 **Subject Classification:** 68Q17 (Computational Difficulty of Problems), 03F20 (Complexity of Proofs), 13P10 (Gröbner Bases and Algebraic Proof Systems)
@@ -7,14 +7,14 @@
 
 ## Abstract
 
-Whether constant-depth Frege proofs with parity connectives ($\mathrm{AC}^0[2]$-Frege) admit superpolynomial refutations has been a central open problem for nearly four decades. The 2026 frontier reached only Depth-$2$, Depth-$3.5$ with bottom fan-in $b = o(\sqrt{\log N})$, and $\mathrm{Res}(\mathrm{PC}_r/\mathbb{F}_2)$ up to $r = O((\log N)^{3/2})$. We settle all four regimes **unconditionally**, removing every algebraic semi-regularity and Fröberg-type hypothesis:
+Whether constant-depth Frege proofs with parity connectives ($\mathrm{AC}^0[2]$-Frege) admit superpolynomial refutations has been a central open problem for nearly four decades. The 2026 frontier reached only Depth-$2$, Depth-$3.5$ with bottom fan-in $b = o(\sqrt{\log N})$, and $\mathrm{Res}(\mathrm{PC}_r/\mathbb{F}_2)$ up to $r = O((\log N)^{3/2})$. We unconditionally advance this frontier in four regimes, removing every algebraic semi-regularity and Fröberg-type hypothesis:
 
 1. **Unrestricted syntactic Depth-$3$ $\mathrm{AC}^0[2]$-Frege** (all gate patterns, unbounded fan-in): every refutation of an explicit polynomial-size contradiction $Q_*^{(3)}$ requires size $T \ge 2^{\Omega((\log |Q_*^{(3)}|)^{3/2})} = |Q_*^{(3)}|^{\omega(1)}$.
 2. **Every Depth $d \ge 4$ with a parity layer:** $T \ge 2^{\Omega((\log |Q^{(d)}|)^{1 + 1/(d-2)})} = |Q^{(d)}|^{\omega(1)}$.
 3. **Depth-$3.5$ up to bottom fan-in $b = \Theta(\log |Q|)$:** $T \ge 2^{|Q|^{\Omega(1)}}$.
 4. **$\mathrm{Res}(\mathrm{PC}_r/\mathbb{F}_2)$ up to $r = \Theta((\log |Q|)^2)$:** $T \ge 2^{\Omega(|Q|^{1/2}/\log^2 |Q|)}$.
 
-The engine is a *Universal Zero-Overhead Self-Dual Disjointness $h$-Basis Theorem*: for every self-dual monotone Boolean function, the zero-complex induces an exact direct-sum decomposition $\mathcal{B}_m = V_{\mathcal{I}'} \oplus (f_{\mathrm{sd}} \cdot V_{\mathcal{I}'})$, certified by a characteristic-$2$ Gram factorization with determinant $1$ and a leading-monomial palindrome identity. An *Iterated Tensor Light Basis* bypasses suboptimal global algebraic immunity, and structural conservation laws identify Fixed Depth-$4$ as the minimal depth able to refute arbitrary-depth $\mathrm{AC}^0_d[2]$-Frege.
+The engine is a *Universal Zero-Overhead Self-Dual Disjointness $h$-Basis Theorem*: for every self-dual monotone Boolean function, the zero-complex induces an exact direct-sum decomposition $\mathcal{B}_m = V_{\mathcal{I}'} \oplus (f_{\mathrm{sd}} \cdot V_{\mathcal{I}'})$, certified by a characteristic-$2$ Gram factorization with determinant $1$ and a leading-monomial palindrome identity. An *Iterated Tensor Light Basis* bypasses suboptimal global algebraic immunity, and structural conservation laws identify Fixed Depth-$4$ as the minimal depth able to refute arbitrary-depth $\mathrm{AC}^0_d[2]$-Frege, reducing the remaining mixed case to non-singularity of the OR-Hankel matrix of a near-linear-size Fixed Depth-$4$ circuit. The asymptotic bounds are proved in the manuscript; the algebraic core is formalized in zero-`sorry` Lean 4 modules.
 
 ---
 
