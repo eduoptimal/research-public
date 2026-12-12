@@ -1,0 +1,1664 @@
+{
+  "paper": "70",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "lean_version": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "compile_exit_code": 0,
+  "compile_log_sha256": "e7b1a6387f82df4685bd5714ec44d0cc4675af4db55cd283f5e349c564817dee",
+  "extract_log_sha256": "9d01569a30993153b066939e0d52777bfe3d423fb64b473dba4121438d0408a7",
+  "files": [
+    {
+      "path": "Theorem3_1.lean",
+      "sha256": "d2e727490448912ce819b0f2ced31cdf2de33344418d1734283e42a97fa37d69",
+      "lines": 649,
+      "declarations": [
+        {
+          "name": "mono_empty",
+          "kind": "theorem",
+          "start_line": 17,
+          "end_line": 19,
+          "statement_sha256": "ff04d9e73053d32534c3e04d3dea0f94c96bbe4cb379004955e4a18950236298",
+          "proof_sha256": "a61395588418fcb7755e95aed634b3eca0daf4505a20e4058e375b3f53004593",
+          "declaration_sha256": "3f257827ea009a8a3fa6f2696570f177dfc759907e197a3f1f1d03d9cadaeef0"
+        },
+        {
+          "name": "powerset_card_zmod2",
+          "kind": "theorem",
+          "start_line": 21,
+          "end_line": 31,
+          "statement_sha256": "1650683df294841e3bc4e687871ebff404b58bc80837d7a41e7a1db58c30f3f6",
+          "proof_sha256": "8ee571a27bd57f12432eea399d58ee7b7727262fee5436a2b515a8fc447d4d3a",
+          "declaration_sha256": "e3e168d9f349ae8d1885cbb4d039958265301f02d4d3a8e0a18a117205ae7cf5"
+        },
+        {
+          "name": "card_interval_eq_powerset_sdiff",
+          "kind": "lemma",
+          "start_line": 34,
+          "end_line": 67,
+          "statement_sha256": "ac0306ea5098f235eb0fe782eba748a53487e8bc8415dfa524a8bd5c6378a5f3",
+          "proof_sha256": "a9e1e14b3da1e241c15142c3ce6e2f0242ac8fdbc359995d9494f0d382143d29",
+          "declaration_sha256": "a88337d729f2d611cf8aa60c03fa67de6b4b52b14bad468e93b5a436a2247c09"
+        },
+        {
+          "name": "anfCoeff_zero",
+          "kind": "lemma",
+          "start_line": 73,
+          "end_line": 74,
+          "statement_sha256": "07c8bdcb2b17d986e8717ea1f0a8cf905b41deb226e51513055f6024f6f05b65",
+          "proof_sha256": "ecd1b9c4025d6827d06534728021aa183fc66a5150711eab46b796ab4a01936d",
+          "declaration_sha256": "dbd5fddd54d83e0d2def1f57bf483c2a9319f9d939dfda05ef5caa74e1cbbb22"
+        },
+        {
+          "name": "anfCoeff_add",
+          "kind": "lemma",
+          "start_line": 76,
+          "end_line": 78,
+          "statement_sha256": "22937f34dd5c9b924cfcb72ebca317d5edc911f38d7445d6ffe04f78e5fa8196",
+          "proof_sha256": "d1f23f5dec0e96faa26d90c36c0fb1c5557d546712aa7b26db902f16bbdbdcda",
+          "declaration_sha256": "14234a932c4ea0d98017c82a2cbb842ef7320e779acfd6a77f765dd14513d293"
+        },
+        {
+          "name": "anfCoeff_smul",
+          "kind": "lemma",
+          "start_line": 80,
+          "end_line": 82,
+          "statement_sha256": "0811885fb05b395f89d33dd133ede5759f2c20a0fb8af561e57f60e733e6bb7d",
+          "proof_sha256": "88553fa71e345b73118aa6b46d048a46f43d0bf7b8e1c56d9b3522348c715110",
+          "declaration_sha256": "600ff00873181fda7b6ff9997727ec51e41f5d83d86685c3e6461b58a0a1e85c"
+        },
+        {
+          "name": "anfCoeff_sum",
+          "kind": "lemma",
+          "start_line": 84,
+          "end_line": 90,
+          "statement_sha256": "db56e3a45219ce11fdc524c661b8e2d5166ddc510a351340bdd61350fc589c91",
+          "proof_sha256": "720ed64cf67ee8a3be58e936631cc9d64d6c338dc04c353a9cab407639405580",
+          "declaration_sha256": "2fe188a5d9aa5b93c150ee535f625832dc3908a853b1abfb9719b3d94d11dabe"
+        },
+        {
+          "name": "anfCoeff_mono",
+          "kind": "theorem",
+          "start_line": 93,
+          "end_line": 112,
+          "statement_sha256": "9d50f65eec9a5fbdb05c2f26bca630e45a7a0b30c34e120d22ebec936da842f1",
+          "proof_sha256": "3f5bd2394524b0d59eab8bea0d9bbbdb7d740cda1138d5eca0c284683dc1a773",
+          "declaration_sha256": "b5e5a1c6225584d1b6a667018d046dc5764eec2cc9fe02f151ff812c6536778a"
+        },
+        {
+          "name": "anf_expansion",
+          "kind": "theorem",
+          "start_line": 115,
+          "end_line": 167,
+          "statement_sha256": "1fedb32ac988f282c8ce2618d82914fd07a667fa37cee84f03ad3745fefc3d70",
+          "proof_sha256": "3839b3b05395d767d6b3130ba0f133f187d8005cad95ada082244f77149a7917",
+          "declaration_sha256": "611ab3fd24cc1e438d73ff0eb7fe9cde1dfb3cc33a569eb5e1ec4bd42991698f"
+        },
+        {
+          "name": "mono_mem_monoSpan",
+          "kind": "theorem",
+          "start_line": 173,
+          "end_line": 175,
+          "statement_sha256": "c474c5ec76c9f6ebb3afc11efaa972f6b5b4b3f28881a91e6ce2b09997469dbb",
+          "proof_sha256": "e86e78f020af390af6a37b520f0e7263eedfb133d16bc46ad92c2c499a82f587",
+          "declaration_sha256": "702f63f1d891f8e52343c54b1e5697df3e93ae6ef1857cd7982e511533e91c8f"
+        },
+        {
+          "name": "monoSpan_eq_anfSupportSubmodule",
+          "kind": "theorem",
+          "start_line": 185,
+          "end_line": 201,
+          "statement_sha256": "b1cd68bb030aa53ae8778a5d3c27af7912ba4bed854a24a03c5d5d04bad3c591",
+          "proof_sha256": "c33fff6dfc154f72ead1e9a918dc9c2c674a1215b0157241749de6cfb423a858",
+          "declaration_sha256": "9c53b9ddcdbc420b1b95826004ca77f0c6dfdeb76649f3a24643db9c24211be7"
+        },
+        {
+          "name": "mem_monoSpan_iff",
+          "kind": "theorem",
+          "start_line": 203,
+          "end_line": 206,
+          "statement_sha256": "2b8d0f9aa4f6629b1a7a528d28d716024c563764f9471eb3aa18b1ae22eb000e",
+          "proof_sha256": "4de04c8be71fd4d2241eb1f5a0583b11c82e769622b66718f47dc898e3e71f2b",
+          "declaration_sha256": "5c51b2a87f6079d9b6b92b3aa81e948d84ef0b10d722fcb98e99157d5e3c7f85"
+        },
+        {
+          "name": "finrank_monoSpan",
+          "kind": "theorem",
+          "start_line": 241,
+          "end_line": 243,
+          "statement_sha256": "c307d31e6a315848af3014b490b9d5685c12804db7ac863c9ee84523fff1fa93",
+          "proof_sha256": "efda3677ec38987ea3666034f35a4380ae139791065adcf0bb37555ef2681986",
+          "declaration_sha256": "65b087c83420216aeca054b4798607ea5a1b9e1628e568e6ea87e2004cbf9bab"
+        },
+        {
+          "name": "isCompl_monoSpan_of_compl",
+          "kind": "theorem",
+          "start_line": 245,
+          "end_line": 264,
+          "statement_sha256": "bb7e4e932c30ee9139bab078b90b6c199caacbc705a3dde1bf1dbe9a32fd51fe",
+          "proof_sha256": "3a9ebf7dfd69f93497ff3845d34b8dbb535ab81c0f41581aedd1d16871dc8cf6",
+          "declaration_sha256": "82e7517c0f0f80689d862880fb85819c1443c91553acc840b233125a8d222cd4"
+        },
+        {
+          "name": "empty_mem_zeroComplex",
+          "kind": "theorem",
+          "start_line": 297,
+          "end_line": 308,
+          "statement_sha256": "a163f64c7e9402d7212e78ab4c271b2528a32c738f55a71f36c665d5613637d3",
+          "proof_sha256": "19cc9255a26fe24a1704727ec787bc62cfee36ecf12e8e012ca22a41b1f115ce",
+          "declaration_sha256": "3608455022d21a3cb753489edcdb21dd1009be017fbf648b30626b6c272a3fdf"
+        },
+        {
+          "name": "zeroComplex_downward",
+          "kind": "theorem",
+          "start_line": 310,
+          "end_line": 320,
+          "statement_sha256": "dcc3f017a03fe8367fbb3e0ea9afff509f03998ce3e8c58e463e0f326cd6db4c",
+          "proof_sha256": "db81ef2daf40e7ccab6ce873869847675f1f915852e0af83e9e7bb8eddc5d4c1",
+          "declaration_sha256": "60a14d7139c3e511e8e33cc35b8797c075e719764f42c950171824fe7f8095c0"
+        },
+        {
+          "name": "card_zeroComplex",
+          "kind": "theorem",
+          "start_line": 322,
+          "end_line": 366,
+          "statement_sha256": "8c521069886713c0c6526e433b48e524781fedd3f88893bd8ebb778955fb5dd9",
+          "proof_sha256": "f9fa282fa224c8aeca13df33e60b21777b2a67b636abefc357150b0a480e5682",
+          "declaration_sha256": "16479b27bd67c3de45d1b7129fea7790dcf9489bb4efdffe14526b9ed1d04d3d"
+        },
+        {
+          "name": "filter_subsets_eq_inter_powerset",
+          "kind": "lemma",
+          "start_line": 368,
+          "end_line": 374,
+          "statement_sha256": "f9430407693c040b1018152380a9f8f56ac8893b2800ea56d744946a6f154206",
+          "proof_sha256": "1445cb9133151b43e0e32d21acf48dc9035aaa9fb72adf08d215d8e809247f53",
+          "declaration_sha256": "e6ddb250f928e1de3460186adc90ad2c225a57bcd95735af099025f89b5e660e"
+        },
+        {
+          "name": "disjointness_gram_entry",
+          "kind": "theorem",
+          "start_line": 377,
+          "end_line": 394,
+          "statement_sha256": "0ecdc11fdcfb1d9fcccfcf19a7cbde27a9fae213bc88a62c91efe73521794ccf",
+          "proof_sha256": "6945496fada5a92ea766796053533674a5cc3cb993d9979984fa84c520fe9f5b",
+          "declaration_sha256": "e88e79235fa8207de067dae5fb027270ae7d58a43c1b259717c43642caac3335"
+        },
+        {
+          "name": "disjointness_gram_matrix",
+          "kind": "theorem",
+          "start_line": 397,
+          "end_line": 410,
+          "statement_sha256": "9e418e9f67e5d4b48e6f6da710b683c184b373da92e75d037a6f5459246b60fa",
+          "proof_sha256": "66b49ce57060fda8dad7fcd2ba438336a81a63b2230a08b37e829705dae7b740",
+          "declaration_sha256": "0a7c030bcefe8664744a79cf168b00c37efb536d6cccf3439ac25f811c7e515a"
+        },
+        {
+          "name": "incidence_transpose_injective",
+          "kind": "theorem",
+          "start_line": 413,
+          "end_line": 440,
+          "statement_sha256": "62628992ca90d856b87849453a4d3e9ad7457c79a712100cbed2621f9310d873",
+          "proof_sha256": "04eb0930ca18e27d33eeb85e8f07f2463c01da1608503913f0f4e2b83f8a497a",
+          "declaration_sha256": "73b3512c98a716a396c42c39d06f59d9b22d59a6fa1060cdf9cfadfede3c3856"
+        },
+        {
+          "name": "incidence_injective",
+          "kind": "theorem",
+          "start_line": 443,
+          "end_line": 472,
+          "statement_sha256": "e2b0fe4ca47938517f5903ea54b1a9e85923ada4458ccc8dc1be17011b6afa4f",
+          "proof_sha256": "b4dec916df170f313a2356a49cc2b6ae501f0db88bed0ef0f340b07ec756ecd7",
+          "declaration_sha256": "486ab2eb1c87f619eb0a42d7423edf7331c5fb6c940f915cfddab0b8657e0414"
+        },
+        {
+          "name": "disjointness_system_injective",
+          "kind": "theorem",
+          "start_line": 475,
+          "end_line": 497,
+          "statement_sha256": "c0aab4b856aab34a895eb7bf59a6ac2205c168db67c564d229f42efbbee02612",
+          "proof_sha256": "0f6bc85873e185c52d30b51daaf6d6c27a3a9374f9ef1cd29b00c6aa1d6f9de1",
+          "declaration_sha256": "6bc97c817eb4e436c9938c3038770cd182dce4b25cf5d3ed0c53340407e1b376"
+        },
+        {
+          "name": "theorem_3_2_1_anf_support_complement",
+          "kind": "theorem",
+          "start_line": 505,
+          "end_line": 624,
+          "statement_sha256": "1b92fe275d3c10b801ca6aceffb3d44cd9bd64f49374ac732ae49265d69b642e",
+          "proof_sha256": "bae18d7c50e9f2901c2e61aa4e3d235a319637029fa0e833c05957daf50bedba",
+          "declaration_sha256": "9050abea5af34bb48d77345032963ee2089a40bee2fa839a01999f27f15ec87a"
+        },
+        {
+          "name": "theorem_3_1_full",
+          "kind": "theorem",
+          "start_line": 630,
+          "end_line": 644,
+          "statement_sha256": "aa39a86a3f46ffa7667d49077763ae0500900a0d0d2068aa1b93e3521c899cd9",
+          "proof_sha256": "70091ced95cdf3a1ee9cd313a4a4ce74876c1898d853768cb6fd978a8bcf3fc4",
+          "declaration_sha256": "b0db21b889c8619a9a1fa879d37a19c7ce60e937d5160c0ff48e0f0e7e1a1f30"
+        }
+      ]
+    },
+    {
+      "path": "Theorem3_2.lean",
+      "sha256": "075f438d402d7c51a1008876ef956ef9b79bba81ce0be2e7c1ab70e72b0c5a4c",
+      "lines": 595,
+      "declarations": [
+        {
+          "name": "mono_empty",
+          "kind": "theorem",
+          "start_line": 22,
+          "end_line": 24,
+          "statement_sha256": "ff04d9e73053d32534c3e04d3dea0f94c96bbe4cb379004955e4a18950236298",
+          "proof_sha256": "a61395588418fcb7755e95aed634b3eca0daf4505a20e4058e375b3f53004593",
+          "declaration_sha256": "3f257827ea009a8a3fa6f2696570f177dfc759907e197a3f1f1d03d9cadaeef0"
+        },
+        {
+          "name": "powerset_card_zmod2",
+          "kind": "theorem",
+          "start_line": 26,
+          "end_line": 36,
+          "statement_sha256": "1650683df294841e3bc4e687871ebff404b58bc80837d7a41e7a1db58c30f3f6",
+          "proof_sha256": "8ee571a27bd57f12432eea399d58ee7b7727262fee5436a2b515a8fc447d4d3a",
+          "declaration_sha256": "e3e168d9f349ae8d1885cbb4d039958265301f02d4d3a8e0a18a117205ae7cf5"
+        },
+        {
+          "name": "card_interval_eq_powerset_sdiff",
+          "kind": "lemma",
+          "start_line": 38,
+          "end_line": 71,
+          "statement_sha256": "ac0306ea5098f235eb0fe782eba748a53487e8bc8415dfa524a8bd5c6378a5f3",
+          "proof_sha256": "a9e1e14b3da1e241c15142c3ce6e2f0242ac8fdbc359995d9494f0d382143d29",
+          "declaration_sha256": "a88337d729f2d611cf8aa60c03fa67de6b4b52b14bad468e93b5a436a2247c09"
+        },
+        {
+          "name": "anfCoeff_zero",
+          "kind": "lemma",
+          "start_line": 77,
+          "end_line": 78,
+          "statement_sha256": "07c8bdcb2b17d986e8717ea1f0a8cf905b41deb226e51513055f6024f6f05b65",
+          "proof_sha256": "ecd1b9c4025d6827d06534728021aa183fc66a5150711eab46b796ab4a01936d",
+          "declaration_sha256": "dbd5fddd54d83e0d2def1f57bf483c2a9319f9d939dfda05ef5caa74e1cbbb22"
+        },
+        {
+          "name": "anfCoeff_add",
+          "kind": "lemma",
+          "start_line": 80,
+          "end_line": 82,
+          "statement_sha256": "22937f34dd5c9b924cfcb72ebca317d5edc911f38d7445d6ffe04f78e5fa8196",
+          "proof_sha256": "d1f23f5dec0e96faa26d90c36c0fb1c5557d546712aa7b26db902f16bbdbdcda",
+          "declaration_sha256": "14234a932c4ea0d98017c82a2cbb842ef7320e779acfd6a77f765dd14513d293"
+        },
+        {
+          "name": "anfCoeff_smul",
+          "kind": "lemma",
+          "start_line": 84,
+          "end_line": 86,
+          "statement_sha256": "0811885fb05b395f89d33dd133ede5759f2c20a0fb8af561e57f60e733e6bb7d",
+          "proof_sha256": "88553fa71e345b73118aa6b46d048a46f43d0bf7b8e1c56d9b3522348c715110",
+          "declaration_sha256": "600ff00873181fda7b6ff9997727ec51e41f5d83d86685c3e6461b58a0a1e85c"
+        },
+        {
+          "name": "anfCoeff_sum",
+          "kind": "lemma",
+          "start_line": 88,
+          "end_line": 94,
+          "statement_sha256": "db56e3a45219ce11fdc524c661b8e2d5166ddc510a351340bdd61350fc589c91",
+          "proof_sha256": "720ed64cf67ee8a3be58e936631cc9d64d6c338dc04c353a9cab407639405580",
+          "declaration_sha256": "2fe188a5d9aa5b93c150ee535f625832dc3908a853b1abfb9719b3d94d11dabe"
+        },
+        {
+          "name": "anfCoeff_mono",
+          "kind": "theorem",
+          "start_line": 96,
+          "end_line": 115,
+          "statement_sha256": "9d50f65eec9a5fbdb05c2f26bca630e45a7a0b30c34e120d22ebec936da842f1",
+          "proof_sha256": "3f5bd2394524b0d59eab8bea0d9bbbdb7d740cda1138d5eca0c284683dc1a773",
+          "declaration_sha256": "b5e5a1c6225584d1b6a667018d046dc5764eec2cc9fe02f151ff812c6536778a"
+        },
+        {
+          "name": "anf_expansion",
+          "kind": "theorem",
+          "start_line": 117,
+          "end_line": 169,
+          "statement_sha256": "1fedb32ac988f282c8ce2618d82914fd07a667fa37cee84f03ad3745fefc3d70",
+          "proof_sha256": "3839b3b05395d767d6b3130ba0f133f187d8005cad95ada082244f77149a7917",
+          "declaration_sha256": "611ab3fd24cc1e438d73ff0eb7fe9cde1dfb3cc33a569eb5e1ec4bd42991698f"
+        },
+        {
+          "name": "mono_mem_monoSpan",
+          "kind": "theorem",
+          "start_line": 174,
+          "end_line": 176,
+          "statement_sha256": "c474c5ec76c9f6ebb3afc11efaa972f6b5b4b3f28881a91e6ce2b09997469dbb",
+          "proof_sha256": "e86e78f020af390af6a37b520f0e7263eedfb133d16bc46ad92c2c499a82f587",
+          "declaration_sha256": "702f63f1d891f8e52343c54b1e5697df3e93ae6ef1857cd7982e511533e91c8f"
+        },
+        {
+          "name": "monoSpan_eq_anfSupportSubmodule",
+          "kind": "theorem",
+          "start_line": 184,
+          "end_line": 200,
+          "statement_sha256": "b1cd68bb030aa53ae8778a5d3c27af7912ba4bed854a24a03c5d5d04bad3c591",
+          "proof_sha256": "c33fff6dfc154f72ead1e9a918dc9c2c674a1215b0157241749de6cfb423a858",
+          "declaration_sha256": "9c53b9ddcdbc420b1b95826004ca77f0c6dfdeb76649f3a24643db9c24211be7"
+        },
+        {
+          "name": "mem_monoSpan_iff",
+          "kind": "theorem",
+          "start_line": 202,
+          "end_line": 205,
+          "statement_sha256": "2b8d0f9aa4f6629b1a7a528d28d716024c563764f9471eb3aa18b1ae22eb000e",
+          "proof_sha256": "4de04c8be71fd4d2241eb1f5a0583b11c82e769622b66718f47dc898e3e71f2b",
+          "declaration_sha256": "5c51b2a87f6079d9b6b92b3aa81e948d84ef0b10d722fcb98e99157d5e3c7f85"
+        },
+        {
+          "name": "finrank_monoSpan",
+          "kind": "theorem",
+          "start_line": 239,
+          "end_line": 241,
+          "statement_sha256": "c307d31e6a315848af3014b490b9d5685c12804db7ac863c9ee84523fff1fa93",
+          "proof_sha256": "efda3677ec38987ea3666034f35a4380ae139791065adcf0bb37555ef2681986",
+          "declaration_sha256": "65b087c83420216aeca054b4798607ea5a1b9e1628e568e6ea87e2004cbf9bab"
+        },
+        {
+          "name": "coeff_finset_sum",
+          "kind": "lemma",
+          "start_line": 244,
+          "end_line": 250,
+          "statement_sha256": "3f33470727f4d170cec42cf342fd1aea04ab8ff685875f265c934f1d0589608c",
+          "proof_sha256": "e0b80ca2d209a35f04695fa48913a556cff9de8cfefefccdfc3f5bc4e4c5c170",
+          "declaration_sha256": "1956fa77777ef1595ad0f68f4a8d9d644e5333a4e1f7a8e96eacb0749b5cd970"
+        },
+        {
+          "name": "theorem_3_2_2_hilbert_palindrome_and_partition",
+          "kind": "theorem",
+          "start_line": 264,
+          "end_line": 331,
+          "statement_sha256": "d329f4404c0457babce745cc608b9f5fe21818d18c84e1509032f6eb3e1d58b7",
+          "proof_sha256": "8d1740df74e8259cd4f46f82547ec32917803d5d365b3e58e69bb09f61efd534",
+          "declaration_sha256": "3620fc4e99b87170066aad235d1f9e799fbf367d8e3ada5af9ad23fba7a79acd"
+        },
+        {
+          "name": "card_eq_sum_blockSlice",
+          "kind": "lemma",
+          "start_line": 363,
+          "end_line": 375,
+          "statement_sha256": "a48f17fcd000e7dee1742d113345b7ad9b0d3757aa34de97e481c1ebd723555e",
+          "proof_sha256": "f7ccfa7a884fd7758dd900e1832b20e60bff262c51d5c91820bd96014e4ad658",
+          "declaration_sha256": "65d09c16c1c61b3ca212b20a7a9a024c27a9d875910e31352660e45427a5ecd3"
+        },
+        {
+          "name": "prod_X_pow_eq_X_pow_sum",
+          "kind": "lemma",
+          "start_line": 377,
+          "end_line": 383,
+          "statement_sha256": "be710d6dbddd6c61981edd11344ef4541f1912baf68f881442e2267c28a5a1ac",
+          "proof_sha256": "1ca472a2ba908f67ed26f82ee749e280e14e70455e0afee3fc7fb0126cb1573a",
+          "declaration_sha256": "5682943fc58d0360a1f9472eec499665c48883da8a1a2fed47c4965b8a314dec"
+        },
+        {
+          "name": "card_fiber_exact_degree_eq_coeff",
+          "kind": "theorem",
+          "start_line": 385,
+          "end_line": 507,
+          "statement_sha256": "da5ffa528039eb20044beee79ccdd6b81bc0880ec7306736449f3ce9e1358794",
+          "proof_sha256": "d9cb4676ca2b08a54e5b45b7e89dc206b7f540387228be3134d5e90cc14a97d7",
+          "declaration_sha256": "7015d74f7b96cbc39babc1da9741c7d03db2a87d80ac8d012f6c7ec4714a3f01"
+        },
+        {
+          "name": "theorem_3_2_3_multigraded_hilbert_quotient_bound",
+          "kind": "theorem",
+          "start_line": 511,
+          "end_line": 590,
+          "statement_sha256": "b8b9cbbf7bbc305077faf1c5f5497c321cde889c5e9aea0299a6eb52f2e15b59",
+          "proof_sha256": "32362dc04d3f6a20df81e6db6a0c52a65a5562a1f5139c033b16b8d421d5c38b",
+          "declaration_sha256": "820eaaf7f4440d21c7370990087c4550fc6035c75ae53dab1cd2eec68f1f70b0"
+        }
+      ]
+    },
+    {
+      "path": "Theorem4_1.lean",
+      "sha256": "56e977909fb17efcc5bd5f15270e3a729f5ee114c51f209bfc579db3879bd9cc",
+      "lines": 954,
+      "declarations": [
+        {
+          "name": "mono_empty",
+          "kind": "theorem",
+          "start_line": 21,
+          "end_line": 23,
+          "statement_sha256": "ff04d9e73053d32534c3e04d3dea0f94c96bbe4cb379004955e4a18950236298",
+          "proof_sha256": "a61395588418fcb7755e95aed634b3eca0daf4505a20e4058e375b3f53004593",
+          "declaration_sha256": "3f257827ea009a8a3fa6f2696570f177dfc759907e197a3f1f1d03d9cadaeef0"
+        },
+        {
+          "name": "finset_prod_apply",
+          "kind": "lemma",
+          "start_line": 25,
+          "end_line": 31,
+          "statement_sha256": "821df469c192f9f172c6872415ba86abe3528998af56bd94919967bbd534eadb",
+          "proof_sha256": "fee259fdcecb3585c7dfe7d2d62eaba81f074e8e423e7a6b0f6e1ab32018fcb0",
+          "declaration_sha256": "105c712424f20fbb19367f8186a24f95769ca20c5c0ec251cd76fb39df969347"
+        },
+        {
+          "name": "finset_sum_apply",
+          "kind": "lemma",
+          "start_line": 33,
+          "end_line": 39,
+          "statement_sha256": "a9c6dddfab93875e554c3d6aa6d5a5deb362867223c80daebd881c102d2f2c01",
+          "proof_sha256": "cbf1019f8647b31900d4234dd233baf6cbb6e76e0b685741e56239ffead1063d",
+          "declaration_sha256": "251d48f9abaff9d31c0ce2d5858fc20d180e7b0b325da010b273f692c9dc3ca6"
+        },
+        {
+          "name": "powerset_card_zmod2",
+          "kind": "theorem",
+          "start_line": 41,
+          "end_line": 51,
+          "statement_sha256": "1650683df294841e3bc4e687871ebff404b58bc80837d7a41e7a1db58c30f3f6",
+          "proof_sha256": "8ee571a27bd57f12432eea399d58ee7b7727262fee5436a2b515a8fc447d4d3a",
+          "declaration_sha256": "e3e168d9f349ae8d1885cbb4d039958265301f02d4d3a8e0a18a117205ae7cf5"
+        },
+        {
+          "name": "lmulMap_apply",
+          "kind": "lemma",
+          "start_line": 61,
+          "end_line": 61,
+          "statement_sha256": "a01e00927ebce6f2747532eeb1d80872b151935b564f3bd2a6ccfaf83e001197",
+          "proof_sha256": "34c31cb1259b37cdb646886488474099af1444d454a9d92fa9c25ce911061dce",
+          "declaration_sha256": "9b98692203122071840970bc9d4dea8e27d394b2d7c53bc329de50c47f751afe"
+        },
+        {
+          "name": "empty_mem_lightSets",
+          "kind": "lemma",
+          "start_line": 76,
+          "end_line": 77,
+          "statement_sha256": "6a2e85d5c48bee7f79261d5f91cc9dda8cb83b1bc73e5e2d7f9957499b27799c",
+          "proof_sha256": "42db934a8827c55dc9cf5ab3629335df3a7ec1678d4da892d87f6034a5066aac",
+          "declaration_sha256": "f29d02e3dc587c0901b055ae2dc3b5b1b60981a06d32444e95ac88ac543c587b"
+        },
+        {
+          "name": "card_lightSets",
+          "kind": "theorem",
+          "start_line": 79,
+          "end_line": 106,
+          "statement_sha256": "c8e747b61b19847836d2ce3e650ea6cb5f4645bdca43efcda193f2bd9170ee7a",
+          "proof_sha256": "1705bf5dc70ac9303b88010a21a4f49dd46b341ce672abcc95edfcd02223a770",
+          "declaration_sha256": "f33428b6f604bfa25ebdb3fd208dc495fd684e091bcc00db965a73b021eedcbb"
+        },
+        {
+          "name": "lightSets_gram_entry",
+          "kind": "lemma",
+          "start_line": 108,
+          "end_line": 131,
+          "statement_sha256": "f1716a93a36689055e123bc4b40c4cc4a43cdf15b2e1c68e92e6d2635d9ebb6f",
+          "proof_sha256": "1f413bbb1da9480e56de938328b084e849cfd05e2663a755a6dd80ac69778f61",
+          "declaration_sha256": "7d780ac2ba89c3d75edc1be461c12ab736a9c8440a6fc0e0146ac754c6d3019a"
+        },
+        {
+          "name": "lightSets_subset_eval_injective",
+          "kind": "theorem",
+          "start_line": 133,
+          "end_line": 158,
+          "statement_sha256": "a0293ec02fff9f910a4ede90c08d63a3d7e5b08a7845892f5472c0400449cd25",
+          "proof_sha256": "ee5f744e895b5947b37128376c1c73f154daeb31c209bd2c36771cfb172d64d3",
+          "declaration_sha256": "07bd613a99d8a838d9f567b4c2d4043d24543f11a371eb3034f682e094f62ace"
+        },
+        {
+          "name": "lightSets_superset_eval_injective",
+          "kind": "theorem",
+          "start_line": 160,
+          "end_line": 186,
+          "statement_sha256": "ffd4b02f9bd1ab7aa78676f0f0bef32a70bfaf1b434a5aa80a2633113433fb83",
+          "proof_sha256": "206e02abc2b2759cd33fbf0dca9b0b6825b0d7d763e690357f6e026e41ade8a9",
+          "declaration_sha256": "9d275700773fb7061043ec235a50f008e274ddad41593d033c1bc205173a75bd"
+        },
+        {
+          "name": "lightSets_disjoint_eval_injective",
+          "kind": "theorem",
+          "start_line": 188,
+          "end_line": 223,
+          "statement_sha256": "e251341073ed7d1b8d04b0226b48beb9503f424b118d1eb6a450b907eea099b7",
+          "proof_sha256": "1cfd5aad6b441057150e0ed4d99298a1ae5f9720fc637edf1119bdd8a6f10977",
+          "declaration_sha256": "ea4e141d9d2d196cb6c2af0a39c0f9a0669b49ee11e96f5676ec2120aed4818d"
+        },
+        {
+          "name": "majSynthMap_apply",
+          "kind": "lemma",
+          "start_line": 236,
+          "end_line": 239,
+          "statement_sha256": "d33ff7bcbcd8ca05583c47ce4cbd3c1fd80437ab15756bd9bd220887f8702e1b",
+          "proof_sha256": "34c31cb1259b37cdb646886488474099af1444d454a9d92fa9c25ce911061dce",
+          "declaration_sha256": "5a1c3d8c7ca84f898a1d118c863860faafa446ad4abc83c9ee23372c3871c820"
+        },
+        {
+          "name": "majSynthMap_eval",
+          "kind": "lemma",
+          "start_line": 241,
+          "end_line": 248,
+          "statement_sha256": "3db73cb25d76403660751abda9072192c85affa3057aea94fd014d1dd99c9cce",
+          "proof_sha256": "243801587d8d7bd8523f74a88aedb2b45b44857d13f8896b2b7595fdc0ec625e",
+          "declaration_sha256": "c81b11b989d091fd9a1a596a9b7f13c55e3835f805edf376d166ecd98c601783"
+        },
+        {
+          "name": "majSynthMap_injective",
+          "kind": "theorem",
+          "start_line": 250,
+          "end_line": 294,
+          "statement_sha256": "428ada63bdb4acef83df335b9786bf8c3bc64295e36a8503b13291e40ada4e71",
+          "proof_sha256": "4bf6660110bfd0f52355ed5aec5b4a5933e0e702f71989f2029700e1bb3a3b73",
+          "declaration_sha256": "b5f498d7f0c915ec42ab807e12277782fd831641587d5d236128c8fc74d8a1b4"
+        },
+        {
+          "name": "majSynthMap_bijective",
+          "kind": "theorem",
+          "start_line": 296,
+          "end_line": 308,
+          "statement_sha256": "b5f20725ded07b7b8bf01c921bcf38295c4fd8d7e0de9a30df9d1e3384fe7e49",
+          "proof_sha256": "526df18e9b1b1f037cfd23583a1bc2b5e0785b260d82079c033e5eca5938b2e6",
+          "declaration_sha256": "fd8d1ddcb997c7d0be73893b16fdcd1b0b34ef1be6fa23953e327702865de614"
+        },
+        {
+          "name": "subSlice_assembleSlices",
+          "kind": "lemma",
+          "start_line": 353,
+          "end_line": 357,
+          "statement_sha256": "92e1abbb8223a598a17d1b307d769981a584a006f919be05645b48d56e3ea566",
+          "proof_sha256": "af2e277bb33b96dd7054ae63274b5447258e492dbe1fbc51fa7eba0b8316df50",
+          "declaration_sha256": "847d501c67eb0754d82aee662eb6fbabc74153f0f909a1445ebfc9123da9e1cc"
+        },
+        {
+          "name": "card_UiterIdx",
+          "kind": "lemma",
+          "start_line": 359,
+          "end_line": 368,
+          "statement_sha256": "3fd58b71825b86a6a1a0189aa4f6b8141a6c44eb73aa2a2e10b0a8c4664397ab",
+          "proof_sha256": "aaf3d1c523a5abfdedf69b2ceecd5915c3c4be6a9eee8a3a0d6baf28742adb8b",
+          "declaration_sha256": "4d28b2ec85b5c8eb8b59e91e7ef58a9ec0f60bc383830c6450a1ffbe6c61ffd4"
+        },
+        {
+          "name": "fullIterVec_eval_factor",
+          "kind": "lemma",
+          "start_line": 370,
+          "end_line": 409,
+          "statement_sha256": "629ef2278a6dd8f4a79aac6ac6fc3a52effdfd21d2fa1043c78751a91e325823",
+          "proof_sha256": "929dcd6924b721aa1707d1e9691f0db4b3249e5f7458731c70f5d281098e47bf",
+          "declaration_sha256": "5a4069cc50a89656c7916928841940da282e577469d0b61ea5a30e4fe9cc3178"
+        },
+        {
+          "name": "tensor_product_injective",
+          "kind": "lemma",
+          "start_line": 411,
+          "end_line": 523,
+          "statement_sha256": "871c4d31f19aa637e48aa916a82af1eedea70258b189ece93c8371bfd597e715",
+          "proof_sha256": "da0fe77f83e73b76df0f3797006909b98a53f552380fdbe9456839df059a2725",
+          "declaration_sha256": "f18b2c3a039cd090551255f0b56a459cf56d064bfb18e94e9437638cac1115e3"
+        },
+        {
+          "name": "fullIterSynthMap_apply",
+          "kind": "lemma",
+          "start_line": 535,
+          "end_line": 536,
+          "statement_sha256": "12f0fc61cf257691be262d1badb12e0050d5f813288ed30cf1f5435e0d86b043",
+          "proof_sha256": "34c31cb1259b37cdb646886488474099af1444d454a9d92fa9c25ce911061dce",
+          "declaration_sha256": "61149fbcaad4dd505bccab1f8b8d47d629e84212933069ac1381650c16a03a69"
+        },
+        {
+          "name": "fullIterSynthMap_injective",
+          "kind": "theorem",
+          "start_line": 538,
+          "end_line": 654,
+          "statement_sha256": "7d0d6ebd466f0b357392f4cf9b8875f9e1d33ba6b48a548270374f1428927709",
+          "proof_sha256": "958616163f53ac93fdb35d2034795acc1c171e637f6ccd47e9056e8b0a298fad",
+          "declaration_sha256": "d525a702bc4b2bfcb0c23732acbe0ef2d9ddcff54be2bc357fc373fb38564482"
+        },
+        {
+          "name": "fullIterSynthMap_bijective",
+          "kind": "theorem",
+          "start_line": 656,
+          "end_line": 681,
+          "statement_sha256": "e766a869cdc89ee2e32476edf455f55d45091a62e0334607cce148c307b32854",
+          "proof_sha256": "0849e3764c863ebe9b0727e4066f32d906708b6db1151eda7cd225ab19f85ef2",
+          "declaration_sha256": "3b5551085c7a88dc11270828532867aac47a165272506d124d9295790601f280"
+        },
+        {
+          "name": "uIterMap_coe_apply",
+          "kind": "lemma",
+          "start_line": 694,
+          "end_line": 696,
+          "statement_sha256": "139d39350763986c7068d03eaf0c3f136711a244e9bebeec1807149c0fd98d84",
+          "proof_sha256": "34c31cb1259b37cdb646886488474099af1444d454a9d92fa9c25ce911061dce",
+          "declaration_sha256": "86772b81a5219ee2281ac40758c7d46f22cff5978c717dce7509461cbc92447e"
+        },
+        {
+          "name": "uIterMap_bijective",
+          "kind": "theorem",
+          "start_line": 698,
+          "end_line": 744,
+          "statement_sha256": "62cde01be2d2b808bced80dc418d19a6e6efe52394e0bb797f46c7d34e409511",
+          "proof_sha256": "4cdb8dd718e6377e7b2474d78f4c6312a4807d910e9684efb6275742f3381c83",
+          "declaration_sha256": "a26952403d43196b16d927f64d04440736ad67d352f4b8e3e5acecb7263de8b3"
+        },
+        {
+          "name": "uIterEquiv_symm_sum",
+          "kind": "lemma",
+          "start_line": 746,
+          "end_line": 753,
+          "statement_sha256": "8dc35d5620ec03237668f7d0b9842ffe3c926bb02db5d4887b6b115277a55167",
+          "proof_sha256": "b769d857bd11219b3f162485021308605a0d8bc66b8af4d2d77b52d75e6a8e0e",
+          "declaration_sha256": "37853c7f495c0ebda056e6599b30ee1d745b8eafc00b96b4f4369f6d312820a9"
+        },
+        {
+          "name": "theorem_4_1_1_iterated_tensor_h_basis",
+          "kind": "theorem",
+          "start_line": 759,
+          "end_line": 821,
+          "statement_sha256": "35f81c46eda5c78f48329cbb6a6b9be118b25c25179447ae527b048a6563c9da",
+          "proof_sha256": "04fd2a6716569d86d38accf19103475966b4bfb4ce007c061d9d48fdf4a1af7e",
+          "declaration_sha256": "e7131c0f69b8cacdda75b4a77be2079d194655ca64e85bc1220baf86049e96bf"
+        },
+        {
+          "name": "theorem_4_1_2_subblock_majority_containment",
+          "kind": "theorem",
+          "start_line": 825,
+          "end_line": 950,
+          "statement_sha256": "892e691e484e3bc8738a00215bc972ff43daa1c378331c0422d21990c78aa93f",
+          "proof_sha256": "88912857673edec7dcaf500a0fdade06a763d5ad5116ff42e9973c94f889085a",
+          "declaration_sha256": "b1535ad54c87b84cbbeeb58b8fa16807acffd95d2836914eb84a9cfee10a370e"
+        }
+      ]
+    },
+    {
+      "path": "Lemmas2_1_to_2_3.lean",
+      "sha256": "7bb52e01add3bad87aa5bcbf38df92b11c04a6edbbd96d69d9a6f9f52d01fc89",
+      "lines": 1342,
+      "declarations": [
+        {
+          "name": "zmod2_eq_zero_or_one",
+          "kind": "lemma",
+          "start_line": 19,
+          "end_line": 22,
+          "statement_sha256": "dd4311df73bbf72a59a1b9e31159a6102beb7d2423dc03bc65b888412c3431f1",
+          "proof_sha256": "fd68f61df4d3bdfa05bda48072c5b47e5369b118c3a440d36d2d5679c1c3db96",
+          "declaration_sha256": "bdc6f1642191a32b00801833ba67ede7bd5a47c4ef1d9fdfbf668ad26242ece9"
+        },
+        {
+          "name": "boolAlg_mul_self",
+          "kind": "theorem",
+          "start_line": 24,
+          "end_line": 28,
+          "statement_sha256": "fb1be20894cd3b14c8ac3cf4337e7725bfb2c3dba00557b7f1dd467c3aedbfca",
+          "proof_sha256": "2b686f87db843c7c329b9e9bf80036eb8e31f20f78e5058b7073b28aa8e39fac",
+          "declaration_sha256": "30112b9b14d41d625bb4a3be0a877819b00e72a82c56c1886869821225dd8a9a"
+        },
+        {
+          "name": "boolAlg_add_self",
+          "kind": "theorem",
+          "start_line": 30,
+          "end_line": 34,
+          "statement_sha256": "6356dc17a4751ecd655d59595dbde06874dab4ad98c64d4a350f2ea3d8dffa03",
+          "proof_sha256": "7c324978376ef73d66eabaeb3bbcfbdfb0cb7295be4f90f6ee7790f3c0642fc5",
+          "declaration_sha256": "0a0fc25138bc250fdb52a08d2e881e1f79304d45d3edd0aabedcbc6d0a0b5501"
+        },
+        {
+          "name": "mono_empty",
+          "kind": "theorem",
+          "start_line": 40,
+          "end_line": 42,
+          "statement_sha256": "ff04d9e73053d32534c3e04d3dea0f94c96bbe4cb379004955e4a18950236298",
+          "proof_sha256": "a61395588418fcb7755e95aed634b3eca0daf4505a20e4058e375b3f53004593",
+          "declaration_sha256": "3f257827ea009a8a3fa6f2696570f177dfc759907e197a3f1f1d03d9cadaeef0"
+        },
+        {
+          "name": "mono_mul_mono",
+          "kind": "theorem",
+          "start_line": 44,
+          "end_line": 47,
+          "statement_sha256": "3034533ab45e1aab68afd1cb09d00c621b4d4157c60e8dc84ff9525e70e5f428",
+          "proof_sha256": "0a5a834048020f79dff449d8ac996931bceff7339ad39d07056a0f43e333b5c7",
+          "declaration_sha256": "0d659145c96a9327ae9fceb40d20c19dcf02c50f45bcf1b4c876abb05fa37463"
+        },
+        {
+          "name": "finset_prod_apply",
+          "kind": "lemma",
+          "start_line": 49,
+          "end_line": 55,
+          "statement_sha256": "d06019cea7ac2195eca2230bc0679fe761dc64ed0ad66b7ce5d41fd2455a16b6",
+          "proof_sha256": "fee259fdcecb3585c7dfe7d2d62eaba81f074e8e423e7a6b0f6e1ab32018fcb0",
+          "declaration_sha256": "d0da2751fb79c0109e4ab03229ad483596856c1a7fc78e626bf024c86de5a4c1"
+        },
+        {
+          "name": "finset_sum_apply",
+          "kind": "lemma",
+          "start_line": 57,
+          "end_line": 63,
+          "statement_sha256": "b5179600eb34e032c1ae7052458f624bb3b7391eb5c7cb65c66c0a0fe9c3d768",
+          "proof_sha256": "cbf1019f8647b31900d4234dd233baf6cbb6e76e0b685741e56239ffead1063d",
+          "declaration_sha256": "da31ee899e734028ac5277e222fef08a10d6a40cdd3712849b5f217c965c2e7e"
+        },
+        {
+          "name": "powerset_card_zmod2",
+          "kind": "theorem",
+          "start_line": 65,
+          "end_line": 75,
+          "statement_sha256": "1650683df294841e3bc4e687871ebff404b58bc80837d7a41e7a1db58c30f3f6",
+          "proof_sha256": "8ee571a27bd57f12432eea399d58ee7b7727262fee5436a2b515a8fc447d4d3a",
+          "declaration_sha256": "e3e168d9f349ae8d1885cbb4d039958265301f02d4d3a8e0a18a117205ae7cf5"
+        },
+        {
+          "name": "card_interval_eq_powerset_sdiff",
+          "kind": "lemma",
+          "start_line": 77,
+          "end_line": 110,
+          "statement_sha256": "ac0306ea5098f235eb0fe782eba748a53487e8bc8415dfa524a8bd5c6378a5f3",
+          "proof_sha256": "a9e1e14b3da1e241c15142c3ce6e2f0242ac8fdbc359995d9494f0d382143d29",
+          "declaration_sha256": "a88337d729f2d611cf8aa60c03fa67de6b4b52b14bad468e93b5a436a2247c09"
+        },
+        {
+          "name": "anfCoeff_zero",
+          "kind": "lemma",
+          "start_line": 116,
+          "end_line": 117,
+          "statement_sha256": "07c8bdcb2b17d986e8717ea1f0a8cf905b41deb226e51513055f6024f6f05b65",
+          "proof_sha256": "ecd1b9c4025d6827d06534728021aa183fc66a5150711eab46b796ab4a01936d",
+          "declaration_sha256": "dbd5fddd54d83e0d2def1f57bf483c2a9319f9d939dfda05ef5caa74e1cbbb22"
+        },
+        {
+          "name": "anfCoeff_add",
+          "kind": "lemma",
+          "start_line": 119,
+          "end_line": 121,
+          "statement_sha256": "22937f34dd5c9b924cfcb72ebca317d5edc911f38d7445d6ffe04f78e5fa8196",
+          "proof_sha256": "d1f23f5dec0e96faa26d90c36c0fb1c5557d546712aa7b26db902f16bbdbdcda",
+          "declaration_sha256": "14234a932c4ea0d98017c82a2cbb842ef7320e779acfd6a77f765dd14513d293"
+        },
+        {
+          "name": "anfCoeff_smul",
+          "kind": "lemma",
+          "start_line": 123,
+          "end_line": 125,
+          "statement_sha256": "0811885fb05b395f89d33dd133ede5759f2c20a0fb8af561e57f60e733e6bb7d",
+          "proof_sha256": "88553fa71e345b73118aa6b46d048a46f43d0bf7b8e1c56d9b3522348c715110",
+          "declaration_sha256": "600ff00873181fda7b6ff9997727ec51e41f5d83d86685c3e6461b58a0a1e85c"
+        },
+        {
+          "name": "anfCoeff_sum",
+          "kind": "lemma",
+          "start_line": 127,
+          "end_line": 133,
+          "statement_sha256": "8a2881755e3da55e827e1726b3a5a10f4494b01fd6e01abe45f8ed5cb3ad4356",
+          "proof_sha256": "720ed64cf67ee8a3be58e936631cc9d64d6c338dc04c353a9cab407639405580",
+          "declaration_sha256": "9802720b49e2a03876e1f4534be434ed4007c8beecf098300f283f9ba4d0f6aa"
+        },
+        {
+          "name": "anfCoeff_mono",
+          "kind": "theorem",
+          "start_line": 135,
+          "end_line": 154,
+          "statement_sha256": "9d50f65eec9a5fbdb05c2f26bca630e45a7a0b30c34e120d22ebec936da842f1",
+          "proof_sha256": "3f5bd2394524b0d59eab8bea0d9bbbdb7d740cda1138d5eca0c284683dc1a773",
+          "declaration_sha256": "b5e5a1c6225584d1b6a667018d046dc5764eec2cc9fe02f151ff812c6536778a"
+        },
+        {
+          "name": "anf_expansion",
+          "kind": "theorem",
+          "start_line": 156,
+          "end_line": 210,
+          "statement_sha256": "1fedb32ac988f282c8ce2618d82914fd07a667fa37cee84f03ad3745fefc3d70",
+          "proof_sha256": "d2e16aa0889d74b5a6a368a856accef1e569bb4b1b88d40850b9aabfa1b37024",
+          "declaration_sha256": "9350cfd1e97941c81bf6080e0417dfd03f03d3e42be46b47f8b46cb2ffaac654"
+        },
+        {
+          "name": "mono_mem_monoSpan",
+          "kind": "theorem",
+          "start_line": 215,
+          "end_line": 217,
+          "statement_sha256": "c474c5ec76c9f6ebb3afc11efaa972f6b5b4b3f28881a91e6ce2b09997469dbb",
+          "proof_sha256": "e86e78f020af390af6a37b520f0e7263eedfb133d16bc46ad92c2c499a82f587",
+          "declaration_sha256": "702f63f1d891f8e52343c54b1e5697df3e93ae6ef1857cd7982e511533e91c8f"
+        },
+        {
+          "name": "monoSpan_eq_anfSupportSubmodule",
+          "kind": "theorem",
+          "start_line": 225,
+          "end_line": 241,
+          "statement_sha256": "b1cd68bb030aa53ae8778a5d3c27af7912ba4bed854a24a03c5d5d04bad3c591",
+          "proof_sha256": "c33fff6dfc154f72ead1e9a918dc9c2c674a1215b0157241749de6cfb423a858",
+          "declaration_sha256": "9c53b9ddcdbc420b1b95826004ca77f0c6dfdeb76649f3a24643db9c24211be7"
+        },
+        {
+          "name": "mem_monoSpan_iff",
+          "kind": "theorem",
+          "start_line": 243,
+          "end_line": 246,
+          "statement_sha256": "2b8d0f9aa4f6629b1a7a528d28d716024c563764f9471eb3aa18b1ae22eb000e",
+          "proof_sha256": "4de04c8be71fd4d2241eb1f5a0583b11c82e769622b66718f47dc898e3e71f2b",
+          "declaration_sha256": "5c51b2a87f6079d9b6b92b3aa81e948d84ef0b10d722fcb98e99157d5e3c7f85"
+        },
+        {
+          "name": "mono_mem_degSubspace",
+          "kind": "lemma",
+          "start_line": 254,
+          "end_line": 256,
+          "statement_sha256": "1a30723cb1ef0e8eadcc6bb41b28abf43c629b5dd5ce7ff8c80724107fd1f02b",
+          "proof_sha256": "6551f721ab96cc6a28ba3cbc57f5c1c5ccea3504b6dd76ec9f0a5598a68c2c84",
+          "declaration_sha256": "368d6e29c3ce23b4f31730652d5cf252e2d391bfdce1d345cbb85bd12571a67d"
+        },
+        {
+          "name": "mem_degSubspace_iff",
+          "kind": "theorem",
+          "start_line": 258,
+          "end_line": 268,
+          "statement_sha256": "af2926b3dc2bdaf80087376294ee6fbf0c88645e97e526e38c1367442ea7b97d",
+          "proof_sha256": "02fc116c95c965c29dbcbb5717f4f71123e8dbac3b69afc8a207e609a9398cd0",
+          "declaration_sha256": "69f73bf200b454eee75fe01d04bafbf56755784363b4979213f558a44a9c2535"
+        },
+        {
+          "name": "degSubspace_mono",
+          "kind": "theorem",
+          "start_line": 270,
+          "end_line": 275,
+          "statement_sha256": "97c06b29a598d509766bcab963f2b7e19221bcb695e85a6c6aeec074bfde044f",
+          "proof_sha256": "94f9e1784a40f5cfe713d376f05b7647286ec72ae38f8b64d37c3d09dab6236c",
+          "declaration_sha256": "d6a9d882b83423d21b921b44af8d7afd30cfde045c901798696d6ea3c491eb77"
+        },
+        {
+          "name": "mul_mem_degSubspace",
+          "kind": "theorem",
+          "start_line": 277,
+          "end_line": 299,
+          "statement_sha256": "d6f12c9883bdcbe07ffbfa5d40098336aa85f12b8bfd5dd081473183b4a2dd40",
+          "proof_sha256": "a24a0ba2747a24ff4609005da09e0eeb9c8ebc3afdebddb668c4f5447ab089e8",
+          "declaration_sha256": "b0673f7510eeb3033d99e6fc4dddbda38d4bd3ec0043a01238a5efbef8f19d47"
+        },
+        {
+          "name": "polyDeg_le_iff",
+          "kind": "theorem",
+          "start_line": 305,
+          "end_line": 319,
+          "statement_sha256": "3b0542d2545bddcaa12b6a95e78d1318c559c52a9380f1e3aca695b8be78d2ca",
+          "proof_sha256": "8a634305a77a26e16f2f89d8187fbcffa5bcb5adc906a7ca0930eb11a0c2cfa6",
+          "declaration_sha256": "865b5579b481d5cf02e7e74c63f1b4d32e311c29ca6e1790f9a706b3f5b843c7"
+        },
+        {
+          "name": "blockSlice_assembleBlocks",
+          "kind": "lemma",
+          "start_line": 341,
+          "end_line": 344,
+          "statement_sha256": "ea9833a61f2800017eaa27a5d822af2b529141bc59dd63d18736b8e9b1c17ab5",
+          "proof_sha256": "bd2e70a2afaf6ef3719e52655050c950a55c55b4fa717aedbb962c20b7ddd657",
+          "declaration_sha256": "0b2f6349d1058efb88a73ff465130bb04f77323a7077b9158eaacd5266344a40"
+        },
+        {
+          "name": "blkSynthMap_apply",
+          "kind": "lemma",
+          "start_line": 364,
+          "end_line": 365,
+          "statement_sha256": "eb3caf3b41f6c6b9319d4b46c361b3c8ce1211045d8f7de1faa5ffc9ff138fec",
+          "proof_sha256": "34c31cb1259b37cdb646886488474099af1444d454a9d92fa9c25ce911061dce",
+          "declaration_sha256": "7280364fbf80624e024b116c9ad1f6204766a53e7607840726c5dedbd9c71e9c"
+        },
+        {
+          "name": "tensorVec_eq_prod_block",
+          "kind": "lemma",
+          "start_line": 372,
+          "end_line": 408,
+          "statement_sha256": "ad496b0f9bf5584245b37116e9206af8f020817bfd7734160dad787bd3148173",
+          "proof_sha256": "1fa83a2353545335f51401e883c2b52b8a52c2d62194d38689c0865342f755f4",
+          "declaration_sha256": "561bbab2790c02fc253de80eb4121823bb5087b63160629a322e680f980c9023"
+        },
+        {
+          "name": "tensorSynthMap_apply",
+          "kind": "lemma",
+          "start_line": 421,
+          "end_line": 423,
+          "statement_sha256": "bddfa32851394b6bce06cf8aceb7f0dc63e0ee64b1b04e603fa7856c419a15bd",
+          "proof_sha256": "34c31cb1259b37cdb646886488474099af1444d454a9d92fa9c25ce911061dce",
+          "declaration_sha256": "317647b2527c85907285e15c2ed03671592531b7326c491f44f39732fa1ea69c"
+        },
+        {
+          "name": "tensorSynthMap_injective",
+          "kind": "theorem",
+          "start_line": 427,
+          "end_line": 599,
+          "statement_sha256": "95170b4411a0831bcfc452f6cda9a553810c892b28ff60ac8d1762945fad7940",
+          "proof_sha256": "55632de0586936a70cc2ac7e30d7748ca2117198a6dd2327875edb654f53d8c8",
+          "declaration_sha256": "f9b3aa8e57dd548b0a551bc79ee5226861f57332c3aa9121ff8ab9bfc815d66f"
+        },
+        {
+          "name": "tensorSynthMap_bijective",
+          "kind": "theorem",
+          "start_line": 601,
+          "end_line": 638,
+          "statement_sha256": "0cf05531234f066761beef3130f68270e24f32aeba9e09070e18dc802ea85c16",
+          "proof_sha256": "3e4841b148a02c29caec3c52dd3450a2d04e6c2107e7ea80893196eb2b3f997e",
+          "declaration_sha256": "a26baa132705b9dc925368f3a985137126e34b136ddc593fe9ddd70ef7ae0643"
+        },
+        {
+          "name": "yCoeffPoly_zero",
+          "kind": "lemma",
+          "start_line": 646,
+          "end_line": 651,
+          "statement_sha256": "034df93b72a3d4d31ed97e1aec1b37a652998f2417178f07835cd5b2ee680da5",
+          "proof_sha256": "4badeeebdbb9e03cf2a3d0dfccb05d39a1d67128565640d15a50dbf8c90c06d8",
+          "declaration_sha256": "a680b5c2c56b796468c0262159e2bd7367adc62014ff7dbd7dd8696daf5c14b5"
+        },
+        {
+          "name": "yCoeffPoly_add",
+          "kind": "lemma",
+          "start_line": 653,
+          "end_line": 660,
+          "statement_sha256": "975db380b7f77fc1625c6c05eed3cf3aaa7ea67c76fd14d2ea619915f48f278e",
+          "proof_sha256": "f90b994a14cd39d908ace2faa9843bcd0c5e487254b83659bc6bdb9819663fcc",
+          "declaration_sha256": "ee55f7c2d872492a699ca13e607f249b5a63561e38daca1d320845d84e3423ea"
+        },
+        {
+          "name": "yCoeffPoly_smul",
+          "kind": "lemma",
+          "start_line": 662,
+          "end_line": 669,
+          "statement_sha256": "f658e5cfe66543e74953464fc7854828d86838501e1695196bb3b1d5d4e39c96",
+          "proof_sha256": "94e3b64153bea5de5be10a052f0e49c014df812f277e6b559bd6a95912006de8",
+          "declaration_sha256": "bd0ec7b460e6bf30c2ab6c62d634b0a6d029b381dac41f3a9c9e5b024cc4c995"
+        },
+        {
+          "name": "yCoeffPoly_sum",
+          "kind": "lemma",
+          "start_line": 671,
+          "end_line": 681,
+          "statement_sha256": "f2309f004dd5ad05665cc0ddac702380d1a2ea0156160dfc381928599bd1abdc",
+          "proof_sha256": "e819f4af3adac8e9ac72c476f02a61bfb7e5281af80febc8263fde3434497dd5",
+          "declaration_sha256": "ef38c6a630375f920ffad15a28aaae1876d9e7d87eaa49bfb1a8008c2b63e5cd"
+        },
+        {
+          "name": "tensorSynthEquiv_symm_tensorVec",
+          "kind": "lemma",
+          "start_line": 683,
+          "end_line": 697,
+          "statement_sha256": "d2b7effe3e1f034f4e92c788f13b37be9bb7666514c0aec3014cdfd59f1ddef8",
+          "proof_sha256": "d06cb88b81c773b7eb2e1761cd7500fedb4095522d8429db16e886520dc36a85",
+          "declaration_sha256": "4af2782a10fcafc10a257992fe388af91e309ac738bed5f0b9cc7e73f408e748"
+        },
+        {
+          "name": "yCoeffPoly_tensorVec",
+          "kind": "lemma",
+          "start_line": 699,
+          "end_line": 721,
+          "statement_sha256": "d4b5e2d3dd30176f9b7eef4eb4f97f18a38e3eb41ff23122b218e81a63ac6d3d",
+          "proof_sha256": "8e9bcf5c0c113ece8f2c3a75479fcdd6ddf7227044e066972ba1aaeebe9129d6",
+          "declaration_sha256": "944a2af630a60f78f12dc393b6d719b82d76f05e3200ce51b539eddfbc6b2bdd"
+        },
+        {
+          "name": "betaDeg_le_iff",
+          "kind": "lemma",
+          "start_line": 729,
+          "end_line": 737,
+          "statement_sha256": "afa7a83da9f15dde3b0d4d9197aad5d933e9a8b0650b824ff51bc1b581d041fc",
+          "proof_sha256": "267253cc0053eb9642f6d89e0b21c53909a017a9bf445481413fdf346a16f871",
+          "declaration_sha256": "94023cba6800ed5513b81bdb394c6b8bc68accd510585814b38e34357ed3663d"
+        },
+        {
+          "name": "lemma_2_1_1_one_not_mem_lifted",
+          "kind": "theorem",
+          "start_line": 761,
+          "end_line": 776,
+          "statement_sha256": "51bcc4a9f79a8e062c1d637b95b1a4df196c1820cc67ea02eb225630973ee2fc",
+          "proof_sha256": "5865afb309b756d27ad58db6cb84dd3ec4b7663b64584e33c9017f1cebe8ec9d",
+          "declaration_sha256": "1e176d8ab4c1f9001ca105511cbc27c201aca12565afe9096eebac6bcefefec0"
+        },
+        {
+          "name": "substGadget_mono",
+          "kind": "lemma",
+          "start_line": 782,
+          "end_line": 797,
+          "statement_sha256": "cebe307e9471c9952f035f1b9bb4c0dec493eaae27fc414f2b957b6ab06fccfd",
+          "proof_sha256": "b9ea9e8677d3c22dfe7d59a1ebd858116ef9267e92e421b9023d1c4cb1f7b49f",
+          "declaration_sha256": "b122215beaefc034fbb7782a9d144b0e753a787701029922e9233efb1593d5c1"
+        },
+        {
+          "name": "substGadget_sum",
+          "kind": "lemma",
+          "start_line": 799,
+          "end_line": 804,
+          "statement_sha256": "b978390bccb78eb0d27f7e00f3d656ce0485139643cfd5e94e1d1a1dacfa91ca",
+          "proof_sha256": "06fd64a9a1345497b76f4eb0367dbce03ac3c264390559bd3456c2af6e74bf9b",
+          "declaration_sha256": "4cc54934915b9c8f9ce98b556a6a8dcc8dd26d0799a888c3970bc8cffb07651f"
+        },
+        {
+          "name": "substGadget_smul",
+          "kind": "lemma",
+          "start_line": 806,
+          "end_line": 807,
+          "statement_sha256": "d516f6f767505860aab6823947829ed3c1f4fce9d2fb2532e769c5413736b05d",
+          "proof_sha256": "142394587820996cf6487b9d01567d5d00745daf2f0f59bfa493115e8595dd41",
+          "declaration_sha256": "35e5a6323897e8e4fa504b037a7d03f7285a3a3a47a6da4e2af41e33b3155ebe"
+        },
+        {
+          "name": "substGadget_add",
+          "kind": "lemma",
+          "start_line": 809,
+          "end_line": 810,
+          "statement_sha256": "06ccfa4b0fa457e9e9496838af26b6ccd3861481d2649bdf7858b9dba7f03f90",
+          "proof_sha256": "142394587820996cf6487b9d01567d5d00745daf2f0f59bfa493115e8595dd41",
+          "declaration_sha256": "9e15b23ef984b07ef53fa804f311b0b8f50c5198e43c13c4486b5ed87a2797a0"
+        },
+        {
+          "name": "substGadget_mul",
+          "kind": "lemma",
+          "start_line": 812,
+          "end_line": 813,
+          "statement_sha256": "17fddff9a2969f4351db6c794882ea670c5be1081ca571b3de18d7d1fb528a0e",
+          "proof_sha256": "142394587820996cf6487b9d01567d5d00745daf2f0f59bfa493115e8595dd41",
+          "declaration_sha256": "45188a5ec63fa4531a5aebc30e47d83f9bd829951c7bd144c5e0594e04f7311e"
+        },
+        {
+          "name": "expansion_in_yCoeffPoly",
+          "kind": "lemma",
+          "start_line": 815,
+          "end_line": 843,
+          "statement_sha256": "782f2db188974ff2d0273bdff38cf500492b7ce4c9c47179355ac94ae7bfb3ca",
+          "proof_sha256": "7ea0184a8d3a67f46d0373c74c55fb5da153d1b7a59ac155d2acb7c52809aa40",
+          "declaration_sha256": "efa1fa160369f3855124f5c9d6ab1df2df8a038be2a0ffcfdc346bc769e23a57"
+        },
+        {
+          "name": "yCoeffPoly_prod_substGadget",
+          "kind": "lemma",
+          "start_line": 845,
+          "end_line": 876,
+          "statement_sha256": "f26fc9483424841c7f96b1d5ced2af5a35f8996674a11ad7838a2c8233d87789",
+          "proof_sha256": "22b2bfdc6d175c3037082c0c21128da872f5d3c36a6af8e1b9f4c5d7e0da4a27",
+          "declaration_sha256": "f89a94ff71af47f7c0c8fe6f7be1a7ca3aa0d1207e248a5cfabee119260a69ae"
+        },
+        {
+          "name": "mul_single_block_step",
+          "kind": "lemma",
+          "start_line": 878,
+          "end_line": 1082,
+          "statement_sha256": "67507cbe39854b0131db9eb181b4d9c394f4c955950f5c5fd8af2a19162c266b",
+          "proof_sha256": "5d850a522bf1a0ff55af001c98d47b0b4716c79bc715416b60db5c9509e30345",
+          "declaration_sha256": "1b6cbc00c121ff54e1757d50275b59445efc1c6eca9cc2ad7ec70ea2b073e85e"
+        },
+        {
+          "name": "mul_mono_step",
+          "kind": "lemma",
+          "start_line": 1084,
+          "end_line": 1114,
+          "statement_sha256": "bd014a48cb4f734049392db5a3eca2ac64ad06fd2bd49b70714cb928ff9739d8",
+          "proof_sha256": "8afcbcc205b6ff533e6d00669c322ce291358fe0136991e70da3f3afdec3e97a",
+          "declaration_sha256": "f088462549b77708f39931ce2c93bedd9514092de1406536b8e83775637cbc27"
+        },
+        {
+          "name": "beta_and_lifted_closure_of_mem_degSubspace",
+          "kind": "lemma",
+          "start_line": 1121,
+          "end_line": 1156,
+          "statement_sha256": "e02c0280d587153b548a38e0129d32e0dd4105f659e290f7f52d56389292e7e0",
+          "proof_sha256": "368fccad30aa0de94e0838fce40a4adc05eff1cf59392114019bff9b87581df0",
+          "declaration_sha256": "605037c55788d7794c162d5db0c19263c2a39ff4ced89521fc270123c29c02f9"
+        },
+        {
+          "name": "lemma_2_1_2_and_3_beta_and_lifted_closure",
+          "kind": "theorem",
+          "start_line": 1158,
+          "end_line": 1169,
+          "statement_sha256": "4e0f45884b1914eb37c2788fd9c8b91fe4d80a348b9bd081d6b9beb142df658a",
+          "proof_sha256": "8ddd4f2c3d4ff0a9e2851d1c2a49a9c591a6561b0f9ce4f592a2ea5b0a88f18b",
+          "declaration_sha256": "8f195b2de07e13eb8a988758b02e7425d31cb62c5eda8addda7437799508d5dc"
+        },
+        {
+          "name": "lemma_2_2_zero_error_rules",
+          "kind": "theorem",
+          "start_line": 1184,
+          "end_line": 1221,
+          "statement_sha256": "521f92799c985cf35ca17be7abf84eae0b018ce53f635185aa529cc69d157286",
+          "proof_sha256": "1f67bb29bf4c556e040ba3f94e4eabc37c416737c67812329521da95efafcf36",
+          "declaration_sha256": "f0322fb8ae6fce41560d3cf190495735d65d183e58598a8a28c3fe9bf1b7b93a"
+        },
+        {
+          "name": "kernel_separation_rank_nullity",
+          "kind": "lemma",
+          "start_line": 1231,
+          "end_line": 1257,
+          "statement_sha256": "257f13300483cfadea5aeb4d0c04e602036ed50c9e16ee6eebcfc795719d8f69",
+          "proof_sha256": "e11dd9340804e5c42b4820ab44242c1df64794060031a6e25bcf22624051c48d",
+          "declaration_sha256": "75baf90ad268f7f0cc6a92599455baa4a70a5bdfebb41097f7bade0d222e9982"
+        },
+        {
+          "name": "lemma_2_3_idempotent_direct_sum_and_kernel_bound",
+          "kind": "theorem",
+          "start_line": 1261,
+          "end_line": 1336,
+          "statement_sha256": "11bc3b638ca071ad395fa28ea042ad3ff478fef502c16726ccf88292de055b36",
+          "proof_sha256": "36f11ea05e60a94fb6630d5fbb48bf9c4aff2b6d2246016d8316268886df3f35",
+          "declaration_sha256": "8ae2c87fcddf39215a1ba47004da80422c12fe7d1088fc1c668ff06501aa4a20"
+        }
+      ]
+    },
+    {
+      "path": "Lemma6_2.lean",
+      "sha256": "22df7429155e5bf3ab7d343442c3e077ab1fc857d9a7d43c5ecb49d37bfa1f29",
+      "lines": 782,
+      "declarations": [
+        {
+          "name": "mono_empty",
+          "kind": "theorem",
+          "start_line": 21,
+          "end_line": 23,
+          "statement_sha256": "ff04d9e73053d32534c3e04d3dea0f94c96bbe4cb379004955e4a18950236298",
+          "proof_sha256": "a61395588418fcb7755e95aed634b3eca0daf4505a20e4058e375b3f53004593",
+          "declaration_sha256": "3f257827ea009a8a3fa6f2696570f177dfc759907e197a3f1f1d03d9cadaeef0"
+        },
+        {
+          "name": "mono_mul_mono",
+          "kind": "theorem",
+          "start_line": 25,
+          "end_line": 28,
+          "statement_sha256": "3034533ab45e1aab68afd1cb09d00c621b4d4157c60e8dc84ff9525e70e5f428",
+          "proof_sha256": "0a5a834048020f79dff449d8ac996931bceff7339ad39d07056a0f43e333b5c7",
+          "declaration_sha256": "0d659145c96a9327ae9fceb40d20c19dcf02c50f45bcf1b4c876abb05fa37463"
+        },
+        {
+          "name": "mem_degSets_iff",
+          "kind": "lemma",
+          "start_line": 33,
+          "end_line": 34,
+          "statement_sha256": "13c0eac1bda9523f5a1bab3683450bc383a97139851cbf30b7e5296bb54e8e0c",
+          "proof_sha256": "8fa78839797980612e8cd396f044f8da41e18614da25f33f1ee891daa14804e3",
+          "declaration_sha256": "2087162a31b099e7ea6396a1d4f799ccdc96849883bcd824267e1d9da93e411d"
+        },
+        {
+          "name": "mono_mem_degSubspace",
+          "kind": "lemma",
+          "start_line": 50,
+          "end_line": 61,
+          "statement_sha256": "1a30723cb1ef0e8eadcc6bb41b28abf43c629b5dd5ce7ff8c80724107fd1f02b",
+          "proof_sha256": "cfa557d5db00d6feb375b42d112e8c17c86d4332ece71ea6e0e7a3f8a9a14e0e",
+          "declaration_sha256": "c8d8c5fc002b9b3ff4444cb096de95de88eae21d0deacb983242c3b52cd50630"
+        },
+        {
+          "name": "one_mem_degSubspace",
+          "kind": "theorem",
+          "start_line": 63,
+          "end_line": 65,
+          "statement_sha256": "7a6c49c0221ac5b6c59678438d6f8d27e5e41828c683408b3f3c72f6ef38a5c1",
+          "proof_sha256": "298d688e76d7c25466523f8ca66d969029466cbf9871f0bd5658e9b1ce05021b",
+          "declaration_sha256": "4fea9dfb2a3616e42a43ae14eab8d7513f2d55bf7aa2c6fbc10b56f0c5d58661"
+        },
+        {
+          "name": "degSubspace_mono",
+          "kind": "theorem",
+          "start_line": 67,
+          "end_line": 72,
+          "statement_sha256": "97c06b29a598d509766bcab963f2b7e19221bcb695e85a6c6aeec074bfde044f",
+          "proof_sha256": "715e11eece7f2a562443d2883b175372a02c308782f66526ca0857dd93b22af3",
+          "declaration_sha256": "211fbf88152720054e9ffe9039087222e99c641b70ca58a605511de52466f878"
+        },
+        {
+          "name": "mul_mem_degSubspace",
+          "kind": "theorem",
+          "start_line": 74,
+          "end_line": 90,
+          "statement_sha256": "d6f12c9883bdcbe07ffbfa5d40098336aa85f12b8bfd5dd081473183b4a2dd40",
+          "proof_sha256": "3637c94fc729f9ce34072aa5f83f073aef47a671ac959ee6814c0fca090beb49",
+          "declaration_sha256": "13b8f7b37d971f0f4f7f49a5cd679b4539afe74a0b7376fe393f25ba5c654911"
+        },
+        {
+          "name": "var_mem_degSubspace_one",
+          "kind": "theorem",
+          "start_line": 92,
+          "end_line": 98,
+          "statement_sha256": "3a093d4f61555801406096462301b9000a67a81689136f38e0f62f1f6b1742e2",
+          "proof_sha256": "a44851513e33280aabadfaa79cfc981347120ddb879c0587a8db18bb18168694",
+          "declaration_sha256": "b55246f4a78268a0bfe349355944109eaab58e1b98458deb6e1612084c659816"
+        },
+        {
+          "name": "prod_mem_degSubspace",
+          "kind": "theorem",
+          "start_line": 100,
+          "end_line": 112,
+          "statement_sha256": "4ada3aff9a3ac815fcb26ff67891c8518442c3acc6ad8a594251722192f92e20",
+          "proof_sha256": "a06715b3c1a19ea93b135fe15fd8998d606d71f668a70837c70e041bd282a80a",
+          "declaration_sha256": "4e801166c18800907e9e7a29d7379b5e273bce89a2e7c11d617e324e3538f69c"
+        },
+        {
+          "name": "litTruePoly_eval",
+          "kind": "theorem",
+          "start_line": 134,
+          "end_line": 148,
+          "statement_sha256": "e054950608d2b5bc6c1cc3948e51cc1f48532520bce3e216effd46471f1840b4",
+          "proof_sha256": "4c150c9c41d1f70bfedb15b9efdf72c135a330c096ffeb4e80d13c30befcf9f8",
+          "declaration_sha256": "a51423374339d9a369bb6d2087cfd405ad53d8b92b5c5bb476a59da108e9b0f9"
+        },
+        {
+          "name": "litTruePoly_mem_degOne",
+          "kind": "theorem",
+          "start_line": 150,
+          "end_line": 156,
+          "statement_sha256": "aff67e965f1f80389664dfbc97d1eaacd6eeb05e9714ff01b2e42a760f622d4f",
+          "proof_sha256": "ee902e3a11d3c531fdf056faf45a6a219f1ce13931042cf7d7a2e6a8c1f4f5cf",
+          "declaration_sha256": "2b60408be3ae65b588c7a5efd97d405e4fb13fd487f913536e3fdc0f20cb0223"
+        },
+        {
+          "name": "pathPoly_nil",
+          "kind": "lemma",
+          "start_line": 195,
+          "end_line": 197,
+          "statement_sha256": "d82c041480ada698d764edd55529a17fe0dd36312cd746c1f7d65c3ae1c3b149",
+          "proof_sha256": "10d6ac55955f9501d59b5cb60a12857b1e3d0c694cb68c1812cd1af2afb054dd",
+          "declaration_sha256": "bd9a2ae9235f7cb853c1d0a4cefe914540d5e749dd8aac6c8dd68e6d768e9e39"
+        },
+        {
+          "name": "pathPoly_cons",
+          "kind": "lemma",
+          "start_line": 198,
+          "end_line": 199,
+          "statement_sha256": "7533a2328b582d2276a146b6ebe28c4b8e3275cd0bb5b85d7fc8b667138b8533",
+          "proof_sha256": "34c31cb1259b37cdb646886488474099af1444d454a9d92fa9c25ce911061dce",
+          "declaration_sha256": "ea8fd6893120243287802b0fd5c24e3a7c51059a62235d6125925d1c3e5cec01"
+        },
+        {
+          "name": "pathPoly_eval_eq_ite",
+          "kind": "theorem",
+          "start_line": 201,
+          "end_line": 207,
+          "statement_sha256": "5c3b471bff522bab26765ab7dd17d7f3d55fcf81689b9cd80ef664500a0a83f5",
+          "proof_sha256": "d4d12fdd4736fc1a4c4d7c3c56fbc0ae1e697ad9667ec51cc9b51bb05be980df",
+          "declaration_sha256": "869f0ac897266f8cb1b133a9e4f18e0aa307af7a6454e5529f7115d95957ceca"
+        },
+        {
+          "name": "pathPoly_mem_degSubspace",
+          "kind": "theorem",
+          "start_line": 209,
+          "end_line": 217,
+          "statement_sha256": "009dd5663f0fc11406c56e88561d6f67351035340bc37ff5770dd459762598ee",
+          "proof_sha256": "2c91cbb9ef085ceaf8ee80e27637d20136fc4ec3c5b55002e6fe612efd258d2a",
+          "declaration_sha256": "29e484c442ca9f07f9f93e254224e4d7f6e6b421c0388102b691db7c55bcbaa1"
+        },
+        {
+          "name": "list_sum_mul_left",
+          "kind": "lemma",
+          "start_line": 222,
+          "end_line": 227,
+          "statement_sha256": "b9d009163efc29bced921c0ed9370d61770cfd2bc7ca58c67ad58c7fa9194f49",
+          "proof_sha256": "c2d1ca032c5a755a07be6ffbd940c51dd8fc1bbf8afc6612b8826c7f9e2eab24",
+          "declaration_sha256": "8f2886226163e993eaa3d813ba6238c38bdc705513d9972f5a4f40e1872b6f76"
+        },
+        {
+          "name": "map_pathPoly_prepend",
+          "kind": "lemma",
+          "start_line": 229,
+          "end_line": 236,
+          "statement_sha256": "1af6cff34c1a6bdbb11ed81c36841e83ad9c9b19db1d568be1b7605f3e33ec3e",
+          "proof_sha256": "7476a02c2f076d2e968a4ab39cbb9fcdf37adbbe1ea015856f05856b1885d208",
+          "declaration_sha256": "69a48ca51ad54f971e22af33cf14a9e4c7cdc556ee358d0b35f0f82154b5ab88"
+        },
+        {
+          "name": "compiledFalsityPoly_branch",
+          "kind": "theorem",
+          "start_line": 238,
+          "end_line": 243,
+          "statement_sha256": "4120cccf32967c7dd5a76f2438ee051bdd63a0e95a118360be77e6c86808ff68",
+          "proof_sha256": "41d1612ecab0c8cd6283615bc5e5717689012cdbcdb800fdc3c25f16c8ee3e64",
+          "declaration_sha256": "3d8ba0848eaae39dec656ba57d5bfaaaa324a77530bc9c507d7ff6d66ffdb6d7"
+        },
+        {
+          "name": "compiledFalsityPoly_eq_eval_not",
+          "kind": "theorem",
+          "start_line": 245,
+          "end_line": 275,
+          "statement_sha256": "c7b87cdccc241cf3aab65d91e76721696ae500b2666744964bdc29c87595eeb5",
+          "proof_sha256": "58937be69b875118f738dc7fd1dc08beb667180a4448d5c23919d7fddc67c10b",
+          "declaration_sha256": "4e2ceae3a10e626aa5fd3c6d153b8df893e5930f3a2f663d7dd0b976efb9bb1d"
+        },
+        {
+          "name": "zeroLeaves_length_le_depth",
+          "kind": "theorem",
+          "start_line": 277,
+          "end_line": 299,
+          "statement_sha256": "d5bc846d588b8145d6def36e2d49c4facfa716156b91ca66b51f3395f0a49139",
+          "proof_sha256": "3b4af40eecb7226aaa123efa6c8ab09fe5ce1deb86b33be63380b99871d1b8ed",
+          "declaration_sha256": "8f662103fd371e4015d55da0805caa3d3c15982bc8cc0897c685254de81b4d88"
+        },
+        {
+          "name": "list_sum_mem_degSubspace",
+          "kind": "lemma",
+          "start_line": 301,
+          "end_line": 313,
+          "statement_sha256": "124b9aff38c3030d60e65c9bfe06b1e3a0297ac423a9d6e5e66dbc0cd68ec107",
+          "proof_sha256": "a8628ff8458ea11052c1fe3e28099d1b2222302bde08e7888c59e628f101176d",
+          "declaration_sha256": "1e73848583b9dba75e97eccf2ab867de8bc8fe352b9e43df7fbea229c3e9cf94"
+        },
+        {
+          "name": "compiledFalsityPoly_mem_degSubspace",
+          "kind": "theorem",
+          "start_line": 315,
+          "end_line": 320,
+          "statement_sha256": "5d0a022b9941ee08fb0b738a1d6ea0a95305e8691ff4ebc2053b0f676f0c2ee7",
+          "proof_sha256": "4231649384f4a818ff8e4f155b289d264c064d35b871053be1f43c480ea58a5a",
+          "declaration_sha256": "4a5a38d8051d8fd08ede7d6f3659f1d2b952d7e5a8cc7644bd81bebc4030b510"
+        },
+        {
+          "name": "branchOnVars_nil",
+          "kind": "lemma",
+          "start_line": 346,
+          "end_line": 350,
+          "statement_sha256": "3f5c0f1fab4b74a35c7dae8bcd42e55a6d881e2dc15be48731f632c1256d7515",
+          "proof_sha256": "10d6ac55955f9501d59b5cb60a12857b1e3d0c694cb68c1812cd1af2afb054dd",
+          "declaration_sha256": "425c0849a872b6b1b4ecbafda19f33a633dd536f09869374e83711fe7958fe5f"
+        },
+        {
+          "name": "branchOnVars_cons",
+          "kind": "lemma",
+          "start_line": 351,
+          "end_line": 359,
+          "statement_sha256": "a40b8724b6570f5786d7de4cf16f3195db1d307172b1fd774a566eb3903f0937",
+          "proof_sha256": "34c31cb1259b37cdb646886488474099af1444d454a9d92fa9c25ce911061dce",
+          "declaration_sha256": "c7566be63693de980bc481a2fa4a406d046b9c24af95b2874649bc507112e20f"
+        },
+        {
+          "name": "branchOnVars_valid",
+          "kind": "lemma",
+          "start_line": 386,
+          "end_line": 474,
+          "statement_sha256": "dba08e51d198ab51783c6589007a52b69aa92ac56890ef6f84e7629dd56801ba",
+          "proof_sha256": "7e66ea2943d7dc33d9ad334eaeb84691cae6b97b767338048492055119259665",
+          "declaration_sha256": "6a8101799179a0ea67d524c6aa208e7a5b108aca32d8169a41c593dc1a8ebdc7"
+        },
+        {
+          "name": "subtreeValid_of_find_none",
+          "kind": "lemma",
+          "start_line": 476,
+          "end_line": 512,
+          "statement_sha256": "b215f7e969f1916ac75a2f60251c301abf180ffbe33b94e3642798dac57e13b2",
+          "proof_sha256": "0a6f7d6b1e7f857500a29173ac390ce354882f9531435463174c959e654d9312",
+          "declaration_sha256": "b1ed5185aab71049e2a61ec0adf3db75759c3cf1fb0b9f7e13f9f00cf26adff4"
+        },
+        {
+          "name": "subtreeValid_of_unqueried_nil",
+          "kind": "lemma",
+          "start_line": 514,
+          "end_line": 570,
+          "statement_sha256": "4e747de266dce66acd2df6c5497c96d98412a1ae42324ffcc368093ef768815e",
+          "proof_sha256": "dc8a89cd52d7f8145daf3bfe060d408fc0aa5bc64ef32f8070563368c011b8de",
+          "declaration_sha256": "775ce04469f912376cc4af62b493b328465ac51136f3ded67ab815b5f9bca410"
+        },
+        {
+          "name": "buildCanonicalAux_valid",
+          "kind": "lemma",
+          "start_line": 572,
+          "end_line": 652,
+          "statement_sha256": "1ec2d9f394fd7dbd95e3546ac4a2ac2bc356a61899fe2ff23999bbb349b21286",
+          "proof_sha256": "e48c768c3c947d83ed2a9cc01cfa758a5716a3e81dd6622b13cb80f1a82f6598",
+          "declaration_sha256": "ebba9fcf9143d5ccd49cd6bf2a5c44bb7543ab2437a0f730640e49841d9f1a52"
+        },
+        {
+          "name": "canonicalDT_valid",
+          "kind": "theorem",
+          "start_line": 654,
+          "end_line": 656,
+          "statement_sha256": "2569f4d80edce5223a4914a3db388429a6d167df0113393ed73ac7e6e6919b56",
+          "proof_sha256": "a03b426ae30def18083c4011ea1fc939e1f428819c6f8f50439e3441526b531e",
+          "declaration_sha256": "cb3a547610d70226b80c9a093cbcdb1fb5242d9e88e9ca28ba792bc0dac75ba3"
+        },
+        {
+          "name": "lemma_6_2_1_canonical_dt_compilation_and_elim",
+          "kind": "theorem",
+          "start_line": 665,
+          "end_line": 692,
+          "statement_sha256": "101fe8e45892801aa719309dec703ae48a04c0bc150e3a7c90e9239ca62cc64f",
+          "proof_sha256": "9859c7822b668687572a0acbf4072f1612903b446d5be9b1344898a5a820af14",
+          "declaration_sha256": "82f9c27a5f98616645d3c07f67b01367650ddeefae581ce27ddb14fc30bff735"
+        },
+        {
+          "name": "lemma_6_2_2_canonical_dt_witness_and_intro",
+          "kind": "theorem",
+          "start_line": 697,
+          "end_line": 747,
+          "statement_sha256": "ea6f873b00aa8a3ede45738da9cafe1f43aeb141fcf8b7e2d938d7c1f795da0f",
+          "proof_sha256": "9d61ff1340ed83b28a794382c6bc6f101ddf3aa9b2c2dd4c80256f4e39675c86",
+          "declaration_sha256": "23db0312fe918938b67eabe7ab8258da10689d8dbc0b9fab1c144d7f014752cf"
+        },
+        {
+          "name": "lemma_6_2_3_mixed_layer2_degree",
+          "kind": "theorem",
+          "start_line": 751,
+          "end_line": 778,
+          "statement_sha256": "eb4766bfe7980239ce109e99f3a21c2ebb9ae077eb67be97047ab1fa220f096f",
+          "proof_sha256": "8c4d94273a798e8a01963dbd7352e47f196e852cb5c3fa9575c847e70de70a93",
+          "declaration_sha256": "501ae77638b53038a8bc074688f2d9fece0e5bd5f52eb5b9ee7c79e1252be14d"
+        }
+      ]
+    },
+    {
+      "path": "Theorem7_1.lean",
+      "sha256": "bbd64e7d9bee2ea2c9db2352e69d600d647ebf6e9529c9f70127930de2592b5e",
+      "lines": 815,
+      "declarations": [
+        {
+          "name": "mono_empty",
+          "kind": "theorem",
+          "start_line": 21,
+          "end_line": 23,
+          "statement_sha256": "ff04d9e73053d32534c3e04d3dea0f94c96bbe4cb379004955e4a18950236298",
+          "proof_sha256": "a61395588418fcb7755e95aed634b3eca0daf4505a20e4058e375b3f53004593",
+          "declaration_sha256": "3f257827ea009a8a3fa6f2696570f177dfc759907e197a3f1f1d03d9cadaeef0"
+        },
+        {
+          "name": "mono_mul_mono",
+          "kind": "theorem",
+          "start_line": 25,
+          "end_line": 28,
+          "statement_sha256": "3034533ab45e1aab68afd1cb09d00c621b4d4157c60e8dc84ff9525e70e5f428",
+          "proof_sha256": "0a5a834048020f79dff449d8ac996931bceff7339ad39d07056a0f43e333b5c7",
+          "declaration_sha256": "0d659145c96a9327ae9fceb40d20c19dcf02c50f45bcf1b4c876abb05fa37463"
+        },
+        {
+          "name": "powerset_card_zmod2",
+          "kind": "theorem",
+          "start_line": 30,
+          "end_line": 40,
+          "statement_sha256": "1650683df294841e3bc4e687871ebff404b58bc80837d7a41e7a1db58c30f3f6",
+          "proof_sha256": "8ee571a27bd57f12432eea399d58ee7b7727262fee5436a2b515a8fc447d4d3a",
+          "declaration_sha256": "e3e168d9f349ae8d1885cbb4d039958265301f02d4d3a8e0a18a117205ae7cf5"
+        },
+        {
+          "name": "card_interval_eq_powerset_sdiff",
+          "kind": "lemma",
+          "start_line": 42,
+          "end_line": 75,
+          "statement_sha256": "ac0306ea5098f235eb0fe782eba748a53487e8bc8415dfa524a8bd5c6378a5f3",
+          "proof_sha256": "a9e1e14b3da1e241c15142c3ce6e2f0242ac8fdbc359995d9494f0d382143d29",
+          "declaration_sha256": "a88337d729f2d611cf8aa60c03fa67de6b4b52b14bad468e93b5a436a2247c09"
+        },
+        {
+          "name": "anfCoeff_zero",
+          "kind": "lemma",
+          "start_line": 81,
+          "end_line": 82,
+          "statement_sha256": "07c8bdcb2b17d986e8717ea1f0a8cf905b41deb226e51513055f6024f6f05b65",
+          "proof_sha256": "ecd1b9c4025d6827d06534728021aa183fc66a5150711eab46b796ab4a01936d",
+          "declaration_sha256": "dbd5fddd54d83e0d2def1f57bf483c2a9319f9d939dfda05ef5caa74e1cbbb22"
+        },
+        {
+          "name": "anfCoeff_add",
+          "kind": "lemma",
+          "start_line": 84,
+          "end_line": 86,
+          "statement_sha256": "22937f34dd5c9b924cfcb72ebca317d5edc911f38d7445d6ffe04f78e5fa8196",
+          "proof_sha256": "d1f23f5dec0e96faa26d90c36c0fb1c5557d546712aa7b26db902f16bbdbdcda",
+          "declaration_sha256": "14234a932c4ea0d98017c82a2cbb842ef7320e779acfd6a77f765dd14513d293"
+        },
+        {
+          "name": "anfCoeff_smul",
+          "kind": "lemma",
+          "start_line": 88,
+          "end_line": 90,
+          "statement_sha256": "0811885fb05b395f89d33dd133ede5759f2c20a0fb8af561e57f60e733e6bb7d",
+          "proof_sha256": "88553fa71e345b73118aa6b46d048a46f43d0bf7b8e1c56d9b3522348c715110",
+          "declaration_sha256": "600ff00873181fda7b6ff9997727ec51e41f5d83d86685c3e6461b58a0a1e85c"
+        },
+        {
+          "name": "anfCoeff_sum",
+          "kind": "lemma",
+          "start_line": 92,
+          "end_line": 98,
+          "statement_sha256": "8a2881755e3da55e827e1726b3a5a10f4494b01fd6e01abe45f8ed5cb3ad4356",
+          "proof_sha256": "720ed64cf67ee8a3be58e936631cc9d64d6c338dc04c353a9cab407639405580",
+          "declaration_sha256": "9802720b49e2a03876e1f4534be434ed4007c8beecf098300f283f9ba4d0f6aa"
+        },
+        {
+          "name": "anfCoeff_mono",
+          "kind": "theorem",
+          "start_line": 100,
+          "end_line": 119,
+          "statement_sha256": "9d50f65eec9a5fbdb05c2f26bca630e45a7a0b30c34e120d22ebec936da842f1",
+          "proof_sha256": "3f5bd2394524b0d59eab8bea0d9bbbdb7d740cda1138d5eca0c284683dc1a773",
+          "declaration_sha256": "b5e5a1c6225584d1b6a667018d046dc5764eec2cc9fe02f151ff812c6536778a"
+        },
+        {
+          "name": "anf_expansion",
+          "kind": "theorem",
+          "start_line": 121,
+          "end_line": 173,
+          "statement_sha256": "1fedb32ac988f282c8ce2618d82914fd07a667fa37cee84f03ad3745fefc3d70",
+          "proof_sha256": "3839b3b05395d767d6b3130ba0f133f187d8005cad95ada082244f77149a7917",
+          "declaration_sha256": "611ab3fd24cc1e438d73ff0eb7fe9cde1dfb3cc33a569eb5e1ec4bd42991698f"
+        },
+        {
+          "name": "mono_mem_monoSpan",
+          "kind": "theorem",
+          "start_line": 178,
+          "end_line": 180,
+          "statement_sha256": "c474c5ec76c9f6ebb3afc11efaa972f6b5b4b3f28881a91e6ce2b09997469dbb",
+          "proof_sha256": "e86e78f020af390af6a37b520f0e7263eedfb133d16bc46ad92c2c499a82f587",
+          "declaration_sha256": "702f63f1d891f8e52343c54b1e5697df3e93ae6ef1857cd7982e511533e91c8f"
+        },
+        {
+          "name": "monoSpan_eq_anfSupportSubmodule",
+          "kind": "theorem",
+          "start_line": 188,
+          "end_line": 204,
+          "statement_sha256": "b1cd68bb030aa53ae8778a5d3c27af7912ba4bed854a24a03c5d5d04bad3c591",
+          "proof_sha256": "c33fff6dfc154f72ead1e9a918dc9c2c674a1215b0157241749de6cfb423a858",
+          "declaration_sha256": "9c53b9ddcdbc420b1b95826004ca77f0c6dfdeb76649f3a24643db9c24211be7"
+        },
+        {
+          "name": "mem_monoSpan_iff",
+          "kind": "theorem",
+          "start_line": 206,
+          "end_line": 209,
+          "statement_sha256": "2b8d0f9aa4f6629b1a7a528d28d716024c563764f9471eb3aa18b1ae22eb000e",
+          "proof_sha256": "4de04c8be71fd4d2241eb1f5a0583b11c82e769622b66718f47dc898e3e71f2b",
+          "declaration_sha256": "5c51b2a87f6079d9b6b92b3aa81e948d84ef0b10d722fcb98e99157d5e3c7f85"
+        },
+        {
+          "name": "finrank_monoSpan",
+          "kind": "theorem",
+          "start_line": 243,
+          "end_line": 245,
+          "statement_sha256": "c307d31e6a315848af3014b490b9d5685c12804db7ac863c9ee84523fff1fa93",
+          "proof_sha256": "efda3677ec38987ea3666034f35a4380ae139791065adcf0bb37555ef2681986",
+          "declaration_sha256": "65b087c83420216aeca054b4798607ea5a1b9e1628e568e6ea87e2004cbf9bab"
+        },
+        {
+          "name": "empty_mem_degSets",
+          "kind": "lemma",
+          "start_line": 253,
+          "end_line": 254,
+          "statement_sha256": "c0b7567324a19f2c38496e05d1eab6464d45118d6dfbe8b61f3d1c4176d521b8",
+          "proof_sha256": "8fa78839797980612e8cd396f044f8da41e18614da25f33f1ee891daa14804e3",
+          "declaration_sha256": "e5b514a2b2204616e12dff546ef44d5526e8747a90fb1cdd47796292cf389872"
+        },
+        {
+          "name": "mul_mem_degSubspace",
+          "kind": "lemma",
+          "start_line": 256,
+          "end_line": 284,
+          "statement_sha256": "fa2550892b33c2157f4c585a62cd6b5c46d8b58239a734bcf3b638232c7d5f26",
+          "proof_sha256": "732feb2ed1ae5248e07aa60bb32f135f6d16bb12e2e7d48f7be393adefdbd469",
+          "declaration_sha256": "2aa9c9160655cc5798d5730d01697b7546a5dde76e657ca3a2cf07415b0562da"
+        },
+        {
+          "name": "eq_7_1_or_hankel_gram",
+          "kind": "theorem",
+          "start_line": 289,
+          "end_line": 328,
+          "statement_sha256": "99536d52e570078b6542ae575d8ab914f1769b24142a94297e7e411c540b0dd1",
+          "proof_sha256": "d32c2a95bf525dcea2e1aa2f26e1d8f256024220ecd66ad1d60aa785bb8e76fd",
+          "declaration_sha256": "5c502f5d97aa426217ac3b49c3670f05fa5c0ca596b3dc014b288c7c4b8520c2"
+        },
+        {
+          "name": "parityPoly_mem_degOne",
+          "kind": "theorem",
+          "start_line": 343,
+          "end_line": 353,
+          "statement_sha256": "e47b7580810a967e393f47d532e678203ddb0c538a5b895ba389a02abd039e30",
+          "proof_sha256": "fa6e1d031f5139f7234712245872851cafd6d4963b311e88590e833f09c5cc1f",
+          "declaration_sha256": "7ae3a952ef854693fb62185a1d7eb40bc0f72c0ccf71c7674b277118a53c9bf9"
+        },
+        {
+          "name": "parityPoly_zero_or_one",
+          "kind": "theorem",
+          "start_line": 355,
+          "end_line": 362,
+          "statement_sha256": "95eb1864d240402302837ac2f3e5dfd0599620a7ee4f11f6815fa7879502ef9a",
+          "proof_sha256": "539807ed81316af8cea3bf712ab8234b1a77c38048a756a3a810643804b74322",
+          "declaration_sha256": "8e24683d13730a17cf5bc44a2de159a18a468a69f847cca33d52f4dbe2b2c25d"
+        },
+        {
+          "name": "affineIndPoly_eval",
+          "kind": "theorem",
+          "start_line": 370,
+          "end_line": 391,
+          "statement_sha256": "1e1cfa0a2bbe9acc7046142d87fcaa2a5b84dc6009a75ab2e89d5749c6e4ff58",
+          "proof_sha256": "69a1048bb4c5d740f7f239266568c72da9a129e58c4e99364cf37ca993d61b01",
+          "declaration_sha256": "fe9fd50b6dfc7bec7a2bb09b252ef939f6674d065f6549bac8142b75738b8826"
+        },
+        {
+          "name": "affineIndPoly_mem_degSubspace",
+          "kind": "theorem",
+          "start_line": 393,
+          "end_line": 404,
+          "statement_sha256": "faaea19b07648a6183499c9093d7e1548db0b84c67d214c2d90c32b2e5affc68",
+          "proof_sha256": "5a8a3e4f03aa903c0792100d5b6714c81cc48f0a8da26db59952a4b5b334df64",
+          "declaration_sha256": "0ce4cd726ea3e3655e21acab0074194f70c560012619276f267c9d0a4df8f350"
+        },
+        {
+          "name": "theorem_7_1_2_affine_cover_ai_ceiling",
+          "kind": "theorem",
+          "start_line": 410,
+          "end_line": 488,
+          "statement_sha256": "97bf5a7f70c75e0b86f6cd19c10881fa3c760cdca38c96d3f3ad8fbd8dbcfdb5",
+          "proof_sha256": "2bfba0d06739ee044fbaae8e7c53109c11008bf3a0b2d26893bc38067a3bfa27",
+          "declaration_sha256": "b9b0d68f2e2e5d9d5e1ca532dab82edbb4dc141fbbd58118c314df6d62255cf2"
+        },
+        {
+          "name": "lmulMap_apply",
+          "kind": "lemma",
+          "start_line": 508,
+          "end_line": 508,
+          "statement_sha256": "a6db2b49769da480b76a8f00e83f040016532463928c5a29447f68311753e351",
+          "proof_sha256": "34c31cb1259b37cdb646886488474099af1444d454a9d92fa9c25ce911061dce",
+          "declaration_sha256": "44545f48ee9a1e8575405e2f60ed6c8a8c61d277f4033083d2ebc5ff714a112d"
+        },
+        {
+          "name": "theorem_7_1_3_single_monomial_rank_formula",
+          "kind": "theorem",
+          "start_line": 518,
+          "end_line": 708,
+          "statement_sha256": "5e5fe3c61f8fc5d8b01f2dd946207d478da6c770b2bbdf83f755dc4d7a9aae3e",
+          "proof_sha256": "fcd5c6d31abbd0f7ce3553bf2ed26b73c7be6810402060da0e3633c85c1b1838",
+          "declaration_sha256": "bd9c05dfc8e0701227f07922fbd662c69df5847b9f6a906d8bb3b270f6a8e039"
+        },
+        {
+          "name": "theorem_7_1_3_top_fanin_subadditivity_bound",
+          "kind": "theorem",
+          "start_line": 717,
+          "end_line": 810,
+          "statement_sha256": "795917dc537981a9c2e1e6a6852e8563a875b2457d8d2f6579b25c63526773b7",
+          "proof_sha256": "d5f63bdf0ff478ea0ff50f133497ac18c961475d7798fb98ab4d980ee304bbb2",
+          "declaration_sha256": "1f4475b2adbace127ea0c67bb7cce9dafae8c5d2e6c9600da1b22dee58b450c5"
+        }
+      ]
+    }
+  ]
+}

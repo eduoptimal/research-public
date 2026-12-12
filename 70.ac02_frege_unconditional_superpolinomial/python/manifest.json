@@ -1,0 +1,49 @@
+{
+  "paper": "70",
+  "script": "validate.py",
+  "script_sha256": "44e95fea704b32f28918d69641e0f28e0b9203973735a3deb3936429e6a82e7b",
+  "python": "3.14.6 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:30:20) [Clang 20.1.8 ]",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "generated_utc": "2026-12-12T14:21:46Z",
+  "run_exit_code": 0,
+  "run_elapsed_seconds": 2.34,
+  "run_log_sha256": "8030a90735c1ece26f9c507862d67f9be6488f683635a48ee98005b0912cb9f1",
+  "run_meta_log_sha256": "fcc42455c32c6da8c17d4116570f146906031cdb3bd4028de05c8da34bed13a8",
+  "validations": [
+    {
+      "name": "verify_theorem_3_1_and_3_2",
+      "source_sha256": "ea552bba223ba74d4cb116f8bb3a4fe754a1c9f6e98f3d25ec86460bf4ba6970",
+      "output_sha256": "a340493dcf9d23d8df1f4d3b7f75afc40ea2f8aa439b055c62a43959318be47f",
+      "output_lines": 5,
+      "passed": true
+    },
+    {
+      "name": "verify_theorem_3_2_quotient_hilbert",
+      "source_sha256": "0be4cdf067455cf06fa923b7099de0d00f700a712b4c0a799a7f685604a79ae0",
+      "output_sha256": "a8bd93473ea485d72f90bd27d18bb8c58a8cdba5249e634b18b5f20fda5e4cda",
+      "output_lines": 10,
+      "passed": true
+    },
+    {
+      "name": "verify_theorem_4_1_iterated_basis",
+      "source_sha256": "404ab9f51c30979d1c699d8a8e23fe74206aa606fd8f595ceb76581342fb998f",
+      "output_sha256": "31409f579859dd557692e8f980fdb6d53ddc2eeee92d2fa8364c34e568fb2c92",
+      "output_lines": 7,
+      "passed": true
+    },
+    {
+      "name": "verify_lemma_6_2_canonical_dt_witness",
+      "source_sha256": "11e3d9ebd3f826d589caa5bcdfbb866dd4bd204abaa859d87166fd7fffbd82d5",
+      "output_sha256": "dd12c9e916dde47b7217b68c8b612f23f5c0755e00a786908f5872054ebb8d63",
+      "output_lines": 6,
+      "passed": true
+    },
+    {
+      "name": "verify_theorem_7_1_and_depth3_raw_ai",
+      "source_sha256": "31f8df45b2d08f8990b0a4d59a90914ca555740f2e739f7a230710e1461f4a06",
+      "output_sha256": "1fd459dc14259ce55ff0310bb735f4d9feb5ccedfc0bdff73c3eae3fb3766be9",
+      "output_lines": 6,
+      "passed": true
+    }
+  ]
+}

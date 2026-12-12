@@ -1,0 +1,38 @@
+============================================================================
+[TEST 1] Theorem 3.1 & 3.2: Self-Dual Disjointness h-Basis & Palindrome Law
+============================================================================
+  [PASS] m = 7: det_F2(E_I') = 1, D_I' == E_I'^T E_I' (mod 2), direct-sum rank = 128/128
+  [PASS] ANF support overlap(V_I', f_sd*V_I') = 0; P_U = [1, 7, 21, 23, 12, 0, 0, 0], P_H = [0, 0, 0, 12, 23, 21, 7, 1]
+
+============================================================================
+[TEST 2] Theorem 3.2(3): Exact Multi-Block Quotient Hilbert Formula on B_12
+============================================================================
+  [PASS] K =  2: dim(W_{K,2}) =   79, exact quotient dim =   79 == Hilbert formula   79
+  [PASS] K =  4: dim(W_{K,2}) =  794, exact quotient dim =  767 == Hilbert formula  767
+  [PASS] K =  5: dim(W_{K,2}) = 1586, exact quotient dim = 1379 == Hilbert formula 1379
+  [PASS] K =  6: dim(W_{K,2}) = 2402, exact quotient dim = 1841 == Hilbert formula 1841
+  [PASS] K =  8: dim(W_{K,2}) = 2816, exact quotient dim = 2048 == Hilbert formula 2048
+  [PASS] K = 12: dim(W_{K,2}) = 2816, exact quotient dim = 2048 == Hilbert formula 2048
+
+============================================================================
+[TEST 3] Theorem 4.1: Iterated Tensor Light Basis U_iter on B_9 (MAJ_3 o MAJ_3)
+============================================================================
+  [PASS] Standard V_4 (+) h*V_4 rank = 458/512 (deficient, since AI(MAJ_3 o MAJ_3) = 4 < 5)
+  [PASS] Iterated Tensor Basis U_iter (+) h*U_iter rank = 512/512 (EXACT DIRECT SUM!)
+  [PASS] All 256 sub-block-light monomials (including 27 of degree >= 5) lie in U_iter
+
+============================================================================
+[TEST 4] Lemma 6.2: Håstad Canonical DT Zero-Error Witness Compilation in B_8
+============================================================================
+  [PASS] Canonical DT built: 38 zero-leaves, max depth = 8 <= 8
+  [PASS] Exhaustive 256/256 B_8 check: P_T === delta_G, (1+P_T)*delta_{D_a} === 0, Path_L === Path_L*delta_{D_a(L)}
+
+============================================================================
+[TEST 5] Theorem 7.1 & Sec 7.2: OR-Hankel Rank Laws & Depth-3 Raw-Literal Optimal AI
+============================================================================
+  [PASS] Single-monomial OR-Hankel rank formula (7.2) & Rank-Parity Law verified across c = 1..10
+  [PASS] Zero-randomness Depth-3 raw-literal gadget on m = 10 (l = 11): OR-Hankel rank = 386/386 (Optimal AI = 6/6!)
+
+============================================================================
+ALL FIVE COMPUTATIONAL VALIDATION SUITES PASSED WITH ZERO DISCREPANCIES.
+============================================================================

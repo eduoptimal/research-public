@@ -1,0 +1,14 @@
+Paper 70 — per-validation input/output hashes (SHA-256)
+
+input  = validation function source (def verify_*(...): ...)
+output = captured stdout of that validation
+
+Script: validate.py  SHA-256 44e95fea704b32f28918d69641e0f28e0b9203973735a3deb3936429e6a82e7b
+Python: 3.14.6 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:30:20) [Clang 20.1.8 ]
+
+validation                                 lines input(source)    output(stdout)   status
+verify_theorem_3_1_and_3_2                     5 ea552bba223ba74d a340493dcf9d23d8 PASS
+verify_theorem_3_2_quotient_hilbert           10 0be4cdf067455cf0 a8bd93473ea485d7 PASS
+verify_theorem_4_1_iterated_basis              7 404ab9f51c30979d 31409f579859dd55 PASS
+verify_lemma_6_2_canonical_dt_witness          6 11e3d9ebd3f826d5 dd12c9e916dde47b PASS
+verify_theorem_7_1_and_depth3_raw_ai           6 31f8df45b2d08f89 1fd459dc14259ce5 PASS

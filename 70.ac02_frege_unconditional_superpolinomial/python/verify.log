@@ -1,0 +1,5 @@
+validate.py SHA-256 : 44e95fea704b32f28918d69641e0f28e0b9203973735a3deb3936429e6a82e7b
+validations hashed  : 5 (source=input, stdout=output)
+full rerun          : exit=0, stdout SHA-256 8030a90735c1ece26f9c507862d67f9be6488f683635a48ee98005b0912cb9f1
+
+PASS: script hash, all validation input/output hashes and logs and full rerun

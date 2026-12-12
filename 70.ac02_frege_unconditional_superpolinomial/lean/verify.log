@@ -1,0 +1,3 @@
+modules: 6, declarations: 179
+
+PASS: file hashes, all declaration input/output hashes, logs and recompilation
