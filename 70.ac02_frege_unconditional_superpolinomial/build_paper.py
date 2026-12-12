@@ -8,6 +8,9 @@ PREAMBLE=r'''\documentclass{article}
 \usepackage[T1]{fontenc}
 \usepackage[hidelinks]{hyperref}
 \usepackage{url}
+\makeatletter
+\renewcommand{\@noticestring}{Preprint.\hspace{2em}DOI: \href{https://doi.org/10.5281/zenodo.25133713}{10.5281/zenodo.25133713}}
+\makeatother
 \usepackage{booktabs}
 \usepackage{amsmath}
 \usepackage{amssymb}

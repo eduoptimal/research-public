@@ -58,5 +58,6 @@ Start with the bundle guide at
 > E. P. Denadai, *The Admission Calculus* (public release), 2026.
 > Paper 70: *Unconditional Superpolynomial Lower Bounds for AC⁰[2]-Frege at
 > Unrestricted Depth*, `70.ac02_frege_unconditional_superpolinomial/`.
+> DOI: [10.5281/zenodo.25133713](https://doi.org/10.5281/zenodo.25133713)
 
 Corrections and refutations are welcome.

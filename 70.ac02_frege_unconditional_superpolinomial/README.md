@@ -43,4 +43,5 @@ probabilistic estimates (Lemmas 4.2, 5.1, 5.2) are proved in the manuscript but 
 ## Licensing / citation
 
 Code, formal proofs, and manuscript are released under the repository license (CC BY 4.0, `LICENSE`). Cite as *Eduardo Perez Denadai, “Unconditional Superpolynomial Lower
-Bounds for Depth-3 and Parity-Layer AC⁰[2]-Frege,” optimality.ai (2026)*, and pin the DOI/commit used.
+Bounds for Depth-3 and Parity-Layer AC⁰[2]-Frege,” optimality.ai (2026)*. DOI:
+[10.5281/zenodo.25133713](https://doi.org/10.5281/zenodo.25133713).
