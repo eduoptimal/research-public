@@ -1,0 +1,33 @@
+{
+  "claims": [
+    "C0e7"
+  ],
+  "class": "SYNTHETIC_PILOT_NETWORK",
+  "params": {
+    "N": 60,
+    "T": 30,
+    "seeds": 60,
+    "edge_p": 0.15,
+    "x0": 0.45,
+    "c_pers": 0.5,
+    "c_evade": 0.2
+  },
+  "world_counts": {
+    "W2_Gilded_Insolvency": 11,
+    "W5_Chartered_Abundance": 9,
+    "W4_Full_Inversion": 5
+  },
+  "verification_counterforce_ok": true,
+  "pairs": {
+    "high_gen_low_ver": {
+      "world": "W4_Full_Inversion",
+      "mean_xT": 0.9997,
+      "p_audit": 0.074
+    },
+    "low_gen_high_ver": {
+      "world": "W5_Chartered_Abundance",
+      "mean_xT": 0.0,
+      "p_audit": 0.506
+    }
+  }
+}

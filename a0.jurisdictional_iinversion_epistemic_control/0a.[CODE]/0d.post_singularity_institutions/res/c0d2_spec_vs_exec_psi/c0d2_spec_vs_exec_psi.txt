@@ -1,0 +1,8 @@
+Experiment: c0d2_spec_vs_exec_psi (synthetic; no API)
+seed=20261222; n_sim=2000
+  Execution-layer PSI (Tier 2): mean_det_lag=5.14, median=4.0, p95_hidden_liability=15.0
+  Specification-layer PSI (Tier 3/4 gap): mean_det_lag=33.88, median=25.0, p95_hidden_liability=100.0
+coupled dc_1.50: exec=TIPPING_STAG_HUNT x_crit=0.3403822586762393 | spec=TIPPING_STAG_HUNT x_crit=0.1474392601991424
+coupled dc_2.50: exec=TIPPING_STAG_HUNT x_crit=0.06876849128612203 | spec=DOMINANT_SURRENDER x_crit=0.0
+checks: {"spec_lag_gt_exec": true, "spec_p95_liability_gt_exec": true, "coupled_dc150_spec_xcrit_lt_exec": true, "coupled_dc250_spec_dominant_exec_stag": true}
+Verdict: PASS (SYNTHETIC-PILOT)

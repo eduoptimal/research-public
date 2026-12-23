@@ -1,0 +1,7 @@
+Experiment: h2_gate_l3 (synthetic; no API)
+scenarios=100
+f4-latched law blocked by clean competitor: 100/100
+no-competitor false block: 0/100
+inconsistent competitor survives: 0/100
+mean disagreement=0.1681
+MECHANISM SUPPORTED (SYNTHETIC)

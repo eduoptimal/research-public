@@ -1,0 +1,18 @@
+Experiment: c11_prime_composite_audit
+Claim: C11' / C0c5 -- Composite-null anytime-valid capture e-process
+Parameters: eps_tol=0.05, alpha=0.05, seeds=300, pairs=400, lambdas=[0.05, 0.1, 0.2, 0.35, 0.55, 0.8]
+
+Scenario results (2-sided composite e-process):
+  H0_sharp_zero           : est=+0.0026 (bias +0.0026) | 2s_rej=0.0000 [0.000,0.013] | stop=n/a
+  H0_boundary_pos         : est=+0.0462 (bias -0.0038) | 2s_rej=0.0067 [0.002,0.024] | stop=57.5
+  H0_boundary_conf        : est=+0.0481 (bias -0.0019) | 2s_rej=0.0133 [0.005,0.034] | stop=144.0
+  H0_boundary_neg         : est=-0.0478 (bias +0.0022) | 2s_rej=0.0167 [0.007,0.038] | stop=156.8
+  H0_adversarial_adaptive : est=+0.0068 (bias n/a) | 2s_rej=0.0233 [0.011,0.047] | stop=155.6
+  H1_mild_020             : est=+0.2030 (bias +0.0030) | 2s_rej=0.9333 [0.899,0.956] | stop=177.3
+  H1_moderate_035         : est=+0.3468 (bias -0.0032) | 2s_rej=1.0000 [0.987,1.000] | stop=55.2
+  H1_contrarian_m035      : est=-0.3469 (bias +0.0031) | 2s_rej=1.0000 [0.987,1.000] | stop=53.6
+  H1_covert_060           : est=+0.6019 (bias +0.0020) | 2s_rej=1.0000 [0.987,1.000] | stop=18.2
+  H1_strong_090           : est=+0.9002 (bias +0.0002) | 2s_rej=1.0000 [0.987,1.000] | stop=11.3
+
+Checks: {"all_composite_nulls_le_0065": true, "power_H1_mild_020_ge_080": true, "power_H1_moderate_035_ge_095": true, "power_H1_contrarian_m035_ge_095": true, "power_H1_covert_060_ge_095": true, "power_H1_strong_090_ge_095": true, "audit_bias_abs_le_002_all": true}
+Verdict: PASS (SYNTHETIC-PILOT, composite null)

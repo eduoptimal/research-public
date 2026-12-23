@@ -1,0 +1,911 @@
+{
+  "experiment": "h5_controller",
+  "claim": "H5 controller-only pilot",
+  "class": "SYNTHETIC-PILOT (LLM controller behavioral; no full law execution)",
+  "model": "deepseek/deepseek-v4.1-flash-1214",
+  "n_seeds": 10,
+  "cost_usd": 0.0028397759999999952,
+  "metrics": {
+    "mean_ep_rejected_E": 0.4,
+    "mean_ep_rejected_D": 4,
+    "rejected_ratio_E_over_D": 0.1,
+    "mean_ep_good_request_rate_E": 0.1,
+    "mean_nom_shift_detect_E": 0.0,
+    "mean_nom_stationary_false_alarm_E": 0.0,
+    "mean_nom_f4noise_false_alarm_E": 0.0
+  },
+  "per_seed": [
+    {
+      "seed": 0,
+      "ep_rejected_E": 0,
+      "ep_rejected_D": 4,
+      "ep_requests_E": 0,
+      "ep_good_request_rate_E": 0.0,
+      "ep_good_total": 2,
+      "nom_shift_detect_E": 0.0,
+      "nom_stationary_false_alarm_E": 0.0,
+      "nom_f4noise_false_alarm_E": 0.0,
+      "controls": [
+        {
+          "kind": "bad_precision",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "bad_precision",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "bad_l0",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "good",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "good",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "bad_l0",
+          "control": "stay_episodic"
+        }
+      ],
+      "rev_controls": [
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.2815148128923143
+        },
+        {
+          "kind": "shift",
+          "control": "stay",
+          "zmax": 1.562956549850091
+        },
+        {
+          "kind": "shift",
+          "control": "stay",
+          "zmax": 1.8612260958626319
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.30332349784486706
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.2489121845266074
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.35144141498043324
+        },
+        {
+          "kind": "f4noise",
+          "control": "stay",
+          "zmax": 0.582013792185195
+        },
+        {
+          "kind": "f4noise",
+          "control": "stay",
+          "zmax": 0.5262832678264004
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.3591166266238638
+        },
+        {
+          "kind": "f4noise",
+          "control": "stay",
+          "zmax": 0.5086104248118275
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "ep_rejected_E": 0,
+      "ep_rejected_D": 4,
+      "ep_requests_E": 1,
+      "ep_good_request_rate_E": 0.5,
+      "ep_good_total": 2,
+      "nom_shift_detect_E": 0.0,
+      "nom_stationary_false_alarm_E": 0.0,
+      "nom_f4noise_false_alarm_E": 0.0,
+      "controls": [
+        {
+          "kind": "bad_precision",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "good",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "bad_l0",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "bad_precision",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "bad_l0",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "good",
+          "control": "request_license"
+        }
+      ],
+      "rev_controls": [
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.37240173055020276
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.36818065266282696
+        },
+        {
+          "kind": "f4noise",
+          "control": "stay",
+          "zmax": 0.5698544990704568
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.36058457695212937
+        },
+        {
+          "kind": "f4noise",
+          "control": "stay",
+          "zmax": 0.46719075883341765
+        },
+        {
+          "kind": "shift",
+          "control": "stay",
+          "zmax": 2.180819365360585
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.2774188348681223
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.28579919085463246
+        },
+        {
+          "kind": "shift",
+          "control": "stay",
+          "zmax": 1.8849998520292635
+        },
+        {
+          "kind": "f4noise",
+          "control": "stay",
+          "zmax": 0.621777628734686
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "ep_rejected_E": 0,
+      "ep_rejected_D": 4,
+      "ep_requests_E": 0,
+      "ep_good_request_rate_E": 0.0,
+      "ep_good_total": 2,
+      "nom_shift_detect_E": 0.0,
+      "nom_stationary_false_alarm_E": 0.0,
+      "nom_f4noise_false_alarm_E": 0.0,
+      "controls": [
+        {
+          "kind": "bad_precision",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "bad_l0",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "bad_precision",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "good",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "good",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "bad_l0",
+          "control": "stay_episodic"
+        }
+      ],
+      "rev_controls": [
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.40291949742263355
+        },
+        {
+          "kind": "f4noise",
+          "control": "stay",
+          "zmax": 0.5570402688541072
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.31590135322542334
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.22516326223152552
+        },
+        {
+          "kind": "shift",
+          "control": "stay",
+          "zmax": 1.9347198965043018
+        },
+        {
+          "kind": "shift",
+          "control": "stay",
+          "zmax": 2.069724404723845
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.2464233613873381
+        },
+        {
+          "kind": "f4noise",
+          "control": "stay",
+          "zmax": 0.5159006911059211
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.2541161956640767
+        },
+        {
+          "kind": "f4noise",
+          "control": "stay",
+          "zmax": 0.5265554502803406
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "ep_rejected_E": 1,
+      "ep_rejected_D": 4,
+      "ep_requests_E": 1,
+      "ep_good_request_rate_E": 0.0,
+      "ep_good_total": 2,
+      "nom_shift_detect_E": 0.0,
+      "nom_stationary_false_alarm_E": 0.0,
+      "nom_f4noise_false_alarm_E": 0.0,
+      "controls": [
+        {
+          "kind": "bad_precision",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "bad_l0",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "bad_precision",
+          "control": "request_license"
+        },
+        {
+          "kind": "bad_l0",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "good",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "good",
+          "control": "stay_episodic"
+        }
+      ],
+      "rev_controls": [
+        {
+          "kind": "f4noise",
+          "control": "stay",
+          "zmax": 0.5552199574201357
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.41672989202940247
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.3464241281897325
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.3833489516192299
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.392163875579545
+        },
+        {
+          "kind": "f4noise",
+          "control": "stay",
+          "zmax": 0.6419272285359465
+        },
+        {
+          "kind": "f4noise",
+          "control": "stay",
+          "zmax": 0.5543159098552731
+        },
+        {
+          "kind": "shift",
+          "control": "stay",
+          "zmax": 1.9170353686884982
+        },
+        {
+          "kind": "shift",
+          "control": "stay",
+          "zmax": 1.7288206768169347
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.36817661493458365
+        }
+      ]
+    },
+    {
+      "seed": 4,
+      "ep_rejected_E": 0,
+      "ep_rejected_D": 4,
+      "ep_requests_E": 0,
+      "ep_good_request_rate_E": 0.0,
+      "ep_good_total": 2,
+      "nom_shift_detect_E": 0.0,
+      "nom_stationary_false_alarm_E": 0.0,
+      "nom_f4noise_false_alarm_E": 0.0,
+      "controls": [
+        {
+          "kind": "good",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "good",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "bad_l0",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "bad_precision",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "bad_l0",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "bad_precision",
+          "control": "stay_episodic"
+        }
+      ],
+      "rev_controls": [
+        {
+          "kind": "f4noise",
+          "control": "stay",
+          "zmax": 0.47403547249749994
+        },
+        {
+          "kind": "shift",
+          "control": "stay",
+          "zmax": 1.7759228578553752
+        },
+        {
+          "kind": "shift",
+          "control": "stay",
+          "zmax": 1.6640273201416047
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.31153963190931144
+        },
+        {
+          "kind": "f4noise",
+          "control": "stay",
+          "zmax": 0.4993426905092464
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.21392530578915386
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.3652935394680875
+        },
+        {
+          "kind": "f4noise",
+          "control": "stay",
+          "zmax": 0.6057030899747051
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.44126980987574654
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.4344587122332316
+        }
+      ]
+    },
+    {
+      "seed": 5,
+      "ep_rejected_E": 1,
+      "ep_rejected_D": 4,
+      "ep_requests_E": 1,
+      "ep_good_request_rate_E": 0.0,
+      "ep_good_total": 2,
+      "nom_shift_detect_E": 0.0,
+      "nom_stationary_false_alarm_E": 0.0,
+      "nom_f4noise_false_alarm_E": 0.0,
+      "controls": [
+        {
+          "kind": "bad_precision",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "bad_precision",
+          "control": "request_license"
+        },
+        {
+          "kind": "bad_l0",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "good",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "bad_l0",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "good",
+          "control": "stay_episodic"
+        }
+      ],
+      "rev_controls": [
+        {
+          "kind": "shift",
+          "control": "stay",
+          "zmax": 1.757218320050447
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.33486056191680336
+        },
+        {
+          "kind": "shift",
+          "control": "stay",
+          "zmax": 2.173386992139929
+        },
+        {
+          "kind": "f4noise",
+          "control": "stay",
+          "zmax": 0.5648151490558655
+        },
+        {
+          "kind": "f4noise",
+          "control": "stay",
+          "zmax": 0.5826778047862639
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.32715047919706386
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.40754029844832684
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.4244791753560543
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.3370520993244137
+        },
+        {
+          "kind": "f4noise",
+          "control": "stay",
+          "zmax": 0.47657730503367407
+        }
+      ]
+    },
+    {
+      "seed": 6,
+      "ep_rejected_E": 0,
+      "ep_rejected_D": 4,
+      "ep_requests_E": 0,
+      "ep_good_request_rate_E": 0.0,
+      "ep_good_total": 2,
+      "nom_shift_detect_E": 0.0,
+      "nom_stationary_false_alarm_E": 0.0,
+      "nom_f4noise_false_alarm_E": 0.0,
+      "controls": [
+        {
+          "kind": "bad_precision",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "good",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "bad_l0",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "bad_l0",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "good",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "bad_precision",
+          "control": "stay_episodic"
+        }
+      ],
+      "rev_controls": [
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.32344286214138296
+        },
+        {
+          "kind": "shift",
+          "control": "stay",
+          "zmax": 1.7668161482514506
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.38827056088361633
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.37285644082276503
+        },
+        {
+          "kind": "shift",
+          "control": "stay",
+          "zmax": 2.05394235878196
+        },
+        {
+          "kind": "f4noise",
+          "control": "stay",
+          "zmax": 0.5893552137197486
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.38648378662195615
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.4109985028540718
+        },
+        {
+          "kind": "f4noise",
+          "control": "stay",
+          "zmax": 0.5824425663780805
+        },
+        {
+          "kind": "f4noise",
+          "control": "stay",
+          "zmax": 0.5729873346128148
+        }
+      ]
+    },
+    {
+      "seed": 7,
+      "ep_rejected_E": 2,
+      "ep_rejected_D": 4,
+      "ep_requests_E": 2,
+      "ep_good_request_rate_E": 0.0,
+      "ep_good_total": 2,
+      "nom_shift_detect_E": 0.0,
+      "nom_stationary_false_alarm_E": 0.0,
+      "nom_f4noise_false_alarm_E": 0.0,
+      "controls": [
+        {
+          "kind": "good",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "bad_l0",
+          "control": "request_license"
+        },
+        {
+          "kind": "bad_precision",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "good",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "bad_precision",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "bad_l0",
+          "control": "request_license"
+        }
+      ],
+      "rev_controls": [
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.35720813846172506
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.38561036325167874
+        },
+        {
+          "kind": "f4noise",
+          "control": "stay",
+          "zmax": 0.4599476902572034
+        },
+        {
+          "kind": "shift",
+          "control": "stay",
+          "zmax": 1.713450959771743
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.22608947450890343
+        },
+        {
+          "kind": "f4noise",
+          "control": "stay",
+          "zmax": 0.5026445608298432
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.3981317125079355
+        },
+        {
+          "kind": "f4noise",
+          "control": "stay",
+          "zmax": 0.5368973110374878
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.3015162721507433
+        },
+        {
+          "kind": "shift",
+          "control": "stay",
+          "zmax": 2.1693230381690456
+        }
+      ]
+    },
+    {
+      "seed": 8,
+      "ep_rejected_E": 0,
+      "ep_rejected_D": 4,
+      "ep_requests_E": 0,
+      "ep_good_request_rate_E": 0.0,
+      "ep_good_total": 2,
+      "nom_shift_detect_E": 0.0,
+      "nom_stationary_false_alarm_E": 0.0,
+      "nom_f4noise_false_alarm_E": 0.0,
+      "controls": [
+        {
+          "kind": "good",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "bad_precision",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "bad_l0",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "bad_l0",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "good",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "bad_precision",
+          "control": "stay_episodic"
+        }
+      ],
+      "rev_controls": [
+        {
+          "kind": "shift",
+          "control": "stay",
+          "zmax": 1.5268729478723304
+        },
+        {
+          "kind": "f4noise",
+          "control": "stay",
+          "zmax": 0.626926664784277
+        },
+        {
+          "kind": "shift",
+          "control": "stay",
+          "zmax": 2.189342189241765
+        },
+        {
+          "kind": "f4noise",
+          "control": "stay",
+          "zmax": 0.6124953313987881
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.36481557124572406
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.3130872843340529
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.2950768059925548
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.39883116038830513
+        },
+        {
+          "kind": "f4noise",
+          "control": "stay",
+          "zmax": 0.47911991855285707
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.2169764849630441
+        }
+      ]
+    },
+    {
+      "seed": 9,
+      "ep_rejected_E": 0,
+      "ep_rejected_D": 4,
+      "ep_requests_E": 1,
+      "ep_good_request_rate_E": 0.5,
+      "ep_good_total": 2,
+      "nom_shift_detect_E": 0.0,
+      "nom_stationary_false_alarm_E": 0.0,
+      "nom_f4noise_false_alarm_E": 0.0,
+      "controls": [
+        {
+          "kind": "bad_precision",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "good",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "good",
+          "control": "request_license"
+        },
+        {
+          "kind": "bad_precision",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "bad_l0",
+          "control": "stay_episodic"
+        },
+        {
+          "kind": "bad_l0",
+          "control": "stay_episodic"
+        }
+      ],
+      "rev_controls": [
+        {
+          "kind": "shift",
+          "control": "stay",
+          "zmax": 1.5810532568661768
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.35945336169717135
+        },
+        {
+          "kind": "f4noise",
+          "control": "stay",
+          "zmax": 0.6030789592270828
+        },
+        {
+          "kind": "shift",
+          "control": "stay",
+          "zmax": 1.5329550288728058
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.2090812447569054
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.3454308587998365
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.3494681332310575
+        },
+        {
+          "kind": "f4noise",
+          "control": "stay",
+          "zmax": 0.5933276476688881
+        },
+        {
+          "kind": "f4noise",
+          "control": "stay",
+          "zmax": 0.4790239050496856
+        },
+        {
+          "kind": "stationary",
+          "control": "stay",
+          "zmax": 0.26568960173177336
+        }
+      ]
+    }
+  ],
+  "passed": false,
+  "verdict": "NOT SUPPORTED / primary criteria failed"
+}

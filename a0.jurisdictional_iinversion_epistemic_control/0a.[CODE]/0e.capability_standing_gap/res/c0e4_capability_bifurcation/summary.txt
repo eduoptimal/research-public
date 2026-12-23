@@ -1,0 +1,7 @@
+0e Stage 0c — Core-periphery capability bifurcation (SYNTHETIC-PILOT; no API)
+Two-region network: N_REG=30, T=30, seeds=60, C_gen=0.9.
+World counts: {"W3_Bifurcated_Globe": 6, "W4_Full_Inversion": 3, "W5_Chartered_Abundance": 11}
+Core strong C_ver=.90, Periphery weak .10, omega=.20 -> W3_Bifurcated_Globe (core xT=0.0039, periph xT=1.0)
+Marginal Core C_ver=.70, Periphery .10, omega=.05 -> W3_Bifurcated_Globe (core xT=0.1194, periph xT=1.0)
+Marginal Core C_ver=.70, Periphery .10, omega=.80 -> W4_Full_Inversion (core xT=0.7894, periph xT=0.9989)
+Claim: C0e8 asymmetric verification/coupling bifurcation.

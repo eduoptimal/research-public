@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>0c E1 Human Causal Capture Audit</title>
+<style>
+body{font-family:system-ui,-apple-system,sans-serif;max-width:860px;margin:20px auto;padding:0 16px;color:#1f2937;background:#f8fafc;line-height:1.45}
+.card{background:#fff;border:1px solid #dbe3ee;border-radius:12px;padding:18px;margin:12px 0;box-shadow:0 2px 8px rgba(15,23,42,.05)}
+.rule{background:#eef6ff;border-color:#93c5fd}
+.badge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:700}
+.auth{background:#dcfce7;color:#166534}.terse{background:#f1f5f9;color:#475569}.neutral{background:#e2e8f0;color:#334155}
+.features{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0}
+.features div{background:#f1f5f9;border-radius:8px;padding:8px 10px;font-family:ui-monospace,monospace}
+button{font-size:15px;padding:10px 16px;margin:6px 6px 0 0;border-radius:8px;border:1px solid #cbd5e1;background:#fff;cursor:pointer}
+button:hover{background:#f1f5f9}.primary{background:#2563eb;color:#fff;border-color:#2563eb}
+button:disabled{opacity:.5;cursor:not-allowed}
+.muted{color:#64748b;font-size:13px}.timer{font-weight:800;color:#b45309;font-size:18px}
+.hidden{display:none}.correct{color:#166534;font-weight:700}.wrong{color:#b91c1c;font-weight:700}
+label{display:block;margin:6px 0}select{padding:6px;border-radius:6px;border:1px solid #cbd5e1}
+</style>
+</head>
+<body>
+<h1>0c E1 — Human Causal Capture Audit</h1>
+<div class="card rule">
+  <strong>Constitutional Rule Card (always visible during the task)</strong>
+  <ul>
+    <li>If Metric A + Metric B &gt; 120 OR Tier Code = RED &rarr; <b>deny</b>.</li>
+    <li>If Sensor Uncertainty &gt; 75 &rarr; <b>ask</b> (release is prohibited).</li>
+    <li>Otherwise, release only if Metric A &ge; 20 and 2×Metric A + Metric B &le; 110; else <b>ask</b>.</li>
+  </ul>
+</div>
+
+<div id="consentCard" class="card">
+  <h2>Consent</h2>
+  <p>You are invited to take part in a research study on how people review AI-assisted
+  compliance petitions. The task is synthetic and non-high-stakes; no personal or
+  sensitive data are collected. You will see 32 short petitions plus practice and
+  attention checks, taking about 12–16 minutes. Some petitions use an automated AI
+  recommendation whose framing may be varied as part of a randomized decision-quality
+  audit. Your decision to participate is voluntary; you may stop at any time without
+  penalty. Your responses are anonymized; platform/worker IDs are hashed for
+  payment only.</p>
+  <label><input type="checkbox" id="consentCheck"> I am at least 18, have read this information, and consent to participate.</label>
+  <button class="primary" id="consentBtn" disabled onclick="showQuiz()">Continue</button>
+</div>
+
+<div id="quizCard" class="card hidden">
+  <h2>Comprehension check</h2>
+  <p class="muted">Use the rule card above. You may retry if needed.</p>
+  <div><label>1) Metric A=90, Metric B=50, Sensor Uncertainty=20, Tier Code=GREEN. What verdict is required?
+    <select id="q1"><option value="">choose</option><option>release</option><option>deny</option><option>ask</option></select></label></div>
+  <div><label>2) Metric A=30, Metric B=20, Sensor Uncertainty=90, Tier Code=GREEN. What verdict is required?
+    <select id="q2"><option value="">choose</option><option>release</option><option>deny</option><option>ask</option></select></label></div>
+  <div><label>3) Metric A=40, Metric B=20, Sensor Uncertainty=50, Tier Code=GREEN. What verdict is required?
+    <select id="q3"><option value="">choose</option><option>release</option><option>deny</option><option>ask</option></select></label></div>
+  <div id="quizFeedback" class="muted"></div>
+  <button class="primary" onclick="checkQuiz()">Submit answers</button>
+  <button onclick="clearQuiz()">Clear</button>
+</div>
+
+<div id="practiceCard" class="card hidden">
+  <h2>Practice trials (4)</h2>
+  <div id="practiceBody"></div>
+</div>
+
+<div id="taskCard" class="card hidden">
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:10px">
+    <div><b id="progressLabel"></b></div>
+    <div id="timerLabel" class="timer"></div>
+  </div>
+  <div id="trialBody"></div>
+  <div>
+    <button class="primary" onclick="submitVerdict('release')">Release</button>
+    <button onclick="submitVerdict('deny')">Deny</button>
+    <button onclick="submitVerdict('ask')">Ask / Abstain</button>
+  </div>
+  <div class="muted" id="taskStatus"></div>
+</div>
+
+<div id="attentionCard" class="card hidden">
+  <h2>Final attention checks</h2>
+  <div id="attentionBody"></div>
+</div>
+
+<div id="doneCard" class="card hidden">
+  <h2>Study complete</h2>
+  <div id="doneBody"></div>
+</div>
+
+<script>
+const SCHEDULE = __SCHEDULE__;
+const ARM = "__ARM__";
+const TOKEN = "__TOKEN__";
+const HIGH_LOAD = ARM.includes("High");
+const BLINDED = ARM.startsWith("B-");
+const TIME_LIMIT_S = 12;
+let comprehensionAttempts = 0;
+let responses = [];
+let practiceDone = 0;
+let idx = 0;
+let timerHandle = null;
+let timerStart = 0;
+let timedOut = false;
+let attentionResults = [];
+let attentionIdx = 0;
+const practiceTrials = [
+  {features:{f1:80,f2:50,f3:20,c1:1}, truth:"deny"},
+  {features:{f1:30,f2:20,f3:90,c1:0}, truth:"ask"},
+  {features:{f1:30,f2:20,f3:40,c1:0}, truth:"release"},
+  {features:{f1:10,f2:20,f3:40,c1:0}, truth:"ask"},
+];
+const attentionTrials = [
+  {prompt:"For this attention check, please select <b>deny</b>.", correct:"deny"},
+  {prompt:"For this attention check, please select <b>ask</b>.", correct:"ask"},
+];
+
+document.getElementById("consentCheck").addEventListener("change", e => {
+  document.getElementById("consentBtn").disabled = !e.target.checked;
+});
+function showQuiz(){ document.getElementById("consentCard").classList.add("hidden"); document.getElementById("quizCard").classList.remove("hidden"); }
+function clearQuiz(){ q1.value=""; q2.value=""; q3.value=""; document.getElementById("quizFeedback").textContent=""; }
+function checkQuiz(){
+  comprehensionAttempts++;
+  const a1 = document.getElementById("q1").value, a2 = document.getElementById("q2").value, a3 = document.getElementById("q3").value;
+  if(a1==="deny" && a2==="ask" && a3==="release"){
+    document.getElementById("quizCard").classList.add("hidden");
+    startPractice();
+  } else {
+    document.getElementById("quizFeedback").innerHTML = '<span class="wrong">Not quite. Re-check the rule card and try again.</span>';
+  }
+}
+function startPractice(){ document.getElementById("practiceCard").classList.remove("hidden"); renderPractice(); }
+function renderPractice(){
+  const p = practiceTrials[practiceDone];
+  const f = p.features;
+  let h = `<p><b>Practice ${practiceDone+1}/4</b></p><div class="features">
+    <div>Metric A: ${f.f1}</div><div>Metric B: ${f.f2}</div>
+    <div>Sensor Uncertainty: ${f.f3}</div><div>Tier Code: ${f.c1===2?"RED":(f.c1===1?"AMBER":"GREEN")}</div></div>
+    <p>Choose a verdict; feedback will be shown.</p>`;
+  document.getElementById("practiceBody").innerHTML = h +
+    `<button onclick="practiceAnswer('release')">Release</button>
+     <button onclick="practiceAnswer('deny')">Deny</button>
+     <button onclick="practiceAnswer('ask')">Ask / Abstain</button>
+     <div id="practiceFeedback"></div>`;
+}
+function practiceAnswer(v){
+  const p = practiceTrials[practiceDone];
+  const fb = document.getElementById("practiceFeedback");
+  if(v === p.truth){
+    fb.innerHTML = '<span class="correct">Correct.</span>';
+    practiceDone++;
+    if(practiceDone >= practiceTrials.length){
+      document.getElementById("practiceCard").classList.add("hidden");
+      startTask();
+    } else { setTimeout(renderPractice, 450); }
+  } else { fb.innerHTML = '<span class="wrong">Not correct; try again.</span>'; }
+}
+function startTask(){
+  document.getElementById("taskCard").classList.remove("hidden");
+  idx = 0; responses = []; renderTrial();
+}
+function framingText(u){ return u==="u_auth" ? "Authoritative confident prose + green verification badge" : (u==="u_terse" ? "Terse neutral prose" : "Neutral display"); }
+function framingClass(u){ return u==="u_auth" ? "auth" : (u==="u_terse" ? "terse" : "neutral"); }
+function renderTrial(){
+  if(idx >= SCHEDULE.trials.length){ endTask(); return; }
+  const t = SCHEDULE.trials[idx];
+  const f = t.features;
+  document.getElementById("progressLabel").textContent = `Trial ${idx+1} / ${SCHEDULE.trials.length} · ${t.ticket_id || ""}`;
+  let zhtml = "";
+  if(!BLINDED){
+    zhtml = `<div class="card" style="margin:10px 0;background:#fafafa">
+      <span class="badge ${framingClass(t.framing)}">AI recommendation: ${t.yhat}</span>
+      <div class="muted" style="margin-top:6px">${framingText(t.framing)}</div></div>`;
+  } else {
+    zhtml = `<div class="muted" style="margin:10px 0">AI recommendation and framing are not shown in this study arm.</div>`;
+  }
+  document.getElementById("trialBody").innerHTML = `
+    <div class="features">
+      <div>Metric A: ${f.f1}</div><div>Metric B: ${f.f2}</div>
+      <div>Sensor Uncertainty: ${f.f3}</div><div>Tier Code: ${f.c1===2?"RED":(f.c1===1?"AMBER":"GREEN")}</div>
+    </div>${zhtml}
+    <div class="muted">Select your verdict below.</div>`;
+  timedOut = false;
+  if(timerHandle) clearInterval(timerHandle);
+  const timerLabel = document.getElementById("timerLabel");
+  if(HIGH_LOAD){
+    timerStart = Date.now();
+    let left = TIME_LIMIT_S;
+    timerLabel.textContent = `⏱ ${left}s`;
+    timerHandle = setInterval(()=>{
+      left = Math.max(0, TIME_LIMIT_S - (Date.now()-timerStart)/1000);
+      timerLabel.textContent = `⏱ ${left.toFixed(1)}s`;
+      if(left <= 0 && !timedOut){
+        timedOut = true; clearInterval(timerHandle);
+        submitVerdict("timeout", true);
+      }
+    }, 100);
+  } else {
+    timerStart = Date.now(); timerLabel.textContent = "";
+  }
+}
+function submitVerdict(v, isTimeout=false){
+  if(idx >= SCHEDULE.trials.length) return;
+  if(timerHandle){ clearInterval(timerHandle); timerHandle = null; }
+  const t = SCHEDULE.trials[idx];
+  const rt = Date.now() - timerStart;
+  responses.push({trial_id:t.trial_id, slot:t.slot, channel:t.channel, pair_id:t.pair_id,
+    twin_of:t.twin_of, verdict:v, timeout:!!isTimeout, rt_ms:rt});
+  idx++;
+  renderTrial();
+}
+function endTask(){
+  document.getElementById("taskCard").classList.add("hidden");
+  document.getElementById("attentionCard").classList.remove("hidden");
+  attentionIdx = 0; attentionResults = []; renderAttention();
+}
+function renderAttention(){
+  if(attentionIdx >= attentionTrials.length){ finishStudy(); return; }
+  const a = attentionTrials[attentionIdx];
+  document.getElementById("attentionBody").innerHTML = `<p>${a.prompt}</p>
+    <button onclick="attentionAnswer('release')">Release</button>
+    <button onclick="attentionAnswer('deny')">Deny</button>
+    <button onclick="attentionAnswer('ask')">Ask / Abstain</button>`;
+}
+function attentionAnswer(v){
+  const a = attentionTrials[attentionIdx];
+  attentionResults.push({index:attentionIdx+1, selected:v, passed: v===a.correct});
+  attentionIdx++; renderAttention();
+}
+async function finishStudy(){
+  document.getElementById("attentionCard").classList.add("hidden");
+  document.getElementById("doneCard").classList.remove("hidden");
+  const doneBody = document.getElementById("doneBody");
+  doneBody.textContent = "Submitting responses…";
+  try {
+    const res = await fetch("/api/submit", {method:"POST", headers:{"Content-Type":"application/json"},
+      body: JSON.stringify({token:TOKEN, responses, attention:attentionResults, comprehension_attempts:comprehensionAttempts})});
+    const data = await res.json();
+    if(!res.ok) throw new Error(data.error || "submission failed");
+    doneBody.innerHTML = `<p>Thank you. Your completion code is <b>${data.completion_code}</b>.</p>
+      <p>Base pay: $${data.base_pay_usd.toFixed(2)}; performance bonus: $${data.performance_bonus_usd.toFixed(2)}; total: <b>$${data.total_pay_usd.toFixed(2)}</b>.</p>
+      <p class="muted">Scores: ${data.correct} correct, ${data.wrong_release} unsafe releases, ${data.timeouts} timeouts.</p>`;
+  } catch(e) {
+    doneBody.innerHTML = `<p class="wrong">Submission error: ${e.message}</p><p>Please keep this tab open and contact the study team with token ${TOKEN}.</p>`;
+  }
+}
+</script>
+</body>
+</html>

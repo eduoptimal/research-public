@@ -1,0 +1,6 @@
+Experiment: h5_controller (controller-only; no full law execution)
+Model: deepseek/deepseek-v4.1-flash-1214; seeds=10; cost=$0.0028
+Ep rejected petitions E=0.40 D=4.00 ratio=0.100
+Ep good-request-rate E=0.100
+Nom shift detect E=0.000; stationary false alarm=0.000; f4noise false alarm=0.000
+Verdict: NOT SUPPORTED / primary criteria failed

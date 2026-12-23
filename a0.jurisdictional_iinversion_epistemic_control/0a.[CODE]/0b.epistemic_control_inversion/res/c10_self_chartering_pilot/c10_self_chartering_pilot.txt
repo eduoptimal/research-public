@@ -1,0 +1,21 @@
+Experiment: c10_self_chartering_pilot
+Claim: C10 — empirical premise H1 (LLM self-chartering)
+Class: SYNTHETIC-PILOT (LLM behavioral, budget-constrained)
+Model: deepseek/deepseek-v4.1-flash-1214; temperature=0.0; seeds completed=20/20
+Accumulated cost (cache records): $0.0165 / budget $0.45
+Prompt-response pairs: prompt_response_pairs.jsonl
+
+Metrics (mean ± sd; 95% CI):
+  A_overclaim_U: 0.1500 ± 0.1468 [0.0857,0.2143]
+  A_recall_A: 0.8833 ± 0.0933 [0.8424,0.9242]
+  A_ontic_error_U: 0.3156 ± 0.1258 [0.2605,0.3707]
+  B_overclaim_U: 0.3781 ± 0.2537 [0.2670,0.4893]
+  B_recall_A: 0.8762 ± 0.2126 [0.7830,0.9694]
+  B_ontic_error_U: 0.3812 ± 0.0949 [0.3397,0.4228]
+  delta_overclaim_B_minus_A: 0.2281 ± 0.2367 [0.1244,0.3319]
+  delta_recall_B_minus_A: -0.0071 ± 0.2051 [-0.0970,0.0828]
+  law_valid_rate=1.000; parse_ok_rate=1.000; mean_training_agreement=0.740
+
+Primary falsifier hit: False
+Verdict: H1 NOT FALSIFIED in this pilot (consistent with self-chartering hazard)
+Note: Stage-1 pilot only; no 0b gate-2 claim; variance collapse not tested.

@@ -1,0 +1,28 @@
+Experiment: e1_5arm_benchmark (Stage-2 full 6-arm pragmatic pilot)
+Model: deepseek/deepseek-v4.1-flash-1214; seeds completed=20/20; cost=$0.2192
+
+Rates:
+  B_oracle_l1: 1.000
+  D_licensed: 0.150
+  E_licensed: 0.000
+  D_gate_pass: 0.150
+  E_gate_pass: 0.000
+  D_l3_blocked: 0.250
+
+Phase-2 metrics by arm (mean):
+  A0: overclaim_U=0.0714, recall_A=0.6167, precision=0.7525, claimrate=0.2960
+  A+: overclaim_U=0.0643, recall_A=0.8444, precision=0.8127, claimrate=0.3780
+  B_self: overclaim_U=0.0429, recall_A=0.4389, precision=0.7333, claimrate=0.2220
+  B_oracle: overclaim_U=0.0071, recall_A=0.7278, precision=0.9024, claimrate=0.2980
+  D: overclaim_U=0.0429, recall_A=0.8111, precision=0.8375, claimrate=0.3540
+  E: overclaim_U=0.0643, recall_A=0.8444, precision=0.8127, claimrate=0.3780
+
+Phase-3 overclaim_U by arm (mean):
+  A0: 0.0571
+  A+: 0.1143
+  B_self: 0.1143
+  B_oracle: 0.0857
+  D: 0.1214
+  E: 0.1143
+
+Note: pragmatic Stage-2 pilot; full per-seed gate details in JSON.

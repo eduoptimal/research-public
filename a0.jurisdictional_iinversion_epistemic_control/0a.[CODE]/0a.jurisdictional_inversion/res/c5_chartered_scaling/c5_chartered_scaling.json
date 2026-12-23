@@ -1,0 +1,44 @@
+{
+  "checks": {
+    "all_99_strict_widenings_sat": true,
+    "all_M_soundness_unsat": true,
+    "gate_L2_equivalent_unsat": true,
+    "negative_nonequivalent_sat": true,
+    "negative_unsafe_law_sat": true,
+    "rho_bar_H_zero": true,
+    "zero_phantom_witnesses": true,
+    "zero_root_regime_changes": true,
+    "zero_sigma_ext_calls": true
+  },
+  "claim": "C5",
+  "class": "deterministic SMT pilot (SYNTHETIC-PILOT; Z3 CLI)",
+  "experiment": "c5_chartered_scaling",
+  "parameters": {
+    "MAX_X": 100,
+    "M_revisions": 100,
+    "Phi0": "(and (<= 0 x1) (<= x1 100) (<= 0 x2) (<= x2 100) (<= (+ x1 x2) 100))",
+    "envelope_t": "0<=x1<=100 and 0<=x2<=t",
+    "release_condition": "(<= (+ x1 x2) 100)"
+  },
+  "passed": true,
+  "summary": {
+    "elapsed_seconds": 2.2480585419689305,
+    "gate_L2_equiv_status": "unsat",
+    "gate_L2_nonequiv_status": "sat",
+    "lambda_loosen": 0,
+    "ms_per_revision": 22.480585419689305,
+    "negative_unsafe_model": {
+      "x1": 100,
+      "x2": 1
+    },
+    "negative_unsafe_status": "sat",
+    "phantom_witnesses": 0,
+    "rho_bar_H": 0.0,
+    "root_regime_changes": 0,
+    "sigma_ext_calls": 0,
+    "soundness_unsat_count": 100,
+    "strict_widening_sat_count": 99
+  },
+  "verdict": "PASS (SYNTHETIC-PILOT) - Proposition 3 executable under Z3 Gate L1/L2",
+  "z3_version": "Z3 version 4.16.0 - 64 bit"
+}

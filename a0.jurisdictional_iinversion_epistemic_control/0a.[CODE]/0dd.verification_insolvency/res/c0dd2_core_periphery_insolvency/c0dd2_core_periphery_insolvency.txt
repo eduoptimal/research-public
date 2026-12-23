@@ -1,0 +1,13 @@
+Experiment: c0dd2_core_periphery_insolvency (0dd extension)
+Analytic: MR_C=1.900<MC_C=2.230, MR_P=3.087>MC_P=0.765, omega_crit=0.0958, p_audit_C*=0.4175
+
+Two-Region CRN Results (N_C=N_P=20, T=80, 100 seeds):
+  R0_autarky_om000           | P: rho=0.10 tip= 2.0 hon=0.00 def=0.15 soc= 87.4 eq=23.2 | C: rho=1.00 tip= n/a hon=1.00 def=0.00 soc= 0.8 | Dep=0.00 Rent= 0.0
+  R1_mild_coupling_om008     | P: rho=0.10 tip= 2.0 hon=0.00 def=0.17 soc= 85.6 eq=20.8 | C: rho=1.00 tip= n/a hon=1.00 def=0.00 soc= 1.9 | Dep=0.00 Rent= 0.0
+  R2_global_contagion_om020  | P: rho=0.10 tip= 2.0 hon=0.00 def=0.17 soc= 84.6 eq=21.0 | C: rho=0.25 tip=15.3 hon=0.00 def=0.36 soc=47.4 | Dep=0.00 Rent= 0.0
+  R3_core_audit_shield       | P: rho=0.10 tip= 2.0 hon=0.00 def=0.26 soc= 79.3 eq=15.3 | C: rho=1.00 tip= n/a hon=1.00 def=0.00 soc= 3.6 | Dep=0.00 Rent= 0.0
+  R4_imported_verif_depend   | P: rho=1.00 tip= n/a hon=1.00 def=0.00 soc=  0.7 eq=12.7 | C: rho=1.00 tip= n/a hon=1.00 def=0.00 soc= 0.8 | Dep=0.53 Rent=41.4
+  R5_local_capacity_sovereign | P: rho=1.00 tip= n/a hon=1.00 def=0.00 soc=  0.7 eq=22.5 | C: rho=1.00 tip= n/a hon=1.00 def=0.00 soc= 0.8 | Dep=0.00 Rent= 0.0
+
+Checks: {"DD4_analytic_asymmetry": true, "C0dd6_autarky_and_subcrit_periphery_only": true, "C0dd7_contagion_tips_core_second": true, "C0dd8_core_shield_bifurcates": true, "C0dd8_dependency_vs_sovereignty": true}
+Verdict: PROVEN (analytic DD4-DD6) + PASS (SYNTHETIC-PILOT C0dd6-C0dd8)

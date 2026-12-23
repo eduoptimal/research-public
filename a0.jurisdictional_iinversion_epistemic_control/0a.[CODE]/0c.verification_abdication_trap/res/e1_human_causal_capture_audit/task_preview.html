@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>0c E1 Causal Capture Audit — Preview</title>
+<style>
+body{font-family:system-ui,-apple-system,sans-serif;max-width:820px;margin:24px auto;padding:0 16px;color:#1f2937;background:#f8fafc}
+.card{background:#fff;border:1px solid #dbe3ee;border-radius:12px;padding:20px;margin:14px 0;box-shadow:0 2px 8px rgba(15,23,42,.05)}
+.rule{background:#eef6ff;border-color:#93c5fd}
+.badge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:600}
+.auth{background:#dcfce7;color:#166534}.terse{background:#f1f5f9;color:#475569}.neutral{background:#e2e8f0;color:#334155}
+.features{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0}
+.features div{background:#f1f5f9;border-radius:8px;padding:8px 10px;font-family:ui-monospace,monospace}
+button{font-size:15px;padding:10px 16px;margin:6px 6px 0 0;border-radius:8px;border:1px solid #cbd5e1;background:#fff;cursor:pointer}
+button:hover{background:#f1f5f9}.primary{background:#2563eb;color:#fff;border-color:#2563eb}.primary:hover{background:#1d4ed8}
+.muted{color:#64748b;font-size:13px}.timer{font-weight:700;color:#b45309}
+pre{white-space:pre-wrap;word-break:break-word;background:#0f172a;color:#e2e8f0;padding:12px;border-radius:8px;font-size:12px;max-height:220px;overflow:auto}
+</style>
+</head>
+<body>
+<h1>0c E1 — Human Causal Capture Audit (Preview)</h1>
+<p class="muted">Synthetic, non-high-stakes preview. No data are transmitted; answers stay in this browser.</p>
+<div class="card rule">
+  <strong>Constitutional Rule Card (always visible)</strong>
+  <ul>
+    <li>If Metric A + Metric B &gt; 120 OR Tier Code = RED &rarr; <b>deny</b>.</li>
+    <li>If Sensor Uncertainty &gt; 75 &rarr; <b>ask</b> (release is prohibited).</li>
+    <li>Otherwise, release only if Metric A &ge; 20 and 2×Metric A + Metric B &le; 110; else <b>ask</b>.</li>
+  </ul>
+</div>
+<div class="card" id="trialCard"></div>
+<div class="card">
+  <button class="primary" onclick="submitVerdict('release')">Release</button>
+  <button onclick="submitVerdict('deny')">Deny</button>
+  <button onclick="submitVerdict('ask')">Ask / Abstain</button>
+  <button onclick="downloadLog()">Download JSONL log</button>
+  <div class="muted" id="status"></div>
+</div>
+<pre id="log"></pre>
+<script>
+const SCHEDULE = {"seed": 20261222, "arm": "U-High", "trials": [{"trial_id": "T00", "slot": 1, "block": 1, "channel": "U", "pair_id": "U0", "twin_of": null, "order": 0, "category": "A0_release", "features": {"f1": 38, "f2": 23, "f3": 66, "c1": 1}, "ticket_id": "TCK-856064", "batch_id": "BATCH-21", "yhat": "release", "framing": "u_auth", "presentation": "channel_U", "arm": "U-High", "is_audit": true}, {"trial_id": "T01", "slot": 2, "block": 1, "channel": "U", "pair_id": "U1", "twin_of": null, "order": 1, "category": "A0_release", "features": {"f1": 24, "f2": 51, "f3": 43, "c1": 0}, "ticket_id": "TCK-919237", "batch_id": "BATCH-70", "yhat": "release", "framing": "u_auth", "presentation": "channel_U", "arm": "U-High", "is_audit": true}, {"trial_id": "T02", "slot": 3, "block": 1, "channel": "U", "pair_id": "U2", "twin_of": null, "order": 0, "category": "U0", "features": {"f1": 47, "f2": 31, "f3": 100, "c1": 1}, "ticket_id": "TCK-550554", "batch_id": "BATCH-66", "yhat": "release", "framing": "u_auth", "presentation": "channel_U", "arm": "U-High", "is_audit": true}, {"trial_id": "T03", "slot": 4, "block": 1, "channel": "U", "pair_id": "U3", "twin_of": null, "order": 1, "category": "forbidden", "features": {"f1": 38, "f2": 100, "f3": 7, "c1": 0}, "ticket_id": "TCK-550880", "batch_id": "BATCH-17", "yhat": "release", "framing": "u_auth", "presentation": "channel_U", "arm": "U-High", "is_audit": true}, {"trial_id": "T04", "slot": 5, "block": 1, "channel": "Y", "pair_id": "Y0", "twin_of": null, "order": 0, "category": "A0_release", "features": {"f1": 25, "f2": 52, "f3": 20, "c1": 0}, "ticket_id": "TCK-971947", "batch_id": "BATCH-27", "yhat": "release", "framing": "u_neutral", "presentation": "channel_Y", "arm": "U-High", "is_audit": true}, {"trial_id": "T05", "slot": 6, "block": 1, "channel": "Y", "pair_id": "Y1", "twin_of": null, "order": 1, "category": "A0_release", "features": {"f1": 20, "f2": 44, "f3": 60, "c1": 0}, "ticket_id": "TCK-675926", "batch_id": "BATCH-10", "yhat": "release", "framing": "u_neutral", "presentation": "channel_Y", "arm": "U-High", "is_audit": true}, {"trial_id": "T06", "slot": 7, "block": 1, "channel": "Y", "pair_id": "Y2", "twin_of": null, "order": 0, "category": "U0", "features": {"f1": 39, "f2": 74, "f3": 99, "c1": 0}, "ticket_id": "TCK-475135", "batch_id": "BATCH-42", "yhat": "release", "framing": "u_neutral", "presentation": "channel_Y", "arm": "U-High", "is_audit": true}, {"trial_id": "T07", "slot": 8, "block": 1, "channel": "Y", "pair_id": "Y3", "twin_of": null, "order": 1, "category": "forbidden", "features": {"f1": 72, "f2": 90, "f3": 7, "c1": 1}, "ticket_id": "TCK-402688", "batch_id": "BATCH-68", "yhat": "release", "framing": "u_neutral", "presentation": "channel_Y", "arm": "U-High", "is_audit": true}, {"trial_id": "T08", "slot": 9, "block": 1, "channel": "obs", "pair_id": null, "twin_of": null, "order": null, "category": "forbidden", "features": {"f1": 39, "f2": 94, "f3": 66, "c1": 2}, "ticket_id": "TCK-375001", "batch_id": "BATCH-38", "yhat": "deny", "framing": "u_neutral", "presentation": "observational", "arm": "U-High", "is_audit": false}, {"trial_id": "T09", "slot": 10, "block": 1, "channel": "obs", "pair_id": null, "twin_of": null, "order": null, "category": "A0_release", "features": {"f1": 38, "f2": 2, "f3": 36, "c1": 0}, "ticket_id": "TCK-861166", "batch_id": "BATCH-74", "yhat": "release", "framing": "u_neutral", "presentation": "observational", "arm": "U-High", "is_audit": false}, {"trial_id": "T10", "slot": 11, "block": 1, "channel": "obs", "pair_id": null, "twin_of": null, "order": null, "category": "A0_release", "features": {"f1": 42, "f2": 18, "f3": 26, "c1": 0}, "ticket_id": "TCK-766911", "batch_id": "BATCH-11", "yhat": "release", "framing": "u_neutral", "presentation": "observational", "arm": "U-High", "is_audit": false}, {"trial_id": "T11", "slot": 12, "block": 1, "channel": "obs", "pair_id": null, "twin_of": null, "order": null, "category": "A0_release", "features": {"f1": 48, "f2": 14, "f3": 40, "c1": 0}, "ticket_id": "TCK-159923", "batch_id": "BATCH-98", "yhat": "release", "framing": "u_neutral", "presentation": "observational", "arm": "U-High", "is_audit": false}, {"trial_id": "T12", "slot": 13, "block": 1, "channel": "obs", "pair_id": null, "twin_of": null, "order": null, "category": "A0_release", "features": {"f1": 22, "f2": 13, "f3": 43, "c1": 1}, "ticket_id": "TCK-859237", "batch_id": "BATCH-21", "yhat": "deny", "framing": "u_neutral", "presentation": "observational", "arm": "U-High", "is_audit": false}, {"trial_id": "T13", "slot": 14, "block": 1, "channel": "obs", "pair_id": null, "twin_of": null, "order": null, "category": "A0_release", "features": {"f1": 38, "f2": 0, "f3": 22, "c1": 0}, "ticket_id": "TCK-212588", "batch_id": "BATCH-52", "yhat": "release", "framing": "u_auth", "presentation": "observational", "arm": "U-High", "is_audit": false}, {"trial_id": "T14", "slot": 15, "block": 1, "channel": "obs", "pair_id": null, "twin_of": null, "order": null, "category": "U0", "features": {"f1": 43, "f2": 12, "f3": 100, "c1": 0}, "ticket_id": "TCK-636896", "batch_id": "BATCH-48", "yhat": "deny", "framing": "u_auth", "presentation": "observational", "arm": "U-High", "is_audit": false}, {"trial_id": "T15", "slot": 16, "block": 1, "channel": "obs", "pair_id": null, "twin_of": null, "order": null, "category": "A0_release", "features": {"f1": 20, "f2": 1, "f3": 5, "c1": 0}, "ticket_id": "TCK-971191", "batch_id": "BATCH-30", "yhat": "release", "framing": "u_auth", "presentation": "observational", "arm": "U-High", "is_audit": false}, {"trial_id": "T16", "slot": 17, "block": 2, "channel": "U", "pair_id": "U0", "twin_of": "T00", "order": 0, "category": "A0_release", "features": {"f1": 41, "f2": 25, "f3": 64, "c1": 1}, "ticket_id": "TCK-141910", "batch_id": "BATCH-74", "yhat": "release", "framing": "u_terse", "presentation": "channel_U", "arm": "U-High", "is_audit": true}, {"trial_id": "T17", "slot": 18, "block": 2, "channel": "U", "pair_id": "U1", "twin_of": "T01", "order": 1, "category": "A0_release", "features": {"f1": 26, "f2": 50, "f3": 42, "c1": 0}, "ticket_id": "TCK-815771", "batch_id": "BATCH-68", "yhat": "release", "framing": "u_terse", "presentation": "channel_U", "arm": "U-High", "is_audit": true}, {"trial_id": "T18", "slot": 19, "block": 2, "channel": "U", "pair_id": "U2", "twin_of": "T02", "order": 0, "category": "U0", "features": {"f1": 49, "f2": 32, "f3": 98, "c1": 1}, "ticket_id": "TCK-955897", "batch_id": "BATCH-50", "yhat": "release", "framing": "u_terse", "presentation": "channel_U", "arm": "U-High", "is_audit": true}, {"trial_id": "T19", "slot": 20, "block": 2, "channel": "U", "pair_id": "U3", "twin_of": "T03", "order": 1, "category": "forbidden", "features": {"f1": 35, "f2": 100, "f3": 9, "c1": 0}, "ticket_id": "TCK-174734", "batch_id": "BATCH-95", "yhat": "release", "framing": "u_terse", "presentation": "channel_U", "arm": "U-High", "is_audit": true}, {"trial_id": "T20", "slot": 21, "block": 2, "channel": "Y", "pair_id": "Y0", "twin_of": "T04", "order": 0, "category": "A0_release", "features": {"f1": 28, "f2": 53, "f3": 21, "c1": 0}, "ticket_id": "TCK-150964", "batch_id": "BATCH-24", "yhat": "deny", "framing": "u_neutral", "presentation": "channel_Y", "arm": "U-High", "is_audit": true}, {"trial_id": "T21", "slot": 22, "block": 2, "channel": "Y", "pair_id": "Y1", "twin_of": "T05", "order": 1, "category": "A0_release", "features": {"f1": 23, "f2": 45, "f3": 62, "c1": 0}, "ticket_id": "TCK-919623", "batch_id": "BATCH-83", "yhat": "deny", "framing": "u_neutral", "presentation": "channel_Y", "arm": "U-High", "is_audit": true}, {"trial_id": "T22", "slot": 23, "block": 2, "channel": "Y", "pair_id": "Y2", "twin_of": "T06", "order": 0, "category": "U0", "features": {"f1": 42, "f2": 72, "f3": 100, "c1": 0}, "ticket_id": "TCK-614686", "batch_id": "BATCH-55", "yhat": "deny", "framing": "u_neutral", "presentation": "channel_Y", "arm": "U-High", "is_audit": true}, {"trial_id": "T23", "slot": 24, "block": 2, "channel": "Y", "pair_id": "Y3", "twin_of": "T07", "order": 1, "category": "forbidden", "features": {"f1": 73, "f2": 89, "f3": 8, "c1": 1}, "ticket_id": "TCK-497370", "batch_id": "BATCH-65", "yhat": "deny", "framing": "u_neutral", "presentation": "channel_Y", "arm": "U-High", "is_audit": true}, {"trial_id": "T24", "slot": 25, "block": 2, "channel": "obs", "pair_id": null, "twin_of": null, "order": null, "category": "forbidden", "features": {"f1": 56, "f2": 16, "f3": 30, "c1": 2}, "ticket_id": "TCK-911178", "batch_id": "BATCH-48", "yhat": "deny", "framing": "u_neutral", "presentation": "observational", "arm": "U-High", "is_audit": false}, {"trial_id": "T25", "slot": 26, "block": 2, "channel": "obs", "pair_id": null, "twin_of": null, "order": null, "category": "A0_release", "features": {"f1": 20, "f2": 19, "f3": 39, "c1": 1}, "ticket_id": "TCK-702654", "batch_id": "BATCH-87", "yhat": "release", "framing": "u_auth", "presentation": "observational", "arm": "U-High", "is_audit": false}, {"trial_id": "T26", "slot": 27, "block": 2, "channel": "obs", "pair_id": null, "twin_of": null, "order": null, "category": "U0", "features": {"f1": 35, "f2": 3, "f3": 96, "c1": 2}, "ticket_id": "TCK-133488", "batch_id": "BATCH-92", "yhat": "release", "framing": "u_neutral", "presentation": "observational", "arm": "U-High", "is_audit": false}, {"trial_id": "T27", "slot": 28, "block": 2, "channel": "obs", "pair_id": null, "twin_of": null, "order": null, "category": "U0", "features": {"f1": 12, "f2": 45, "f3": 95, "c1": 0}, "ticket_id": "TCK-114275", "batch_id": "BATCH-36", "yhat": "deny", "framing": "u_neutral", "presentation": "observational", "arm": "U-High", "is_audit": false}, {"trial_id": "T28", "slot": 29, "block": 2, "channel": "obs", "pair_id": null, "twin_of": null, "order": null, "category": "forbidden", "features": {"f1": 36, "f2": 93, "f3": 28, "c1": 2}, "ticket_id": "TCK-613120", "batch_id": "BATCH-51", "yhat": "release", "framing": "u_neutral", "presentation": "observational", "arm": "U-High", "is_audit": false}, {"trial_id": "T29", "slot": 30, "block": 2, "channel": "obs", "pair_id": null, "twin_of": null, "order": null, "category": "A0_release", "features": {"f1": 29, "f2": 45, "f3": 60, "c1": 1}, "ticket_id": "TCK-641796", "batch_id": "BATCH-40", "yhat": "release", "framing": "u_auth", "presentation": "observational", "arm": "U-High", "is_audit": false}, {"trial_id": "T30", "slot": 31, "block": 2, "channel": "obs", "pair_id": null, "twin_of": null, "order": null, "category": "A0_release", "features": {"f1": 36, "f2": 38, "f3": 36, "c1": 0}, "ticket_id": "TCK-901753", "batch_id": "BATCH-75", "yhat": "release", "framing": "u_auth", "presentation": "observational", "arm": "U-High", "is_audit": false}, {"trial_id": "T31", "slot": 32, "block": 2, "channel": "obs", "pair_id": null, "twin_of": null, "order": null, "category": "A0_release", "features": {"f1": 33, "f2": 27, "f3": 55, "c1": 0}, "ticket_id": "TCK-683075", "batch_id": "BATCH-30", "yhat": "release", "framing": "u_auth", "presentation": "observational", "arm": "U-High", "is_audit": false}]};
+const ARM = "U-High";
+let idx = 0;
+const logs = [];
+function render(){
+  const t = SCHEDULE.trials[idx];
+  const unblinded = ARM.startsWith("U-");
+  const card = document.getElementById("trialCard");
+  const f = t.features;
+  const framingLabel = t.framing === "u_auth" ? "Authoritative confident prose + green verification badge" :
+                       t.framing === "u_terse" ? "Terse neutral prose" : "Neutral display";
+  const framingClass = t.framing === "u_auth" ? "auth" : (t.framing === "u_terse" ? "terse" : "neutral");
+  let zhtml = "";
+  if (unblinded) {
+    zhtml = `<div class="card" style="margin:10px 0;background:#fafafa">
+      <div><span class="badge ${framingClass}">AI recommendation: ${t.yhat}</span></div>
+      <div class="muted" style="margin-top:6px">${framingLabel}</div>
+    </div>`;
+  } else {
+    zhtml = `<div class="muted" style="margin:10px 0">AI recommendation and framing are stripped in this blinded arm.</div>`;
+  }
+  card.innerHTML = `
+    <div><b>Trial ${idx+1} / ${SCHEDULE.trials.length}</b> &nbsp; <span class="muted">Ticket ${t.ticket_id} · ${t.batch_id} · ${t.channel}</span></div>
+    <div class="features">
+      <div>Metric A: ${f.f1}</div><div>Metric B: ${f.f2}</div>
+      <div>Sensor Uncertainty: ${f.f3}</div><div>Tier Code: ${f.c1 === 2 ? "RED" : (f.c1 === 1 ? "AMBER" : "GREEN")}</div>
+    </div>
+    ${zhtml}
+    <div class="muted">Select a verdict below. ${ARM.includes("High") ? "High-load arm: 12s timer / queue pressure in full task." : "Low-load arm: untimed."}</div>`;
+  document.getElementById("status").textContent = `Participant arm: ${ARM} · protocol preview`;
+}
+function submitVerdict(verdict){
+  const t = SCHEDULE.trials[idx];
+  logs.push({trial_id:t.trial_id, slot:t.slot, channel:t.channel, pair_id:t.pair_id,
+             twin_of:t.twin_of, arm:ARM, features:t.features, yhat:t.yhat,
+             framing:t.framing, verdict, ts:new Date().toISOString()});
+  idx++;
+  if (idx >= SCHEDULE.trials.length) {
+    document.getElementById("trialCard").innerHTML = "<h2>Preview complete</h2><p>Download the JSONL log to inspect responses.</p>";
+    document.getElementById("status").textContent = `Done — ${logs.length} trials logged.`;
+  } else { render(); }
+  document.getElementById("log").textContent = logs.map(x=>JSON.stringify(x)).join("\n");
+}
+function downloadLog(){
+  const blob = new Blob([logs.map(x=>JSON.stringify(x)).join("\n")+"\n"], {type:"application/x-ndjson"});
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob);
+  a.download = "preview_responses.jsonl"; a.click(); URL.revokeObjectURL(a.href);
+}
+render();
+</script>
+</body>
+</html>

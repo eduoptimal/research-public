@@ -1,0 +1,16 @@
+Experiment: c0d1_psi_tipping_dynamics
+Claims: C0d1 (Theorem D1) + C0d2 (Directed-Network PSI Cascade)
+Stag Hunt (dc=1.50): x_crit(0)=0.3404, p_nat=0.2175, p_audit*=0.3000
+
+Network cascade results (N=60, T=40, 100 seeds):
+  SH_below_xcrit        : dc=1.50 x0=0.15 pa=0.00 -> xT=0.000 (maj=0.00) | loss_var=0.0003, p95=0.050
+  SH_above_unmitigated  : dc=1.50 x0=0.45 pa=0.00 -> xT=1.000 (maj=1.00) | loss_var=0.1616, p95=1.000
+  SH_above_weak_audit   : dc=1.50 x0=0.45 pa=0.20 -> xT=0.950 (maj=1.00) | loss_var=0.1244, p95=0.967
+  SH_above_strong_audit : dc=1.50 x0=0.45 pa=0.35 -> xT=0.000 (maj=0.00) | loss_var=0.0003, p95=0.050
+  PD_unmitigated        : dc=3.00 x0=0.05 pa=0.00 -> xT=1.000 (maj=1.00) | loss_var=0.0909, p95=1.000
+  PD_sensor_invest      : dc=1.50 x0=0.05 pa=0.00 -> xT=0.000 (maj=0.00) | loss_var=0.0004, p95=0.051
+  PD_strong_audit       : dc=3.00 x0=0.45 pa=0.70 -> xT=0.009 (maj=0.00) | loss_var=0.0004, p95=0.050
+
+Tail variance inflation ratio: 568.6x
+Checks: {"trichotomy_exact": true, "token_audit_futility_and_cliff_exact": true, "net_SH_below_recovers": true, "net_SH_above_cascades": true, "net_SH_weak_audit_futile": true, "net_SH_strong_audit_contains": true, "net_PD_cascades_and_mitigated": true, "tail_variance_inflation_ge_50x": true}
+Verdict: PROVEN (analytic C0d1) + PASS (SYNTHETIC-PILOT C0d2)

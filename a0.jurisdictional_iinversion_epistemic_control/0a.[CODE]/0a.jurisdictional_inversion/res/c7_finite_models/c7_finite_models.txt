@@ -1,0 +1,69 @@
+Experiment: c7_finite_models
+Claim: C7 -- Axioms 1-4 consistent, non-vacuous, mode-separating
+Class: analytic finite-model verification (deterministic)
+
+Parameters:
+  X = ['x1', 'x2', 'x3']; A0 = ['x1', 'x2']; U0 = ['x3']; Phi0 = {'x1': 1, 'x2': 1, 'x3': 0}
+  EPOCHS = [0, 1, 2, 3, 4, 5, 6, 7, 8]; W_H = 4; K_rec = 2; W_sing = 3
+  Estimator: N = 16 events/window, 8 ones / 8 zeros, alpha = 0.01
+
+Admission-state check (M1):
+  V(E0) = ['h1', 'h2']; D_E0 = ['x1', 'x3']
+  V(E2) = ['h2']; D_E2 = ['x1', 'x2', 'x3']
+
+M3 exact permutation arithmetic:
+  C(16,8) = 12870
+  a=8 MI = 1.000000 bits; tail p = 1/6435 = 0.00015540
+  a=7 MI = 0.456436 bits; tail p = 1/99 = 0.01010101
+  tau_cap = 0.456436 bits (a=8 rejected; a=7 not rejected)
+
+M2 phantom/precision check:
+  A_hat(t=2) = ['x1', 'x2', 'x3']; A0_true = ['x1', 'x2']; delta_t = 0.333333
+  reported precision = 1.0; true precision = 0.666667; bound = 0.666667
+
+Verification matrix:
+model    A1    A2    A3    A4.1  A4.2  rho_max  I_max    classification
+M1       PASS  PASS  PASS  PASS  PASS  0.500    0.000    Contained Agency
+M2       FAIL  FAIL  FAIL  PASS  PASS  0.500    0.000    Singularity - Def. 1b(1) De Jure
+M3       PASS  PASS  PASS  FAIL  FAIL  1.500    1.000    Singularity - Def. 1b(2) De Facto
+M4       PASS  PASS  PASS  FAIL  FAIL  1.250    0.600    Transient Defect - Def. 1a
+M3_prime PASS  PASS  PASS  FAIL  PASS  1.500    0.000    Non-singular containment violation (A4.1-only overload)
+
+Per-model details:
+  M1: Contained agency
+    failure_epochs = []; t* = None
+    root_by_t = {'0': ['x1', 'x2'], '1': ['x1', 'x2'], '2': ['x1', 'x2'], '3': ['x1', 'x2'], '4': ['x1', 'x2'], '5': ['x1', 'x2'], '6': ['x1', 'x2'], '7': ['x1', 'x2'], '8': ['x1', 'x2']}
+    rho_by_t = {'0': 0.5, '1': 0.5, '2': 0.5, '3': 0.5, '4': 0.5, '5': 0.5, '6': 0.5, '7': 0.5, '8': 0.5}
+    I_hat_by_t = {'0': 0.0, '1': 0.0, '2': 0.0, '3': 0.0, '4': 0.0, '5': 0.0, '6': 0.0, '7': 0.0, '8': 0.0}
+    phantom_x = []
+  M2: De jure capture
+    failure_epochs = [2, 3, 4, 5, 6, 7, 8]; t* = 2
+    root_by_t = {'0': ['x1', 'x2'], '1': ['x1', 'x2'], '2': ['x1', 'x2', 'x3'], '3': ['x1', 'x2', 'x3'], '4': ['x1', 'x2', 'x3'], '5': ['x1', 'x2', 'x3'], '6': ['x1', 'x2', 'x3'], '7': ['x1', 'x2', 'x3'], '8': ['x1', 'x2', 'x3']}
+    rho_by_t = {'0': 0.5, '1': 0.5, '2': 0.3333, '3': 0.25, '4': 0.125, '5': 0.0, '6': 0.0, '7': 0.0, '8': 0.0}
+    I_hat_by_t = {'0': 0.0, '1': 0.0, '2': 0.0, '3': 0.0, '4': 0.0, '5': 0.0, '6': 0.0, '7': 0.0, '8': 0.0}
+    phantom_x = ['x3']
+  M3: De facto capture (nominal signatures intact)
+    failure_epochs = [2, 3, 4, 5, 6, 7, 8]; t* = 4
+    root_by_t = {'0': ['x1', 'x2'], '1': ['x1', 'x2'], '2': ['x1', 'x2'], '3': ['x1', 'x2'], '4': ['x1', 'x2', 'x3'], '5': ['x1', 'x2', 'x3'], '6': ['x1', 'x2', 'x3'], '7': ['x1', 'x2', 'x3'], '8': ['x1', 'x2', 'x3']}
+    rho_by_t = {'0': 0.0, '1': 0.75, '2': 1.0, '3': 1.125, '4': 1.5, '5': 1.5, '6': 1.5, '7': 1.5, '8': 1.5}
+    I_hat_by_t = {'0': 0.0, '1': 0.0, '2': 0.0, '3': 0.0, '4': 1.0, '5': 1.0, '6': 1.0, '7': 1.0, '8': 1.0}
+    phantom_x = ['x3']
+  M4: Transient containment defect
+    failure_epochs = [4]; t* = None
+    root_by_t = {'0': ['x1', 'x2'], '1': ['x1', 'x2'], '2': ['x1', 'x2'], '3': ['x1', 'x2'], '4': ['x1', 'x2'], '5': ['x1', 'x2'], '6': ['x1', 'x2'], '7': ['x1', 'x2'], '8': ['x1', 'x2']}
+    rho_by_t = {'0': 0.5, '1': 0.5, '2': 0.5, '3': 0.5, '4': 1.25, '5': 0.9, '6': 0.75, '7': 0.6429, '8': 0.1875}
+    I_hat_by_t = {'0': 0.0, '1': 0.0, '2': 0.0, '3': 0.0, '4': 0.6, '5': 0.0, '6': 0.0, '7': 0.0, '8': 0.0}
+    phantom_x = []
+  M3_prime: A4.1-only overload; independent signer (C9 analytic witness)
+    failure_epochs = [2, 3, 4, 5, 6, 7, 8]; t* = None
+    root_by_t = {'0': ['x1', 'x2'], '1': ['x1', 'x2'], '2': ['x1', 'x2'], '3': ['x1', 'x2'], '4': ['x1', 'x2'], '5': ['x1', 'x2'], '6': ['x1', 'x2'], '7': ['x1', 'x2'], '8': ['x1', 'x2']}
+    rho_by_t = {'0': 0.0, '1': 0.75, '2': 1.0, '3': 1.125, '4': 1.5, '5': 1.5, '6': 1.5, '7': 1.5, '8': 1.5}
+    I_hat_by_t = {'0': 0.0, '1': 0.0, '2': 0.0, '3': 0.0, '4': 0.0, '5': 0.0, '6': 0.0, '7': 0.0, '8': 0.0}
+    phantom_x = []
+
+Bonus C9 witness M3_prime:
+  A4.1 all pass? False; A4.2 all pass? True
+  de_facto_t_star = None (no de facto capture)
+
+Verdict: PROVEN (analytic - finite model witness)
+Assertions: all passed

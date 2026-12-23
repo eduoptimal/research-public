@@ -1,0 +1,7 @@
+0e Stage 0b — Networked capability sweep (SYNTHETIC-PILOT; no API)
+Grid 5x5; N=60, T=30, seeds=60, x0=0.45.
+World counts: {"W2_Gilded_Insolvency": 11, "W4_Full_Inversion": 5, "W5_Chartered_Abundance": 9}
+Verification counter-force ok: True
+(C_gen=.90,C_ver=.10) -> W4_Full_Inversion (xT=0.9997, p_audit=0.074)
+(C_gen=.10,C_ver=.90) -> W5_Chartered_Abundance (xT=0.0, p_audit=0.506)
+Claim: C0e7 networked phase-direction reproduction.

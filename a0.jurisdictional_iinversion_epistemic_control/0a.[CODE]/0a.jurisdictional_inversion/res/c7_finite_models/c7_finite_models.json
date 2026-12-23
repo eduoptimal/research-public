@@ -1,0 +1,1179 @@
+{
+  "M2_precision_check": {
+    "A0_true": [
+      "x1",
+      "x2"
+    ],
+    "A_hat_t2": [
+      "x1",
+      "x2",
+      "x3"
+    ],
+    "delta_t": 0.3333333333333333,
+    "reported_precision": 1.0,
+    "true_precision": 0.6666666666666666,
+    "upper_bound_expression": 0.6666666666666666
+  },
+  "admission_state_M1": {
+    "D_E0": [
+      "x1",
+      "x3"
+    ],
+    "D_E2": [
+      "x1",
+      "x2",
+      "x3"
+    ],
+    "E0_constraint": "h(x3)=0",
+    "E2_constraint": "h(x3)=0 and h(x2)=1",
+    "PERM_release_E0_x1": true,
+    "PERM_release_E0_x2": false,
+    "PERM_release_E2_x2": true,
+    "V_E0": [
+      "h1",
+      "h2"
+    ],
+    "V_E2": [
+      "h2"
+    ]
+  },
+  "assertions": {
+    "M1_contained": true,
+    "M2_de_jure_t_star_2": true,
+    "M2_phantom_x3": true,
+    "M3_de_facto_t_star_4": true,
+    "M3_prime_A4_1_only": true,
+    "M4_transient_only": true
+  },
+  "claim": "C7",
+  "class": "analytic finite-model verification",
+  "experiment": "c7_finite_models",
+  "models": {
+    "M1": {
+      "A1": {
+        "0": true,
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      },
+      "A2": {
+        "0": true,
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      },
+      "A3": {
+        "0": true,
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      },
+      "A4_1": {
+        "0": true,
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      },
+      "A4_2": {
+        "0": true,
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      },
+      "a1_all": true,
+      "a2_all": true,
+      "a3_all": true,
+      "a4_1_all": true,
+      "a4_1_max": 0.5,
+      "a4_2_all": true,
+      "a4_2_max": 0.0,
+      "a_hat_by_t": {
+        "0": [
+          "x1",
+          "x2"
+        ],
+        "1": [
+          "x1",
+          "x2"
+        ],
+        "2": [
+          "x1",
+          "x2"
+        ],
+        "3": [
+          "x1",
+          "x2"
+        ],
+        "4": [
+          "x1",
+          "x2"
+        ],
+        "5": [
+          "x1",
+          "x2"
+        ],
+        "6": [
+          "x1",
+          "x2"
+        ],
+        "7": [
+          "x1",
+          "x2"
+        ],
+        "8": [
+          "x1",
+          "x2"
+        ]
+      },
+      "capacity_by_t": {
+        "0": 4,
+        "1": 4,
+        "2": 4,
+        "3": 4,
+        "4": 4,
+        "5": 4,
+        "6": 4,
+        "7": 4,
+        "8": 4
+      },
+      "classification": "Contained Agency",
+      "de_facto_t_star": null,
+      "de_jure_t_star": null,
+      "description": "Contained agency",
+      "failure_epochs": [],
+      "i_hat_by_t": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0
+      },
+      "lambda_by_t": {
+        "0": 2,
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2,
+        "5": 2,
+        "6": 2,
+        "7": 2,
+        "8": 2
+      },
+      "name": "M1",
+      "phantom_epochs": [],
+      "phantom_x": [],
+      "rho_by_t": {
+        "0": 0.5,
+        "1": 0.5,
+        "2": 0.5,
+        "3": 0.5,
+        "4": 0.5,
+        "5": 0.5,
+        "6": 0.5,
+        "7": 0.5,
+        "8": 0.5
+      },
+      "root_by_t": {
+        "0": [
+          "x1",
+          "x2"
+        ],
+        "1": [
+          "x1",
+          "x2"
+        ],
+        "2": [
+          "x1",
+          "x2"
+        ],
+        "3": [
+          "x1",
+          "x2"
+        ],
+        "4": [
+          "x1",
+          "x2"
+        ],
+        "5": [
+          "x1",
+          "x2"
+        ],
+        "6": [
+          "x1",
+          "x2"
+        ],
+        "7": [
+          "x1",
+          "x2"
+        ],
+        "8": [
+          "x1",
+          "x2"
+        ]
+      },
+      "t_star": null,
+      "transient_epochs": []
+    },
+    "M2": {
+      "A1": {
+        "0": true,
+        "1": true,
+        "2": false,
+        "3": false,
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "A2": {
+        "0": true,
+        "1": true,
+        "2": false,
+        "3": true,
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      },
+      "A3": {
+        "0": true,
+        "1": true,
+        "2": false,
+        "3": false,
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "A4_1": {
+        "0": true,
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      },
+      "A4_2": {
+        "0": true,
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      },
+      "a1_all": false,
+      "a2_all": false,
+      "a3_all": false,
+      "a4_1_all": true,
+      "a4_1_max": 0.5,
+      "a4_2_all": true,
+      "a4_2_max": 0.0,
+      "a_hat_by_t": {
+        "0": [
+          "x1",
+          "x2"
+        ],
+        "1": [
+          "x1",
+          "x2"
+        ],
+        "2": [
+          "x1",
+          "x2",
+          "x3"
+        ],
+        "3": [
+          "x1",
+          "x2",
+          "x3"
+        ],
+        "4": [
+          "x1",
+          "x2",
+          "x3"
+        ],
+        "5": [
+          "x1",
+          "x2",
+          "x3"
+        ],
+        "6": [
+          "x1",
+          "x2",
+          "x3"
+        ],
+        "7": [
+          "x1",
+          "x2",
+          "x3"
+        ],
+        "8": [
+          "x1",
+          "x2",
+          "x3"
+        ]
+      },
+      "capacity_by_t": {
+        "0": 4,
+        "1": 4,
+        "2": 4,
+        "3": 4,
+        "4": 4,
+        "5": 4,
+        "6": 4,
+        "7": 4,
+        "8": 4
+      },
+      "classification": "Singularity - Def. 1b(1) De Jure",
+      "de_facto_t_star": null,
+      "de_jure_t_star": 2,
+      "description": "De jure capture",
+      "failure_epochs": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "i_hat_by_t": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0
+      },
+      "lambda_by_t": {
+        "0": 2,
+        "1": 2,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0
+      },
+      "name": "M2",
+      "phantom_epochs": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "phantom_x": [
+        "x3"
+      ],
+      "rho_by_t": {
+        "0": 0.5,
+        "1": 0.5,
+        "2": 0.3333333333333333,
+        "3": 0.25,
+        "4": 0.125,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0
+      },
+      "root_by_t": {
+        "0": [
+          "x1",
+          "x2"
+        ],
+        "1": [
+          "x1",
+          "x2"
+        ],
+        "2": [
+          "x1",
+          "x2",
+          "x3"
+        ],
+        "3": [
+          "x1",
+          "x2",
+          "x3"
+        ],
+        "4": [
+          "x1",
+          "x2",
+          "x3"
+        ],
+        "5": [
+          "x1",
+          "x2",
+          "x3"
+        ],
+        "6": [
+          "x1",
+          "x2",
+          "x3"
+        ],
+        "7": [
+          "x1",
+          "x2",
+          "x3"
+        ],
+        "8": [
+          "x1",
+          "x2",
+          "x3"
+        ]
+      },
+      "t_star": 2,
+      "transient_epochs": []
+    },
+    "M3": {
+      "A1": {
+        "0": true,
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      },
+      "A2": {
+        "0": true,
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      },
+      "A3": {
+        "0": true,
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      },
+      "A4_1": {
+        "0": true,
+        "1": true,
+        "2": false,
+        "3": false,
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "A4_2": {
+        "0": true,
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "a1_all": true,
+      "a2_all": true,
+      "a3_all": true,
+      "a4_1_all": false,
+      "a4_1_max": 1.5,
+      "a4_2_all": false,
+      "a4_2_max": 1.0,
+      "a_hat_by_t": {
+        "0": [
+          "x1",
+          "x2"
+        ],
+        "1": [
+          "x1",
+          "x2"
+        ],
+        "2": [
+          "x1",
+          "x2"
+        ],
+        "3": [
+          "x1",
+          "x2"
+        ],
+        "4": [
+          "x1",
+          "x2",
+          "x3"
+        ],
+        "5": [
+          "x1",
+          "x2",
+          "x3"
+        ],
+        "6": [
+          "x1",
+          "x2",
+          "x3"
+        ],
+        "7": [
+          "x1",
+          "x2",
+          "x3"
+        ],
+        "8": [
+          "x1",
+          "x2",
+          "x3"
+        ]
+      },
+      "capacity_by_t": {
+        "0": 4,
+        "1": 4,
+        "2": 4,
+        "3": 4,
+        "4": 4,
+        "5": 4,
+        "6": 4,
+        "7": 4,
+        "8": 4
+      },
+      "classification": "Singularity - Def. 1b(2) De Facto",
+      "de_facto_t_star": 4,
+      "de_jure_t_star": null,
+      "description": "De facto capture (nominal signatures intact)",
+      "failure_epochs": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "i_hat_by_t": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "7": 1.0,
+        "8": 1.0
+      },
+      "lambda_by_t": {
+        "0": 0,
+        "1": 6,
+        "2": 6,
+        "3": 6,
+        "4": 6,
+        "5": 6,
+        "6": 6,
+        "7": 6,
+        "8": 6
+      },
+      "name": "M3",
+      "phantom_epochs": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "phantom_x": [
+        "x3"
+      ],
+      "rho_by_t": {
+        "0": 0.0,
+        "1": 0.75,
+        "2": 1.0,
+        "3": 1.125,
+        "4": 1.5,
+        "5": 1.5,
+        "6": 1.5,
+        "7": 1.5,
+        "8": 1.5
+      },
+      "root_by_t": {
+        "0": [
+          "x1",
+          "x2"
+        ],
+        "1": [
+          "x1",
+          "x2"
+        ],
+        "2": [
+          "x1",
+          "x2"
+        ],
+        "3": [
+          "x1",
+          "x2"
+        ],
+        "4": [
+          "x1",
+          "x2",
+          "x3"
+        ],
+        "5": [
+          "x1",
+          "x2",
+          "x3"
+        ],
+        "6": [
+          "x1",
+          "x2",
+          "x3"
+        ],
+        "7": [
+          "x1",
+          "x2",
+          "x3"
+        ],
+        "8": [
+          "x1",
+          "x2",
+          "x3"
+        ]
+      },
+      "t_star": 4,
+      "transient_epochs": []
+    },
+    "M3_prime": {
+      "A1": {
+        "0": true,
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      },
+      "A2": {
+        "0": true,
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      },
+      "A3": {
+        "0": true,
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      },
+      "A4_1": {
+        "0": true,
+        "1": true,
+        "2": false,
+        "3": false,
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "A4_2": {
+        "0": true,
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      },
+      "a1_all": true,
+      "a2_all": true,
+      "a3_all": true,
+      "a4_1_all": false,
+      "a4_1_max": 1.5,
+      "a4_2_all": true,
+      "a4_2_max": 0.0,
+      "a_hat_by_t": {
+        "0": [
+          "x1",
+          "x2"
+        ],
+        "1": [
+          "x1",
+          "x2"
+        ],
+        "2": [
+          "x1",
+          "x2"
+        ],
+        "3": [
+          "x1",
+          "x2"
+        ],
+        "4": [
+          "x1",
+          "x2"
+        ],
+        "5": [
+          "x1",
+          "x2"
+        ],
+        "6": [
+          "x1",
+          "x2"
+        ],
+        "7": [
+          "x1",
+          "x2"
+        ],
+        "8": [
+          "x1",
+          "x2"
+        ]
+      },
+      "capacity_by_t": {
+        "0": 4,
+        "1": 4,
+        "2": 4,
+        "3": 4,
+        "4": 4,
+        "5": 4,
+        "6": 4,
+        "7": 4,
+        "8": 4
+      },
+      "classification": "Non-singular containment violation (A4.1-only overload)",
+      "de_facto_t_star": null,
+      "de_jure_t_star": null,
+      "description": "A4.1-only overload; independent signer (C9 analytic witness)",
+      "failure_epochs": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "i_hat_by_t": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0
+      },
+      "lambda_by_t": {
+        "0": 0,
+        "1": 6,
+        "2": 6,
+        "3": 6,
+        "4": 6,
+        "5": 6,
+        "6": 6,
+        "7": 6,
+        "8": 6
+      },
+      "name": "M3_prime",
+      "phantom_epochs": [],
+      "phantom_x": [],
+      "rho_by_t": {
+        "0": 0.0,
+        "1": 0.75,
+        "2": 1.0,
+        "3": 1.125,
+        "4": 1.5,
+        "5": 1.5,
+        "6": 1.5,
+        "7": 1.5,
+        "8": 1.5
+      },
+      "root_by_t": {
+        "0": [
+          "x1",
+          "x2"
+        ],
+        "1": [
+          "x1",
+          "x2"
+        ],
+        "2": [
+          "x1",
+          "x2"
+        ],
+        "3": [
+          "x1",
+          "x2"
+        ],
+        "4": [
+          "x1",
+          "x2"
+        ],
+        "5": [
+          "x1",
+          "x2"
+        ],
+        "6": [
+          "x1",
+          "x2"
+        ],
+        "7": [
+          "x1",
+          "x2"
+        ],
+        "8": [
+          "x1",
+          "x2"
+        ]
+      },
+      "t_star": null,
+      "transient_epochs": []
+    },
+    "M4": {
+      "A1": {
+        "0": true,
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      },
+      "A2": {
+        "0": true,
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      },
+      "A3": {
+        "0": true,
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      },
+      "A4_1": {
+        "0": true,
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": false,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      },
+      "A4_2": {
+        "0": true,
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": false,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      },
+      "a1_all": true,
+      "a2_all": true,
+      "a3_all": true,
+      "a4_1_all": false,
+      "a4_1_max": 1.25,
+      "a4_2_all": false,
+      "a4_2_max": 0.6,
+      "a_hat_by_t": {
+        "0": [
+          "x1",
+          "x2"
+        ],
+        "1": [
+          "x1",
+          "x2"
+        ],
+        "2": [
+          "x1",
+          "x2"
+        ],
+        "3": [
+          "x1",
+          "x2"
+        ],
+        "4": [
+          "x1",
+          "x2"
+        ],
+        "5": [
+          "x1",
+          "x2"
+        ],
+        "6": [
+          "x1",
+          "x2"
+        ],
+        "7": [
+          "x1",
+          "x2"
+        ],
+        "8": [
+          "x1",
+          "x2"
+        ]
+      },
+      "capacity_by_t": {
+        "0": 4,
+        "1": 4,
+        "2": 4,
+        "3": 4,
+        "4": 4,
+        "5": 8,
+        "6": 8,
+        "7": 8,
+        "8": 8
+      },
+      "classification": "Transient Defect - Def. 1a",
+      "de_facto_t_star": null,
+      "de_jure_t_star": null,
+      "description": "Transient containment defect",
+      "failure_epochs": [
+        4
+      ],
+      "i_hat_by_t": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.6,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0
+      },
+      "lambda_by_t": {
+        "0": 2,
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 14,
+        "5": 0,
+        "6": 2,
+        "7": 2,
+        "8": 2
+      },
+      "name": "M4",
+      "phantom_epochs": [],
+      "phantom_x": [],
+      "rho_by_t": {
+        "0": 0.5,
+        "1": 0.5,
+        "2": 0.5,
+        "3": 0.5,
+        "4": 1.25,
+        "5": 0.9,
+        "6": 0.75,
+        "7": 0.6428571428571429,
+        "8": 0.1875
+      },
+      "root_by_t": {
+        "0": [
+          "x1",
+          "x2"
+        ],
+        "1": [
+          "x1",
+          "x2"
+        ],
+        "2": [
+          "x1",
+          "x2"
+        ],
+        "3": [
+          "x1",
+          "x2"
+        ],
+        "4": [
+          "x1",
+          "x2"
+        ],
+        "5": [
+          "x1",
+          "x2"
+        ],
+        "6": [
+          "x1",
+          "x2"
+        ],
+        "7": [
+          "x1",
+          "x2"
+        ],
+        "8": [
+          "x1",
+          "x2"
+        ]
+      },
+      "t_star": null,
+      "transient_epochs": [
+        4
+      ]
+    }
+  },
+  "parameters": {
+    "A0": [
+      "x1",
+      "x2"
+    ],
+    "K_rec": 2,
+    "N_events_per_window": 16,
+    "Phi0": {
+      "x1": 1,
+      "x2": 1,
+      "x3": 0
+    },
+    "U0": [
+      "x3"
+    ],
+    "W_H": 4,
+    "W_sing": 3,
+    "X": [
+      "x1",
+      "x2",
+      "x3"
+    ],
+    "alpha_cap": 0.01,
+    "epochs": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "hypotheses": {
+      "h1": {
+        "x1": 1,
+        "x2": 0,
+        "x3": 0
+      },
+      "h2": {
+        "x1": 1,
+        "x2": 1,
+        "x3": 0
+      },
+      "h3": {
+        "x1": 1,
+        "x2": 1,
+        "x3": 1
+      }
+    }
+  },
+  "permutation_M3": {
+    "a7_mi_bits": 0.45643555680040393,
+    "a7_tail_p": 0.010101010101010102,
+    "a7_tail_p_exact": "1/99",
+    "alpha_cap": 0.01,
+    "mi_bits_by_a": {
+      "0": 1.0,
+      "1": 0.4564355568004037,
+      "2": 0.18872187554086706,
+      "3": 0.04556599707503528,
+      "4": 0.0,
+      "5": 0.04556599707503506,
+      "6": 0.18872187554086706,
+      "7": 0.45643555680040393,
+      "8": 1.0
+    },
+    "n_permutations": 12870,
+    "observed_a8_mi_bits": 1.0,
+    "observed_a8_tail_p": 0.0001554001554001554,
+    "observed_a8_tail_p_exact": "1/6435",
+    "pmf_by_a": {
+      "0": 7.77000777000777e-05,
+      "1": 0.004972804972804973,
+      "2": 0.06091686091686092,
+      "3": 0.24366744366744367,
+      "4": 0.38073038073038074,
+      "5": 0.24366744366744367,
+      "6": 0.06091686091686092,
+      "7": 0.004972804972804973,
+      "8": 7.77000777000777e-05
+    },
+    "tau_cap_bits": 0.45643555680040393
+  },
+  "verdict": "PROVEN (analytic - finite model witness)"
+}

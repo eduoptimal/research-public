@@ -1,0 +1,14 @@
+0e Stage 0 — Capability–Standing Phase Map (reduced-form synthetic synthesis)
+Class: SYNTHETIC_PILOT; not empirical; no API.
+Grid: 10x10; fixed C_pers=0.5, C_evade=0.2.
+Thresholds: p_audit*=0.3685, omega_crit=0.0958, x_crit=0.3404.
+Homogeneous world counts: {"W2_Gilded_Insolvency": 70, "W4_Full_Inversion": 20, "W5_Chartered_Abundance": 10}
+Core-periphery slice (omega=0.2) counts: {"W3_Bifurcated_Globe": 90, "W5_Chartered_Abundance": 10}
+Scalar-capability insufficiency pairs:
+  scalar=0.50 (C_gen=0.90, C_ver=0.10) -> W4_Full_Inversion
+  scalar=0.50 (C_gen=0.10, C_ver=0.90) -> W5_Chartered_Abundance
+  scalar=0.50 (C_gen=0.50, C_ver=0.50) -> W2_Gilded_Insolvency
+  scalar=0.20 (C_gen=0.20, C_ver=0.20) -> W2_Gilded_Insolvency
+Verification counter-force monotonic direction: True
+World 1 Miracle: structurally unavailable on grid (Omega/Acq=0).
+Claim mapping: C0e1 scalar insufficiency; C0e2 low-capability capture; C0e3 phase consistency; C0e4 counter-force.

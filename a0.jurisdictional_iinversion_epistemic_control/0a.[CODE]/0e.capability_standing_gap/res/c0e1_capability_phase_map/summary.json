@@ -1,0 +1,56 @@
+{
+  "claims": [
+    "C0e1",
+    "C0e2",
+    "C0e3",
+    "C0e4"
+  ],
+  "class": "SYNTHETIC_PILOT_REDUCED_FORM",
+  "fixed": {
+    "c_pers": 0.5,
+    "c_evade": 0.2,
+    "omega": 0.2
+  },
+  "thresholds": {
+    "p_audit_star": 0.3685,
+    "omega_crit": 0.0958,
+    "x_crit": 0.3404
+  },
+  "homogeneous_counts": {
+    "W2_Gilded_Insolvency": 70,
+    "W5_Chartered_Abundance": 10,
+    "W4_Full_Inversion": 20
+  },
+  "scalar_pairs": [
+    {
+      "c_gen": 0.9,
+      "c_ver": 0.1,
+      "scalar_mean": 0.5,
+      "world": "W4_Full_Inversion"
+    },
+    {
+      "c_gen": 0.1,
+      "c_ver": 0.9,
+      "scalar_mean": 0.5,
+      "world": "W5_Chartered_Abundance"
+    },
+    {
+      "c_gen": 0.5,
+      "c_ver": 0.5,
+      "scalar_mean": 0.5,
+      "world": "W2_Gilded_Insolvency"
+    },
+    {
+      "c_gen": 0.2,
+      "c_ver": 0.2,
+      "scalar_mean": 0.2,
+      "world": "W2_Gilded_Insolvency"
+    }
+  ],
+  "core_periphery_counts": {
+    "W3_Bifurcated_Globe": 90,
+    "W5_Chartered_Abundance": 10
+  },
+  "w1_miracle_available": false,
+  "verification_counterforce_ok": true
+}

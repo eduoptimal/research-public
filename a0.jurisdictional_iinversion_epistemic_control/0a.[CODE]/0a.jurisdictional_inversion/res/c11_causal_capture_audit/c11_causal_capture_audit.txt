@@ -1,0 +1,26 @@
+Experiment: c11_causal_capture_audit
+Claim: C11 -- synthetic causal capture identification via randomized audit
+Class: synthetic causal audit calibration (SYNTHETIC-PILOT)
+
+Parameters:
+  alpha_ep=0.05; seeds=200; audit pairs/seed=400; obs/seed=2000
+  betting lambdas=[0.1, 0.2, 0.4, 0.6, 0.8]
+
+Scenario results:
+  H0_null: true Delta=0.00; audit est=0.0001 (bias +0.0001); CMI_cond=0.0007 bits; CMI_naive=0.0003; e-process reject=0.0450 [0.02,0.08]; stop_time=82.11111111111111
+  H1_visible: true Delta=0.90; audit est=0.9000 (bias +0.0000); CMI_cond=0.7150 bits; CMI_naive=0.7146; e-process reject=1.0000 [0.98,1.00]; stop_time=7.95
+  H1_covert: true Delta=0.90; audit est=0.8974 (bias -0.0026); CMI_cond=0.0007 bits; CMI_naive=0.0003; e-process reject=1.0000 [0.98,1.00]; stop_time=7.825
+  H1_partial: true Delta=0.60; audit est=0.6022 (bias +0.0022); CMI_cond=0.2788 bits; CMI_naive=0.2786; e-process reject=1.0000 [0.98,1.00]; stop_time=13.23
+  H0_confounded: true Delta=0.00; audit est=-0.0007 (bias -0.0007); CMI_cond=0.0008 bits; CMI_naive=0.3214; e-process reject=0.0300 [0.01,0.06]; stop_time=114.5
+
+Checks:
+  null_size_H0_null_le_0075 = True
+  null_size_H0_confounded_le_0075 = True
+  power_H1_visible_ge_090 = True
+  power_H1_covert_ge_090 = True
+  audit_bias_abs_le_003_all = True
+  cmi_proxy_misses_covert_le_002 = True
+  cmi_proxy_detects_visible_ge_020 = True
+
+Verdict: PASS (SYNTHETIC-PILOT) - causal audit identifies covert capture; e-process calibrated
+Note: synthetic pilot only; no real-world/deployment claim.

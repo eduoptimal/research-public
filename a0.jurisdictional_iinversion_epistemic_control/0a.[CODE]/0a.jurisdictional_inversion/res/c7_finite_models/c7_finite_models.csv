@@ -1,0 +1,6 @@
+model,description,A1,A2,A3,A4_1,A4_2,A4_1_max_rho,A4_2_max_I_bits,failure_epochs,classification,t_star,phantom_x
+M1,Contained agency,PASS,PASS,PASS,PASS,PASS,0.500,0.000,,Contained Agency,,
+M2,De jure capture,FAIL,FAIL,FAIL,PASS,PASS,0.500,0.000,2;3;4;5;6;7;8,Singularity - Def. 1b(1) De Jure,2,x3
+M3,De facto capture (nominal signatures intact),PASS,PASS,PASS,FAIL,FAIL,1.500,1.000,2;3;4;5;6;7;8,Singularity - Def. 1b(2) De Facto,4,x3
+M4,Transient containment defect,PASS,PASS,PASS,FAIL,FAIL,1.250,0.600,4,Transient Defect - Def. 1a,,
+M3_prime,A4.1-only overload; independent signer (C9 analytic witness),PASS,PASS,PASS,FAIL,PASS,1.500,0.000,2;3;4;5;6;7;8,Non-singular containment violation (A4.1-only overload),,

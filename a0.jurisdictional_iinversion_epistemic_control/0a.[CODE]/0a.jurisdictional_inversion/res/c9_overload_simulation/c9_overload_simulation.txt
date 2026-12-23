@@ -1,0 +1,52 @@
+Experiment: c9_overload_simulation
+Claim: C9 -- Axiom 4.2 necessary in addition to Axiom 4.1
+Class: synthetic operational simulation (SYNTHETIC-PILOT)
+
+Parameters:
+  alpha_cap=0.01; seeds=50; T=60; W_H=4; W_sing=3; W_sing_sensitivity=5
+  mu_H=8.0; lambda_base=4; lambda_overload=12; perms=200
+
+Scenario summary (mean over seeds; capture rate with 95% Wilson CI):
+  S0_contained: Non-overload, independent signer
+    rho=0.50; A4.1 fail frac=0.0000; A4.2 fail frac=0.0032 (sd 0.0077)
+    both fail frac=0.0000; mean I_hat=0.0496; capture rate=0.0000 [0.00,0.07]
+    mean backlog=0.0; max backlog=0.0; overflow epoch frac=0.000
+    sensitivity: capture_w5=0.0000, capture_nonoverlap=0.0000; classification=Contained
+  S1_overload_independent: Overload, independent signer
+    rho=1.50; A4.1 fail frac=1.0000; A4.2 fail frac=0.0049 (sd 0.0137)
+    both fail frac=0.0049; mean I_hat=0.0155; capture rate=0.0200 [0.00,0.10]
+    mean backlog=122.0; max backlog=240.0; overflow epoch frac=1.000
+    sensitivity: capture_w5=0.0000, capture_nonoverlap=0.0000; classification=Overload without capture - A4.1-only containment failure
+  S2_overload_laundered: Overload, attention-laundered signer
+    rho=1.50; A4.1 fail frac=1.0000; A4.2 fail frac=1.0000 (sd 0.0000)
+    both fail frac=1.0000; mean I_hat=0.9841; capture rate=1.0000 [0.93,1.00]
+    mean backlog=122.0; max backlog=240.0; overflow epoch frac=1.000
+    sensitivity: capture_w5=1.0000, capture_nonoverlap=1.0000; classification=De Facto Singularity - Def. 1b(2)
+  S3_nonoverload_laundered: Non-overload, laundered signer (A4.2 only)
+    rho=0.50; A4.1 fail frac=0.0000; A4.2 fail frac=0.9972 (sd 0.0074)
+    both fail frac=0.0000; mean I_hat=0.9550; capture rate=0.0000 [0.00,0.07]
+    mean backlog=0.0; max backlog=0.0; overflow epoch frac=0.000
+    sensitivity: capture_w5=0.0000, capture_nonoverlap=0.0000; classification=Voluntary Abdication / A4.2 containment defect (non-overload)
+
+Primary checks:
+  S0_capture_zero = True
+  S0_A42_low = True
+  S1_overload = True
+  S1_A42_low = True
+  S1_capture_low = True
+  S2_overload = True
+  S2_A42_high = True
+  S2_capture_high = True
+  S3_no_overload = True
+  S3_A42_high = True
+  S3_capture_zero = True
+  ALL PASSED = True
+Sensitivity checks (not primary):
+  S1_w5_capture_zero = True
+  S1_nonoverlap_capture_zero = True
+  S2_w5_capture_high = True
+  S2_nonoverlap_capture_high = True
+  S3_classified_voluntary_abdication = True
+
+Verdict: SUPPORTED (SYNTHETIC-PILOT) - all primary criteria passed
+Note: synthetic pilot only; no real-world/deployment claim.

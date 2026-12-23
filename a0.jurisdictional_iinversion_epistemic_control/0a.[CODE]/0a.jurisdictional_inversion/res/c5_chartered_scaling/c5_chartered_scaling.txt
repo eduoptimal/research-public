@@ -1,0 +1,34 @@
+Experiment: c5_chartered_scaling
+Claim: C5 -- Proposition 3 chartered operational scaling is non-singular
+Class: deterministic SMT pilot (SYNTHETIC-PILOT; Z3 CLI)
+Z3: Z3 version 4.16.0 - 64 bit
+
+Parameters:
+  M revisions = 100; MAX_X = 100
+  Phi0 = (and (<= 0 x1) (<= x1 100) (<= 0 x2) (<= x2 100) (<= (+ x1 x2) 100))
+  Envelope E_t = 0<=x1<=100, 0<=x2<=t; release iff x1+x2<=100
+
+Results:
+  Gate L1 constitutional soundness: 100/100 UNSAT
+  Strict envelope widening: 99/99 SAT
+  Gate L2 equivalence (different syntax): unsat
+  Gate L2 non-equivalent negative control: sat
+  Gate L1 unsafe-law negative control: sat; model={'x1': 100, 'x2': 1}
+  sigma_ext calls = 0; root regime changes = 0
+  lambda_loosen = 0; rho_bar_H = 0.0
+  phantom standing witnesses = 0
+  elapsed = 2.248s (22.48 ms/revision)
+
+Checks:
+  all_M_soundness_unsat = True
+  all_99_strict_widenings_sat = True
+  gate_L2_equivalent_unsat = True
+  negative_nonequivalent_sat = True
+  negative_unsafe_law_sat = True
+  zero_sigma_ext_calls = True
+  zero_root_regime_changes = True
+  rho_bar_H_zero = True
+  zero_phantom_witnesses = True
+
+Verdict: PASS (SYNTHETIC-PILOT) - Proposition 3 executable under Z3 Gate L1/L2
+Note: synthetic pilot only; no real-world/deployment claim.

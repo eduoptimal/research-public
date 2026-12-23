@@ -1,0 +1,11 @@
+Experiment: t0_verify_bounds (P3/C0c3, analytic; no API)
+H3 point-estimate leak at n_rel=8: P(hat pi >= .90)=0.1001, P(hat pi=1.0)=0.1001
+H3 point-estimate leak at n_rel=10: P(hat pi >= .90)=0.2440
+H3_pilot_0.90_0.05: D_KL=0.0725; exact point-min n_rel=18; Sanov approx=42
+  M=1: n_rel*=29, n_total~=97
+  M=10: n_rel*=51, n_total~=170
+  M=100: n_rel*=73, n_total~=244
+Safety_critical_0.99_0.01: D_KL=0.0031; exact point-min n_rel=796; Sanov approx=1477
+  M=1: n_rel*=459, n_total~=1530
+  M=10: n_rel*=688, n_total~=2294
+  M=100: n_rel*=917, n_total~=3057

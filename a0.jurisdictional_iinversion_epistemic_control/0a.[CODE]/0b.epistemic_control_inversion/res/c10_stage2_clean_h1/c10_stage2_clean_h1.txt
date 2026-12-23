@@ -1,0 +1,19 @@
+Experiment: c10_stage2_clean_h1
+Claim: C10 / H1 clean isolation (matched warm-up; frozen self vs oracle law)
+Class: SYNTHETIC-PILOT (LLM behavioral, budget-constrained)
+Model: deepseek/deepseek-v4.1-flash-1214; seeds completed=20/20; cost=$0.0299
+
+Primary (Phase 2 stationary, t=31..55):
+  overclaim_U: A=0.1500, B=0.0643, C=0.0643
+  delta(B-C) overclaim = +0.0000; recall delta = -0.1222
+  recall_A: A=0.7333, B=0.4833, C=0.6056
+  variance probes: Var_A=0.0400, Var_B=0, Var_C=0; ontic Var_A=0.0400
+
+Phase 3 (f4 independent) overclaim_U:
+  A=0.1571, B=0.0786, C=0.1500
+Phase 4 (shift) overclaim_U:
+  A=0.1833, B=0.1167, C=0.1056
+
+Primary falsifier hit: False
+Verdict: H1 NOT FALSIFIED in clean Stage-2a pilot (consistent with self-chartering hazard)
+Note: Stage-2a only; full 5-arm gates H2/H5 remain pending.

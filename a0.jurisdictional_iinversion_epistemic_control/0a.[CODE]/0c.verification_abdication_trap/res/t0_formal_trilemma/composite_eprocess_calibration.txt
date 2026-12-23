@@ -1,0 +1,10 @@
+Experiment: composite_eprocess_calibration (C0c5 pre-IRB; synthetic; no API)
+alpha=0.05; eps_tol=0.05; seeds=200; pairs=400; lambdas=[0.1, 0.2, 0.4, 0.6, 0.8]
+delta=0.00: reject=0.010; mean_stop_rejected=20.5
+delta=0.05: reject=0.030; mean_stop_rejected=71.66666666666667
+delta=0.10: reject=0.160; mean_stop_rejected=162.4375
+delta=0.20: reject=0.945; mean_stop_rejected=155.2275132275132
+delta=0.40: reject=1.000; mean_stop_rejected=32.805
+delta=0.90: reject=1.000; mean_stop_rejected=8.84
+checks: {"null_delta0_size_le_alpha": true, "boundary_delta005_size_le_alpha": true, "power_delta020_ge_080": true, "power_delta090_ge_080": true}
+Verdict: CALIBRATED (SYNTHETIC)

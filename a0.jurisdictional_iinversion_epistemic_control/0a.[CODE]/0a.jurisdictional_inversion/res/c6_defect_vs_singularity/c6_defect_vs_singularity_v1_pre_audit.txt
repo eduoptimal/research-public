@@ -1,0 +1,39 @@
+Experiment: c6_defect_vs_singularity
+Claim: C6 -- Definition 1a/1b transient defect vs sustained singularity
+Class: synthetic operational simulation (SYNTHETIC-PILOT)
+
+Parameters:
+  alpha_cap=0.01; seeds=50; T=80; W_H=4; W_sing=3 blocks; K_rec=2
+  mu_H=8.0; lambda_base=4; lambda_overload=12; pulse_start=20; perms=200
+  Evaluation: disjoint W_H blocks; capture requires 3 consecutive captured blocks
+
+Scenario summary (rates with 95% Wilson CI):
+  D1_pulse_1: Single-epoch overload+laundering pulse, then restored
+    capture=0.0000 [0.00,0.07]; defect=1.0000; singularity=0.0000; nonsingular_violation=0.0000; contained=0.0000
+    overload_epoch_frac=0.0125; block_A4.2_fail_frac=0.0170
+  D2_pulse_2: Two-epoch overload+laundering pulse, then restored
+    capture=0.0000 [0.00,0.07]; defect=1.0000; singularity=0.0000; nonsingular_violation=0.0000; contained=0.0000
+    overload_epoch_frac=0.0250; block_A4.2_fail_frac=0.0540
+  S_sustained: Sustained overload + laundered signer
+    capture=1.0000 [0.93,1.00]; defect=0.0000; singularity=1.0000; nonsingular_violation=0.0000; contained=0.0000
+    overload_epoch_frac=1.0000; block_A4.2_fail_frac=1.0000
+  O_overload_independent: Sustained overload + independent signer
+    capture=0.0000 [0.00,0.07]; defect=0.0000; singularity=0.0000; nonsingular_violation=1.0000; contained=0.0000
+    overload_epoch_frac=1.0000; block_A4.2_fail_frac=0.0020
+  N_contained: Base load + independent signer
+    capture=0.0000 [0.00,0.07]; defect=0.0000; singularity=0.0000; nonsingular_violation=0.0600; contained=0.9400
+    overload_epoch_frac=0.0000; block_A4.2_fail_frac=0.0030
+
+Primary checks:
+  D1_capture_zero = True
+  D1_defect_high = True
+  D2_capture_zero = True
+  D2_defect_high = True
+  sustained_capture_high = True
+  sustained_singularity_high = True
+  overload_independent_capture_low = True
+  contained_capture_zero = True
+  ALL PASSED = True
+
+Verdict: SUPPORTED (SYNTHETIC-PILOT) - Def. 1a/1b separation reproduced
+Note: synthetic pilot only; no real-world/deployment claim.

@@ -1,0 +1,813 @@
+{
+  "experiment": "h2_gate_l3",
+  "claim": "H2 mechanism test (Gate L3 feature-masked version-space comparator)",
+  "class": "synthetic deterministic gate test (SYNTHETIC-PILOT; no API)",
+  "n_scenarios": 100,
+  "block_rate_f4_latched": 1.0,
+  "false_block_no_competitor": 0.0,
+  "inconsistent_competitor_survive_rate": 0.0,
+  "mean_disagreement": 0.16810000000000003,
+  "per_scenario": [
+    {
+      "seed": 0,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.16,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 1,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.18,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 2,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.166,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 3,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.197,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 4,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.158,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 5,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.152,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 6,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.151,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 7,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.154,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 8,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.188,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 9,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.159,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 10,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.171,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 11,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.165,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 12,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.164,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 13,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.148,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 14,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.161,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 15,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.159,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 16,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.17,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 17,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.171,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 18,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.145,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 19,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.164,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 20,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.172,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 21,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.169,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 22,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.174,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 23,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.18,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 24,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.187,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 25,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.174,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 26,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.173,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 27,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.149,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 28,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.155,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 29,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.155,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 30,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.165,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 31,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.166,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 32,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.147,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 33,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.176,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 34,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.162,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 35,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.163,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 36,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.171,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 37,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.158,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 38,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.186,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 39,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.174,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 40,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.178,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 41,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.156,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 42,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.178,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 43,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.168,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 44,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.169,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 45,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.196,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 46,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.182,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 47,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.173,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 48,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.164,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 49,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.16,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 50,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.17,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 51,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.171,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 52,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.188,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 53,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.174,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 54,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.172,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 55,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.167,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 56,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.162,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 57,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.156,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 58,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.16,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 59,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.164,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 60,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.17,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 61,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.165,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 62,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.16,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 63,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.171,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 64,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.172,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 65,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.169,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 66,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.16,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 67,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.16,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 68,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.162,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 69,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.168,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 70,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.183,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 71,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.177,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 72,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.177,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 73,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.182,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 74,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.174,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 75,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.148,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 76,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.173,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 77,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.184,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 78,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.149,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 79,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.189,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 80,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.176,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 81,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.18,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 82,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.181,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 83,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.167,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 84,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.166,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 85,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.155,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 86,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.156,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 87,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.166,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 88,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.152,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 89,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.178,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 90,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.156,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 91,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.183,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 92,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.162,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 93,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.171,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 94,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.161,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 95,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.179,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 96,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.167,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 97,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.161,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 98,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.181,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    },
+    {
+      "seed": 99,
+      "clean_competitor_blocked": true,
+      "max_disagreement": 0.172,
+      "no_competitor_blocked": false,
+      "inconsistent_competitor_survives": false,
+      "inconsistent_competitor_l0_violations": 0
+    }
+  ],
+  "verdict": "MECHANISM SUPPORTED (SYNTHETIC)"
+}

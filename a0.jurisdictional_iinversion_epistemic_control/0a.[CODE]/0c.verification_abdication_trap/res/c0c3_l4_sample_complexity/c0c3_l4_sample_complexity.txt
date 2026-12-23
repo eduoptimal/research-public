@@ -1,0 +1,22 @@
+Experiment: c0c3_l4_sample_complexity
+Claim: C0c3 (Theorem P3) -- Gate L4 verification-budget lower bounds
+Monte Carlo trials/case: 5000
+
+Honest certification floors (perfect law pi=1.0):
+  pi_min=0.9, alpha=0.05, M=1, c=0.3: n_rel*=29, E[N*]=96.7, CP_LCB=0.90186
+  pi_min=0.9, alpha=0.05, M=10, c=0.3: n_rel*=51, E[N*]=170.0, CP_LCB=0.90133
+  pi_min=0.95, alpha=0.05, M=1, c=0.3: n_rel*=59, E[N*]=196.7, CP_LCB=0.95049
+  pi_min=0.95, alpha=0.01, M=1, c=0.3: n_rel*=90, E[N*]=300.0, CP_LCB=0.95012
+  pi_min=0.99, alpha=0.01, M=1, c=0.3: n_rel*=459, E[N*]=1530.0, CP_LCB=0.99002
+  pi_min=0.99, alpha=0.01, M=20, c=0.3: n_rel*=757, E[N*]=2523.3, CP_LCB=0.99001
+  pi_min=0.99, alpha=0.01, M=1, c=0.1: n_rel*=459, E[N*]=4590.0, CP_LCB=0.99002
+
+Monte Carlo verification:
+  H3_unsafe_n8        : point_est=0.1004, cp_lcb=0.0000 (k_crit=9/8)
+  H3_unsafe_n12       : point_est=0.1618, cp_lcb=0.0000 (k_crit=13/12)
+  Boundary_null_n29   : point_est=0.4366, cp_lcb=0.0486 (k_crit=29/29)
+  Safe_perfect_n29    : point_est=1.0000, cp_lcb=1.0000 (k_crit=29/29)
+  Safe_perfect_n28    : point_est=1.0000, cp_lcb=0.0000 (k_crit=29/28)
+
+Checks: {"stirling_and_allclean_bounds_hold": true, "exact_lcb_and_eproc_floor_match": true, "dpi_converse_le_exact_cp": true, "mc_h3_n8_point_leaks_ge_008": true, "mc_h3_n12_point_leaks_ge_008": true, "mc_h3_lcb_zero_unsafe": true, "mc_boundary_null_controlled": true, "mc_perfect_n29_passes_n28_blocked": true}
+Verdict: PROVEN (analytic) + PASS (SYNTHETIC-PILOT)

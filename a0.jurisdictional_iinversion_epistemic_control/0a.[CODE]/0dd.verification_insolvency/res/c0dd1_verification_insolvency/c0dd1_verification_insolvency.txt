@@ -1,0 +1,14 @@
+Experiment: c0dd1_verification_insolvency (0dd)
+Analytic thresholds: L_Gresham=1.5385 (rho=0.6500), L_crit=1.1648, p_audit*=0.3685
+
+CRN Multi-Epoch Balance-Sheet Results (N=40, T=80, 100 seeds):
+  S0_solvent_below_crit     : L=1.00 rho=1.00 rep=1.00 | HonSurv=1.000 GrshDef=0.000 TotDef=0.000 | PeakH=0.06 SocLoss=0.82 (p95=1.00)
+  S1_unregulated_collapse   : L=4.90 rho=0.20 rep=0.20 | HonSurv=0.000 GrshDef=1.000 TotDef=0.579 | PeakH=33.43 SocLoss=47.45 (p95=76.13)
+  S2_rehypothecation_ai_ver : L=4.90 rho=0.20 rep=1.00 | HonSurv=0.000 GrshDef=1.000 TotDef=0.579 | PeakH=33.43 SocLoss=47.45 (p95=76.13)
+  S3_token_audit_015        : L=2.21 rho=0.46 rep=0.46 | HonSurv=0.000 GrshDef=1.000 TotDef=0.801 | PeakH=13.81 SocLoss=22.36 (p95=34.99)
+  S4_strong_audit_040       : L=1.00 rho=1.00 rep=1.00 | HonSurv=1.000 GrshDef=0.000 TotDef=0.000 | PeakH=0.73 SocLoss=1.31 (p95=2.17)
+  S5_liability_internalized : L=1.00 rho=1.00 rep=1.00 | HonSurv=1.000 GrshDef=0.000 TotDef=0.000 | PeakH=0.46 SocLoss=1.01 (p95=1.54)
+  S6_reserve_cap_rho070     : L=1.37 rho=0.74 rep=0.74 | HonSurv=1.000 GrshDef=0.000 TotDef=0.001 | PeakH=3.66 SocLoss=13.65 (p95=22.40)
+
+Checks: {"analytic_bistability_and_cliff": true, "S0_below_crit_stays_solvent": true, "C0dd1_gresham_bankruptcy": true, "C0dd2_unregulated_spiral_and_loss": true, "C0dd2_token_audit_fails": true, "C0dd2_strong_audit_restores_solvency": true, "C0dd3_rehypothecation_exact_invariance": true, "C0dd4_liability_internalization_restores": true, "C0dd4_reserve_cap_saves_honest_with_residual_loss": true}
+Verdict: PROVEN (analytic DD1-DD3) + PASS (SYNTHETIC-PILOT C0dd1-C0dd4)

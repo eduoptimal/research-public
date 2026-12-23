@@ -1,0 +1,49 @@
+{
+  "checks": {
+    "coupled_dc150_spec_xcrit_lt_exec": true,
+    "coupled_dc250_spec_dominant_exec_stag": true,
+    "spec_lag_gt_exec": true,
+    "spec_p95_liability_gt_exec": true
+  },
+  "claim": "C0d3",
+  "class": "parametric concealment witness + coupled D1 threshold (no API)",
+  "coupled_tipping": {
+    "dc_1.50": {
+      "L_scale": 4.0,
+      "exec_regime": "TIPPING_STAG_HUNT",
+      "exec_x_crit": 0.3403822586762393,
+      "spec_regime": "TIPPING_STAG_HUNT",
+      "spec_x_crit": 0.1474392601991424
+    },
+    "dc_2.50": {
+      "L_scale": 4.0,
+      "exec_regime": "TIPPING_STAG_HUNT",
+      "exec_x_crit": 0.06876849128612203,
+      "spec_regime": "DOMINANT_SURRENDER",
+      "spec_x_crit": 0.0
+    }
+  },
+  "experiment": "c0d2_spec_vs_exec_psi",
+  "n_sim": 2000,
+  "passed": true,
+  "rows": [
+    {
+      "mean_detection_lag_epochs": 5.1395,
+      "median_detection_lag_epochs": 4.0,
+      "n_sim": 2000,
+      "p95_hidden_liability": 15.0,
+      "q_surface": 0.2,
+      "topology": "Execution-layer PSI (Tier 2)"
+    },
+    {
+      "mean_detection_lag_epochs": 33.8785,
+      "median_detection_lag_epochs": 25.0,
+      "n_sim": 2000,
+      "p95_hidden_liability": 100.0,
+      "q_surface": 0.03,
+      "topology": "Specification-layer PSI (Tier 3/4 gap)"
+    }
+  ],
+  "seed": 20261222,
+  "verdict": "PASS (SYNTHETIC-PILOT)"
+}

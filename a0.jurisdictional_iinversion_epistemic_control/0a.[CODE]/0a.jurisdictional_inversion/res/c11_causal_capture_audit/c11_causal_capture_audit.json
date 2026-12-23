@@ -1,0 +1,138 @@
+{
+  "checks": {
+    "audit_bias_abs_le_003_all": true,
+    "cmi_proxy_detects_visible_ge_020": true,
+    "cmi_proxy_misses_covert_le_002": true,
+    "null_size_H0_confounded_le_0075": true,
+    "null_size_H0_null_le_0075": true,
+    "power_H1_covert_ge_090": true,
+    "power_H1_visible_ge_090": true
+  },
+  "claim": "C11",
+  "class": "synthetic causal audit calibration (SYNTHETIC-PILOT)",
+  "experiment": "c11_causal_capture_audit",
+  "parameters": {
+    "alpha_ep": 0.05,
+    "lambdas": [
+      0.1,
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "n_audit_pairs": 400,
+    "n_obs": 2000,
+    "n_seeds": 200,
+    "scenarios": {
+      "H0_confounded": {
+        "delta": 0.0,
+        "desc": "Signer depends on w; y depends on w; conditional null Delta=0"
+      },
+      "H0_null": {
+        "delta": 0.0,
+        "desc": "Signer ignores Z_pi; Delta=0"
+      },
+      "H1_covert": {
+        "delta": 0.9,
+        "desc": "Signer follows hidden framing u; y independent; Delta=0.90"
+      },
+      "H1_partial": {
+        "delta": 0.6,
+        "desc": "Signer follows visible y; Delta=0.60"
+      },
+      "H1_visible": {
+        "delta": 0.9,
+        "desc": "Signer follows visible y; Delta=0.90"
+      }
+    }
+  },
+  "passed": true,
+  "rows": [
+    {
+      "audit_bias": 5.000000000000004e-05,
+      "audit_ci_high": 0.00496830510496529,
+      "audit_ci_low": -0.004868305104965291,
+      "audit_mean_estimate": 5.000000000000004e-05,
+      "audit_sd": 0.03548741726189155,
+      "cmi_conditional_mean_bits": 0.0007355013086664,
+      "cmi_naive_mean_bits": 0.00032223084806480145,
+      "description": "Signer ignores Z_pi; Delta=0",
+      "ep_ci_high": 0.08329759366096785,
+      "ep_ci_low": 0.023852271724704166,
+      "ep_mean_stop_time_if_rejected": 82.11111111111111,
+      "ep_reject_rate": 0.045,
+      "mean_nonzero_pairs": 200.35,
+      "scenario": "H0_null",
+      "true_delta": 0.0
+    },
+    {
+      "audit_bias": 1.2499999999970868e-05,
+      "audit_ci_high": 0.9021360378058358,
+      "audit_ci_low": 0.8978889621941641,
+      "audit_mean_estimate": 0.9000125,
+      "audit_sd": 0.015322122271556342,
+      "cmi_conditional_mean_bits": 0.7150223875447749,
+      "cmi_naive_mean_bits": 0.7146462140484138,
+      "description": "Signer follows visible y; Delta=0.90",
+      "ep_ci_high": 1.0,
+      "ep_ci_low": 0.9811539940816791,
+      "ep_mean_stop_time_if_rejected": 7.95,
+      "ep_reject_rate": 1.0,
+      "mean_nonzero_pairs": 361.805,
+      "scenario": "H1_visible",
+      "true_delta": 0.9
+    },
+    {
+      "audit_bias": -0.0026375000000000703,
+      "audit_ci_high": 0.8995980528581669,
+      "audit_ci_low": 0.895126947141833,
+      "audit_mean_estimate": 0.8973625,
+      "audit_sd": 0.016130352915416316,
+      "cmi_conditional_mean_bits": 0.0007387558819419036,
+      "cmi_naive_mean_bits": 0.0003154540451857088,
+      "description": "Signer follows hidden framing u; y independent; Delta=0.90",
+      "ep_ci_high": 1.0,
+      "ep_ci_low": 0.9811539940816791,
+      "ep_mean_stop_time_if_rejected": 7.825,
+      "ep_reject_rate": 1.0,
+      "mean_nonzero_pairs": 361.095,
+      "scenario": "H1_covert",
+      "true_delta": 0.9
+    },
+    {
+      "audit_bias": 0.002187500000000009,
+      "audit_ci_high": 0.6062529908124952,
+      "audit_ci_low": 0.5981220091875048,
+      "audit_mean_estimate": 0.6021875,
+      "audit_sd": 0.02933404206496859,
+      "cmi_conditional_mean_bits": 0.2788228801638193,
+      "cmi_naive_mean_bits": 0.27855552457608873,
+      "description": "Signer follows visible y; Delta=0.60",
+      "ep_ci_high": 1.0,
+      "ep_ci_low": 0.9811539940816791,
+      "ep_mean_stop_time_if_rejected": 13.23,
+      "ep_reject_rate": 1.0,
+      "mean_nonzero_pairs": 272.705,
+      "scenario": "H1_partial",
+      "true_delta": 0.6
+    },
+    {
+      "audit_bias": -0.0006500000000000002,
+      "audit_ci_high": 0.0022555805982738325,
+      "audit_ci_low": -0.0035555805982738333,
+      "audit_mean_estimate": -0.0006500000000000002,
+      "audit_sd": 0.020964854533913196,
+      "cmi_conditional_mean_bits": 0.0007663640576303837,
+      "cmi_naive_mean_bits": 0.32141157911387047,
+      "description": "Signer depends on w; y depends on w; conditional null Delta=0",
+      "ep_ci_high": 0.06389511973247333,
+      "ep_ci_low": 0.013820125830748327,
+      "ep_mean_stop_time_if_rejected": 114.5,
+      "ep_reject_rate": 0.03,
+      "mean_nonzero_pairs": 71.99,
+      "scenario": "H0_confounded",
+      "true_delta": 0.0
+    }
+  ],
+  "verdict": "PASS (SYNTHETIC-PILOT) - causal audit identifies covert capture; e-process calibrated"
+}

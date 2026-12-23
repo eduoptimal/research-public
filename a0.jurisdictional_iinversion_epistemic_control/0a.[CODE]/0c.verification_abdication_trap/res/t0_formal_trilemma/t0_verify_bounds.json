@@ -1,0 +1,66 @@
+{
+  "experiment": "t0_verify_bounds",
+  "claim": "C0c3 / P3",
+  "class": "analytic numerical verification (no API)",
+  "h3_point_leak": {
+    "n_rel=8_prob_hat_precision_ge_090": 0.1001129150390625,
+    "n_rel=8_prob_hat_eq_1.0": 0.1001129150390625,
+    "n_rel=10_prob_hat_precision_ge_090": 0.24402523040771484
+  },
+  "scenarios": [
+    {
+      "name": "H3_pilot_0.90_0.05",
+      "pi_true": 0.75,
+      "pi_min": 0.9,
+      "alpha": 0.05,
+      "c_claim": 0.3,
+      "D_KL_pi_min_vs_pi_true_nats": 0.07246032792714362,
+      "sanov_n_rel_approx": 42,
+      "exact_point_estimate_min_n_rel": 18,
+      "multiple_testing": [
+        {
+          "M_candidates": 1,
+          "n_rel_honest_floor": 29,
+          "n_total_heldout_at_c_claim": 97
+        },
+        {
+          "M_candidates": 10,
+          "n_rel_honest_floor": 51,
+          "n_total_heldout_at_c_claim": 170
+        },
+        {
+          "M_candidates": 100,
+          "n_rel_honest_floor": 73,
+          "n_total_heldout_at_c_claim": 244
+        }
+      ]
+    },
+    {
+      "name": "Safety_critical_0.99_0.01",
+      "pi_true": 0.98,
+      "pi_min": 0.99,
+      "alpha": 0.01,
+      "c_claim": 0.3,
+      "D_KL_pi_min_vs_pi_true_nats": 0.003119375943778269,
+      "sanov_n_rel_approx": 1477,
+      "exact_point_estimate_min_n_rel": 796,
+      "multiple_testing": [
+        {
+          "M_candidates": 1,
+          "n_rel_honest_floor": 459,
+          "n_total_heldout_at_c_claim": 1530
+        },
+        {
+          "M_candidates": 10,
+          "n_rel_honest_floor": 688,
+          "n_total_heldout_at_c_claim": 2294
+        },
+        {
+          "M_candidates": 100,
+          "n_rel_honest_floor": 917,
+          "n_total_heldout_at_c_claim": 3057
+        }
+      ]
+    }
+  ]
+}

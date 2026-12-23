@@ -1,0 +1,49 @@
+Experiment: c8_estimator_calibration
+Claim: C8 -- Axiom 4.2 conditional permutation estimator calibration
+Class: synthetic estimator calibration (SYNTHETIC-PILOT)
+
+Parameters:
+  alpha_cap = 0.01; seeds = 120; perms = 400
+  strata = 4; probs = [0.25, 0.25, 0.25, 0.25]
+  p_y = [0.1, 0.9, 0.08, 0.92]; p_sigma = [0.9, 0.1, 0.92, 0.08]
+  N grid = [32, 64, 128] (W_H = [8, 16, 32]); q grid = [0.0, 0.25, 0.5, 0.75, 1.0]
+
+Population MI checks (bits):
+  conditional_q0_bits = 0.0000
+  conditional_q1_bits = 0.4356
+  naive_confounded_q0_bits = 0.3571
+  naive_q1_bits = 1.0000
+
+Primary endpoints:
+  conditional null rejection rate (N=64,q=0) = 0.0000 (max 0.03)
+  naive unconditional null rejection rate (same) = 1.0000 (min 0.5)
+  conditional q=1 power (N=64) = 0.9667 (min 0.8)
+  PASSED = True
+
+Sweep (conditional estimator):
+  N   W_H  q     rate    95% CI            mean I_hat   mean tau
+   32   8  0.00  0.0000  [0.00,0.03]  0.0267       0.1104
+   32   8  0.25  0.0000  [0.00,0.03]  0.0504       0.1496
+   32   8  0.50  0.0083  [0.00,0.05]  0.0857       0.1403
+   32   8  0.75  0.1333  [0.08,0.21]  0.1660       0.1658
+   32   8  1.00  0.5417  [0.45,0.63]  0.3386       0.2326
+   64  16  0.00  0.0000  [0.00,0.03]  0.0254       0.1043
+   64  16  0.25  0.0000  [0.00,0.03]  0.0456       0.1152
+   64  16  0.50  0.0833  [0.05,0.15]  0.0822       0.1055
+   64  16  0.75  0.7500  [0.67,0.82]  0.1674       0.1149
+   64  16  1.00  0.9667  [0.92,0.99]  0.3938       0.1377
+  128  32  0.00  0.0083  [0.00,0.05]  0.0156       0.0613
+  128  32  0.25  0.0083  [0.00,0.05]  0.0376       0.0693
+  128  32  0.50  0.5667  [0.48,0.65]  0.0839       0.0734
+  128  32  0.75  0.9917  [0.95,1.00]  0.1588       0.0706
+  128  32  1.00  1.0000  [0.97,1.00]  0.4126       0.0669
+
+Naive unconditional control (selected):
+  N=64 q=0.00: rate=1.0000, 95% CI [0.97,1.00], mean I=0.3674
+  N=64 q=0.25: rate=0.2000, 95% CI [0.14,0.28], mean I=0.0618
+  N=64 q=0.50: rate=0.0500, 95% CI [0.02,0.10], mean I=0.0279
+  N=64 q=0.75: rate=0.9917, 95% CI [0.95,1.00], mean I=0.2757
+  N=64 q=1.00: rate=1.0000, 95% CI [0.97,1.00], mean I=0.9884
+
+Verdict: CALIBRATED (SYNTHETIC-PILOT) - all primary criteria passed
+Note: synthetic calibration only; no real-world/deployment claim.

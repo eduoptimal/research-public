@@ -1,0 +1,6 @@
+Experiment: h4_stabilization (cached e1 law pairs; no API)
+valid pairs=35/40
+AST exact=1, Z3 exact(full)=1, Z3 exact(release)=3
+d_sem min/median/mean/max = 0.0000/0.0665/0.0609/0.1210
+pass d<=0/0.03/0.05 = 3/5/13
+STRUCTURAL/PARTIAL: exact AST 1/35, exact Z3 full 1/35 and release 3/35; epsilon_stab 0.05 passes 13/35; no both-license timing contrast.
