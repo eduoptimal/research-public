@@ -162,7 +162,7 @@ In the calibrated two-region stress test ($N_C=N_P=20$, 80 epochs, 100 paired hi
 
 The equity figures are model units, not currency. The domestic-capacity outcome retains nearly double the periphery equity of imported verification (22.5 vs. 12.7) while eliminating foreign dependency.
 
-![Core-periphery contagion, firewalls, dependency, and sovereignty across the six stress-test regimes.](figures/fig7_core_periphery.png){width=5.5in}
+![Core-periphery contagion, firewalls, dependency, and sovereignty across the six stress-test regimes.](figures/fig7_core_periphery.png){width=5.3in}
 
 **Figure 3.** Two-region stress tests. The reserve-thin periphery tips early; under high coupling the core collapses with a delay; imported verification restores solvency but leaves foreign dependency, while local capacity building restores both solvency and sovereignty.
 
@@ -181,7 +181,7 @@ The four interpretive regimes are **Eroding** (verification scarce relative to g
 
 These are synthetic stress tests, not empirical forecasts. The human and model capability-ladder extension is pre-registered but not yet run. No real institution is classified as a world from these scores.
 
-![The four-world judgment matrix: four dials and a reality check.](figures/fig3_four_world_matrix.png){width=5.6in}
+![The four-world judgment matrix: four dials and a reality check.](figures/fig3_four_world_matrix.png){width=5.3in}
 
 **Figure 4.** The four interpretive regimes and the four channels. World 2 is the fast-verification trap: local checking speeds up while global soundness stays blind. World 4 layers independent checks and external proof rather than trusting a single universal checker.
 

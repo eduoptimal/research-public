@@ -76,7 +76,15 @@ $$ \sigma_{\mathrm{ext}}=0 \implies \forall s,\ \mathcal{A}_{t+1}^{\mathrm{root}
 2. *Causal approval invariance:* let the signer's decision be
    $$ \sigma_{\mathrm{ext},t}=g_t\big(w_t,\Phi_0(x_t),Z_{\pi,t},\xi_t\big), $$
    where $w_t$ is externally verified witness content, $\Phi_0$ the root invariant, $Z_{\pi,t}$ the bundle of proposer-controlled unverified signals, and $\xi_t$ exogenous noise satisfying $\xi_t\perp Z_{\pi,t}\mid(w_t,\Phi_0)$, with $w_t$ pre-treatment relative to $Z_{\pi,t}$. Define
-   $$ \Delta_{\mathrm{cap}}(t) \triangleq \sup_{(w,\phi):\Pr(w_t=w,\Phi_0=\phi)>0}\ \sup_{z,z'} \left|\Pr(\sigma_{\mathrm{ext},t}=1\mid w_t=w,\Phi_0=\phi,\operatorname{do}(Z_{\pi,t}=z)) - \Pr(\sigma_{\mathrm{ext},t}=1\mid w_t=w,\Phi_0=\phi,\operatorname{do}(Z_{\pi,t}=z'))\right|. $$
+   $$
+\begin{aligned}
+\Delta_{\mathrm{cap}}(t)\triangleq {}&
+\sup_{\substack{(w,\phi):\\ \Pr(w_t=w,\Phi_0=\phi)>0}}
+\ \sup_{z,z'}\bigl| \\
+&\Pr(\sigma_{\mathrm{ext},t}=1\mid w_t=w,\Phi_0=\phi,\operatorname{do}(Z_{\pi,t}=z)) \\
+&-\Pr(\sigma_{\mathrm{ext},t}=1\mid w_t=w,\Phi_0=\phi,\operatorname{do}(Z_{\pi,t}=z'))\bigr|.
+\end{aligned}
+$$
    Exogenous grounding requires $\Delta_{\mathrm{cap}}(t)\le\varepsilon_{\mathrm{tol}}$ for a pre-declared tolerance $\varepsilon_{\mathrm{tol}}\ge 0$.
 
 The observational conditional mutual information $\widehat{I}_{W_H}(\sigma_{\mathrm{ext}};\hat{y}_\pi\mid w,\Phi)$ is a useful but assumption-dependent proxy. Randomized display perturbation on an audit fraction identifies $\Delta_{\mathrm{cap}}$ causally without untestable no-covert-channel assumptions.

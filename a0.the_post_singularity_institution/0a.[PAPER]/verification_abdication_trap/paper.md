@@ -76,7 +76,15 @@ $$ \sigma_{\mathrm{ext},t}=g_t\big(w_t,\Phi_0(x_t),Z_{\pi,t},\xi_t\big), $$
 
 where $w_t$ is the externally verified witness, $\Phi_0$ the root invariant, $Z_{\pi,t}$ the full bundle of proposer-controlled unverified signals, and $\xi_t$ exogenous noise satisfying $\xi_t\perp Z_{\pi,t}\mid(w_t,\Phi_0)$, with $w_t$ pre-treatment relative to $Z_{\pi,t}$. The **causal capture effect** is
 
-$$ \Delta_{\mathrm{cap}}(t)\triangleq \sup_{(w,\phi):\Pr(w_t=w,\Phi_0=\phi)>0}\ \sup_{z,z'}\left|\Pr(\sigma_{\mathrm{ext},t}=1\mid w_t=w,\Phi_0=\phi,\operatorname{do}(Z_{\pi,t}=z))-\Pr(\sigma_{\mathrm{ext},t}=1\mid w_t=w,\Phi_0=\phi,\operatorname{do}(Z_{\pi,t}=z'))\right|. $$
+$$
+\begin{aligned}
+\Delta_{\mathrm{cap}}(t)\triangleq {}&
+\sup_{\substack{(w,\phi):\\ \Pr(w_t=w,\Phi_0=\phi)>0}}
+\ \sup_{z,z'}\bigl| \\
+&\Pr(\sigma_{\mathrm{ext},t}=1\mid w_t=w,\Phi_0=\phi,\operatorname{do}(Z_{\pi,t}=z)) \\
+&-\Pr(\sigma_{\mathrm{ext},t}=1\mid w_t=w,\Phi_0=\phi,\operatorname{do}(Z_{\pi,t}=z'))\bigr|.
+\end{aligned}
+$$
 
 Observational conditional mutual information between the signer's verdict and the proposer's recommendation is only a proxy. It is valid under untestable assumptions—no covert proposer channel and unmanipulated strata—and can be exactly zero while causal capture is large.
 
