@@ -1,30 +1,18 @@
-# Admission Calculus — Public Release
+# Admission Calculus — Public Research Releases
 
-This is the public release repository of **The Admission Calculus**, a larger
-research program that remains private. Only a subset of results is released here
-for public inspection and reproduction; the full corpus (Papers 1–70 and the
-program map) is not included.
-
-The released item is **Paper 70**, *Unconditional Superpolynomial Lower Bounds
-for AC⁰[2]-Frege at Unrestricted Depth*, together with its manuscript, Lean 4
-formalization, and computational validation suites.
+This repository publishes selected research from **The Admission Calculus**, a
+larger private program. Each top-level directory is a self-contained release
+bundle: manuscript sources, compiled PDFs, replication code, verification
+artifacts, and checksums. The full private corpus is not included here.
 
 ---
 
-## Description
+## Releases
 
-Paper 70 settles several regimes of the long-open question of whether
-constant-depth Frege proofs with parity connectives admit superpolynomial
-refutations, unconditionally removing the usual algebraic semi-regularity and
-Frøberg-type hypotheses. It covers unrestricted Depth-3, every Depth `d ≥ 4`
-with a parity layer, Depth-3.5 up to bottom fan-in `Θ(log |Q|)`, and
-`Res(PC_r/F₂)` up to `r = Θ((log |Q|)²)`.
-
-The verified core is the exact-arithmetic and Lean-formalized part of the
-bundle: every theorem backed by a passing suite or a zero-`sorry` module is
-machine-checked. Asymptotic clauses and probabilistic estimates that are proved
-in the manuscript but not formalized are listed explicitly in the bundle's
-`README.md`.
+| Bundle | Contents |
+| --- | --- |
+| `70.ac02_frege_unconditional_superpolinomial/` | Paper 70, *Unconditional Superpolynomial Lower Bounds for Unrestricted Depth-3 and Parity-Layer AC⁰[2]-Frege*: manuscript, Lean 4 formalization, Python validation suites. DOI: [10.5281/zenodo.25133713](https://doi.org/10.5281/zenodo.25133713) |
+| `a0.the_post_singularity_institution/` | Three papers on institutional epistemology — *Jurisdictional Inversion and Epistemic Control*, *The Verification–Abdication Trap*, *Verification Insolvency and the Capability–Standing Gap* — with their experimental code and result artifacts under `0a.[CODE]/` |
 
 ---
 
@@ -34,30 +22,28 @@ in the manuscript but not formalized are listed explicitly in the bundle's
 | --- | --- |
 | `README.md` | This file |
 | `LICENSE` | CC BY 4.0 |
-| `70.ac02_frege_unconditional_superpolinomial/README.md` | Paper bundle guide: requirements, verification steps, scope, provenance |
-| `70.ac02_frege_unconditional_superpolinomial/index.md` | Build status, verification status, Lean coverage table |
-| `70.ac02_frege_unconditional_superpolinomial/paper.md` | Manuscript source |
-| `70.ac02_frege_unconditional_superpolinomial/paper70_*.tex` / `.pdf` | LaTeX source and compiled PDF |
-| `70.ac02_frege_unconditional_superpolinomial/neurips_2025.sty` | NeurIPS style file |
-| `70.ac02_frege_unconditional_superpolinomial/build_paper.py` | One-command PDF rebuild |
-| `70.ac02_frege_unconditional_superpolinomial/lean.md` | Formalization index and theorem-status table |
-| `70.ac02_frege_unconditional_superpolinomial/lean/*.lean` | Six Lean 4 modules (full-strength exact theorems) |
-| `70.ac02_frege_unconditional_superpolinomial/lean/verify.py` | Lean distribution verifier (files, 179 declaration hashes, recompile) |
-| `70.ac02_frege_unconditional_superpolinomial/lean/manifest.json`, `THEOREM_HASHES.txt` | Toolchain, Mathlib revision, file and declaration hashes |
-| `70.ac02_frege_unconditional_superpolinomial/validate.py` | Five-suite computational validation (Python stdlib only) |
-| `70.ac02_frege_unconditional_superpolinomial/python/` | Python replication distribution, its verifier, and hash ledger |
-| `70.ac02_frege_unconditional_superpolinomial/SHA256SUMS` | Bundle checksums |
+| `<release>/` | One research bundle; each is independent and separate from the others |
+| `<release>/README.md` | Bundle guide: contents, requirements, verification steps, scope, provenance |
+| `<release>/paper.md` | Manuscript source |
+| `<release>/*.tex`, `*.pdf` | LaTeX source and compiled manuscript |
+| `<release>/build_paper.py` | One-command PDF rebuild (where provided) |
+| `<release>/figures/` | Paper figures (where provided) |
+| `<release>/…/exp/` | Experiment scripts (where provided) |
+| `<release>/…/res/` | Result artifacts: CSV/JSON/TXT outputs and per-experiment notes |
+| `<release>/*.lean`, `lean/` | Lean 4 formalization and verifier (where provided) |
+| `<release>/validate.py`, `python/` | Computational validation suites and replication distribution (where provided) |
+| `<release>/SHA256SUMS` | Bundle checksums (where provided) |
 
-Start with the bundle guide at
-[`70.ac02_frege_unconditional_superpolinomial/README.md`](70.ac02_frege_unconditional_superpolinomial/README.md).
+Every bundle is reproducible from its own guide; start with the `README.md`
+inside the bundle you are interested in.
 
 ---
 
 ## Citation
 
-> E. P. Denadai, *The Admission Calculus* (public release), 2026.
-> Paper 70: *Unconditional Superpolynomial Lower Bounds for AC⁰[2]-Frege at
-> Unrestricted Depth*, `70.ac02_frege_unconditional_superpolinomial/`.
-> DOI: [10.5281/zenodo.25133713](https://doi.org/10.5281/zenodo.25133713)
+Cite the individual paper and bundle, pinning the DOI or commit used. Example:
+
+> E. P. Denadai, *The Admission Calculus* (public research releases), 2026.
+> `<bundle>/`, DOI: `<doi>`.
 
 Corrections and refutations are welcome.
